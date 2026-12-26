@@ -170,6 +170,7 @@ body.sns-ui #sidebar .header-search input {
 }
 
 /* ----- Chat log ----- */
+body.sns-ui .chat-log .chat-message,
 body.sns-ui #chat-log .chat-message,
 body.sns-ui .chat-popout .chat-message,
 body.sns-ui #chat-notifications .chat-message {
@@ -295,7 +296,9 @@ body.sns-ui #pause .pause-label {
    V13 draws chat messages as light "paper" cards in both light and dark mode,
    separately from the rest of the theme. Re-point the light palette inside the
    chat and force the card surfaces, so nothing pale shows through. */
+body.sns-ui .chat-log,
 body.sns-ui #chat-log,
+body.sns-ui #chat,
 body.sns-ui #chat-notifications,
 body.sns-ui .chat-popout,
 body.sns-ui .chat-message {
@@ -368,3 +371,18 @@ body.sns-ui .chat-message .dice-tooltip .part-header,
 body.sns-ui .chat-message .dice-tooltip .part-formula,
 body.sns-ui .chat-message .dice-tooltip .part-total { color: var(--sns-dim) !important; }
 body.sns-ui .chat-message a:not(.content-link):not(.inline-roll) { color: var(--sns-sun); }
+
+/* V13's own chat card variables (seen in foundry2.css: applications layer). */
+body.sns-ui,
+body.sns-ui .chat-log,
+body.sns-ui #chat-notifications,
+body.sns-ui .chat-popout {
+  --chat-message-background: var(--sns-panel);
+  --chat-message-border-color: var(--sns-line);
+  --color-whisper-background: #22172f;
+  --color-whisper-border: rgba(255, 92, 143, 0.55);
+  --color-blind-background: #15131f;
+  --color-blind-border: var(--sns-faint);
+}
+body.sns-ui .chat-message.whisper { background: #22172f !important; border-color: rgba(255, 92, 143, 0.55) !important; }
+body.sns-ui .chat-message.blind { background: #15131f !important; }
