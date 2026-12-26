@@ -96,6 +96,10 @@ SNS.fallout = {
 SNS.sickness = { none: "None", sickened: "Sickened", nauseated: "Nauseated" };
 
 SNS.talentKinds = { magic: "Magic talent", combat: "Combat talent", origin: "Origin talent" };
+/** What a talent entry is. Only spheres and talents are paid for with talents. */
+SNS.talentRoles = {
+  sphere: "Sphere", base: "Base ability", package: "Package", talent: "Talent", drawback: "Drawback (+1 talent)"
+};
 SNS.featCategories = {
   feat: "Feat", classFeature: "Class feature", racial: "Racial trait",
   tradition: "Tradition", other: "Other"

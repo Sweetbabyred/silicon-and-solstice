@@ -114,13 +114,16 @@ export class SnSCharacterSheet extends HandlebarsApplicationMixin(ActorSheetV2) 
     const weapons = byType("weapon").map(item => ({ item, stats: actor.getWeaponStats(item) }));
 
     // Talents grouped by kind, then sphere
+    const order = Object.keys(SNS.talentRoles);
     const talentGroups = kind => {
       const groups = {};
       for (const t of items.filter(i => i.type === "talent" && i.system.kind === kind)) {
         const sphere = t.system.sphere || "Unsorted";
         (groups[sphere] ??= []).push(t);
       }
-      return Object.entries(groups).sort(([a], [b]) => a.localeCompare(b)).map(([sphere, list]) => ({ sphere, items: list }));
+      return Object.entries(groups).sort(([a], [b]) => a.localeCompare(b)).map(([sphere, list]) => ({
+        sphere, items: list.sort((a, b) => order.indexOf(a.system.role) - order.indexOf(b.system.role) || a.name.localeCompare(b.name))
+      }));
     };
 
     // Feats grouped by category

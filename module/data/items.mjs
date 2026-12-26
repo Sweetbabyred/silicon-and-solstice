@@ -89,9 +89,11 @@ export class TalentData extends BaseItemData {
       ...super.defineSchema(),
       sphere: str(),
       kind: str("magic", { choices: Object.keys(SNS.talentKinds) }),
+      role: str("talent", { choices: Object.keys(SNS.talentRoles) }),
       tags: str(),
       free: bool(false),
       legendary: bool(false),
+      advanced: bool(false),
       action: str(),
       cost: str(),
       prerequisites: str()

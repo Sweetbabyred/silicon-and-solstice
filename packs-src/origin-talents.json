@@ -1,0 +1,1506 @@
+[
+ {
+  "_id": "yyUIQSuM3lhbIUmz",
+  "_key": "!folders!yyUIQSuM3lhbIUmz",
+  "name": "Human",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 100000,
+  "color": "#f2b043",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "ZuZTklz4hI1XogTR",
+  "_key": "!items!ZuZTklz4hI1XogTR",
+  "name": "Citadel-Trained",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a bonus feat at Rank 1. You must meet its prerequisites.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Human",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Potent",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "yyUIQSuM3lhbIUmz",
+  "sort": 100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "g3ncc4poS4Fdaa7f",
+  "_key": "!items!g3ncc4poS4Fdaa7f",
+  "name": "Adaptable",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Each time you gain a Rank in your favored class, you gain both +1 BP and +1 skill rank, instead of choosing one.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Human",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Potent",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "yyUIQSuM3lhbIUmz",
+  "sort": 200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "NRitTWEd3lGW8Jxi",
+  "_key": "!items!NRitTWEd3lGW8Jxi",
+  "name": "Shielded Genome",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a +2 origin bonus on saving throws against Radiation Sickness, Fallout, and effects that would mutate your body, such as Mutation's.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Human",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Auxiliary",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "yyUIQSuM3lhbIUmz",
+  "sort": 300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "5x5z8c0jS3ej51cM",
+  "_key": "!items!5x5z8c0jS3ej51cM",
+  "name": "Survivor's Nerve",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you make a saving throw against a fear effect, you roll twice and take the better result. A fear effect that works on you lasts 1 round less, to a minimum of 1 round.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Human",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Auxiliary",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "yyUIQSuM3lhbIUmz",
+  "sort": 400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "GuHM740Tl2JJwpGy",
+  "_key": "!items!GuHM740Tl2JJwpGy",
+  "name": "Crowd-Born",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>While you are adjacent to at least two allies, you gain a +1 origin bonus on Reflex saves and a +1 dodge bonus to AC. Crowds do not count as difficult terrain for you.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Human",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Auxiliary",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "yyUIQSuM3lhbIUmz",
+  "sort": 500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "duWNqio3NCJhlUON",
+  "_key": "!items!duWNqio3NCJhlUON",
+  "name": "Citizen's Know-How",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Choose two skills. You gain a +2 origin bonus on checks with them.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Human",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Utility",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "yyUIQSuM3lhbIUmz",
+  "sort": 600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "aNqIzZ7zhTY8L336",
+  "_key": "!items!aNqIzZ7zhTY8L336",
+  "name": "Generalist",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a +2 origin bonus on checks with skills in which you have no ranks.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Human",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Utility",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "yyUIQSuM3lhbIUmz",
+  "sort": 700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "9BhjixfV7OfWOI2d",
+  "_key": "!folders!9BhjixfV7OfWOI2d",
+  "name": "Abnormal",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 200000,
+  "color": "#f2b043",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "jWO4SYPvCyq1ckqt",
+  "_key": "!items!jWO4SYPvCyq1ckqt",
+  "name": "Resilience Gene",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You are immune to the harmful effects of Fallout and to Radiation Sickness caused by others. Your own casting still causes Radiation Sickness, and radiation that deals damage, such as a Ruin blast, still harms you.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Abnormal",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Potent",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "9BhjixfV7OfWOI2d",
+  "sort": 900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "XmxwHMrUohdmQrwl",
+  "_key": "!items!XmxwHMrUohdmQrwl",
+  "name": "Unbreakable",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>While you are wounded, you are not staggered by your wounds, and you do not need Constitution checks to stay conscious. You still lose 1 WP each time you take a standard or move action.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Abnormal",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Potent",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "9BhjixfV7OfWOI2d",
+  "sort": 1000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "Ojss3DSNrqLBxvNg",
+  "_key": "!items!Ojss3DSNrqLBxvNg",
+  "name": "Visible Mutation",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Choose one at Rank 1. Each Degeneration you take grants one more, to a maximum of three. You cannot choose the same one twice. Natural attack damage is for a Medium creature.</p><ul><li><strong>Claws or fangs:</strong> two claws (1d4 each, primary) or a bite (1d6, primary).</li> <li><strong>Horns:</strong> a gore (1d6, primary).</li> <li><strong>Stinger:</strong> a sting (1d4, primary).</li> <li><strong>Pincer:</strong> a pincer (1d6, primary).</li> <li><strong>Heavy tail:</strong> a tail slap (1d6, secondary).</li> <li><strong>Tentacle:</strong> a tentacle (1d4, secondary), and a +2 origin bonus on combat maneuver checks to grapple.</li> <li><strong>Quills:</strong> a creature that grapples you, or hits you with an unarmed strike or natural weapon, takes 1d4 piercing damage, once per round.</li> <li><strong>A prehensile tongue, tail or tendril:</strong> it can hold an object, and it retrieves a stowed item as a swift action.</li> <li><strong>Vestigial wings:</strong> with a DC 15 Fly check you fall safely, and with a second DC 15 check you glide 5 ft. sideways for every 20 ft. you fall.</li> <li><strong>Altered eyes:</strong> darkvision 60 ft.</li> <li><strong>Extra eyes:</strong> a +2 origin bonus on Perception checks, and low-light vision.</li> <li><strong>Gills:</strong> you breathe water as well as air, and you gain a swim speed of 20 ft.</li> <li><strong>Clinging pads:</strong> a climb speed of 20 ft.</li> <li><strong>Chameleon skin:</strong> a +4 origin bonus on Stealth checks if you have not moved since the start of your last turn.</li> <li><strong>Hardened hide:</strong> a +1 natural armor bonus to AC.</li></ul>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Abnormal",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Auxiliary",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "9BhjixfV7OfWOI2d",
+  "sort": 1100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "cOG3VoFn8RKF08O9",
+  "_key": "!items!cOG3VoFn8RKF08O9",
+  "name": "Inured to Sickness",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a +2 origin bonus on saving throws against poison and disease.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Abnormal",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Auxiliary",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "9BhjixfV7OfWOI2d",
+  "sort": 1200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "05lBwAu36rRxAIUj",
+  "_key": "!items!05lBwAu36rRxAIUj",
+  "name": "Winter Blood",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain resistance 5 to cold and resistance 5 to fire.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Abnormal",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Auxiliary",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "9BhjixfV7OfWOI2d",
+  "sort": 1300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "uRFkgjDg6iTdINNC",
+  "_key": "!items!uRFkgjDg6iTdINNC",
+  "name": "Mutant Glow",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>As a move action, you make your mutation shed light like a torch. Suppressing or resuming it is a move or swift action.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Abnormal",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Utility",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "9BhjixfV7OfWOI2d",
+  "sort": 1400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "jTedQrM48t1Tnywr",
+  "_key": "!items!jTedQrM48t1Tnywr",
+  "name": "Vast-Hardened",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a +4 origin bonus on Constitution checks and Fortitude saves against fatigue, exhaustion and nonlethal damage from forced marches, starvation, thirst and extreme heat or cold.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Abnormal",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Utility",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "9BhjixfV7OfWOI2d",
+  "sort": 1500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "ZaIYBTRo3Hdvntql",
+  "_key": "!items!ZaIYBTRo3Hdvntql",
+  "name": "Constant Glow",
+  "type": "talent",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p>Your mutation never stops glowing. You always shed light like a torch and cannot suppress it, and you take a −4 penalty on Stealth checks.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Abnormal",
+   "kind": "origin",
+   "role": "drawback",
+   "tags": "Degeneration",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "9BhjixfV7OfWOI2d",
+  "sort": 1600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "pbT32oQt0GAhfqqv",
+  "_key": "!items!pbT32oQt0GAhfqqv",
+  "name": "Disfigured Appearance",
+  "type": "talent",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p>You take a −2 penalty on Bluff and Diplomacy checks.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Abnormal",
+   "kind": "origin",
+   "role": "drawback",
+   "tags": "Degeneration",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "9BhjixfV7OfWOI2d",
+  "sort": 1700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "laK5CIEgQhOm2NAJ",
+  "_key": "!items!laK5CIEgQhOm2NAJ",
+  "name": "Fevered Metabolism",
+  "type": "talent",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p>You need twice as much food and water as others your size, and you take a −4 penalty on checks and saves against starvation and thirst.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Abnormal",
+   "kind": "origin",
+   "role": "drawback",
+   "tags": "Degeneration",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "9BhjixfV7OfWOI2d",
+  "sort": 1800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "kZK3jrM9cuhlrwoT",
+  "_key": "!items!kZK3jrM9cuhlrwoT",
+  "name": "Glass Bones",
+  "type": "talent",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p>When a critical hit deals extra WP to you, it deals 1 more.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Abnormal",
+   "kind": "origin",
+   "role": "drawback",
+   "tags": "Degeneration",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "9BhjixfV7OfWOI2d",
+  "sort": 1900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "0uUd40WgpgjZ1N5s",
+  "_key": "!items!0uUd40WgpgjZ1N5s",
+  "name": "Light-Sensitive",
+  "type": "talent",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p>You are dazzled in bright light: the Vast's sun, the Banded Star's glare, or within the bright radius of a strong light source.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Abnormal",
+   "kind": "origin",
+   "role": "drawback",
+   "tags": "Degeneration",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "9BhjixfV7OfWOI2d",
+  "sort": 2000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "6eqYL6S2Ru8oJoTV",
+  "_key": "!items!6eqYL6S2Ru8oJoTV",
+  "name": "Running Hot",
+  "type": "talent",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p>Anything that senses radiation, such as Radiance's sensing abilities or a dosimeter, notices you within 60 ft., and you cannot hide from it.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Abnormal",
+   "kind": "origin",
+   "role": "drawback",
+   "tags": "Degeneration",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "9BhjixfV7OfWOI2d",
+  "sort": 2100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "cvEmSDWTpQUOSife",
+  "_key": "!items!cvEmSDWTpQUOSife",
+  "name": "Shallow Breath",
+  "type": "talent",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p>You can hold your breath for half as long as normal, and you take a −2 penalty on saving throws against inhaled poisons, gases and smoke.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Abnormal",
+   "kind": "origin",
+   "role": "drawback",
+   "tags": "Degeneration",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "9BhjixfV7OfWOI2d",
+  "sort": 2200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "lyU0Pehe2R8cx1UC",
+  "_key": "!items!lyU0Pehe2R8cx1UC",
+  "name": "Twisted Gait",
+  "type": "talent",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p>Your base speed is reduced by 5 ft.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Abnormal",
+   "kind": "origin",
+   "role": "drawback",
+   "tags": "Degeneration",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "9BhjixfV7OfWOI2d",
+  "sort": 2300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "AZfr6Qrn9ndK0oax",
+  "_key": "!folders!AZfr6Qrn9ndK0oax",
+  "name": "Beastkin",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 300000,
+  "color": "#f2b043",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "OCQ0NFZ7CWBOQg1D",
+  "_key": "!items!OCQ0NFZ7CWBOQg1D",
+  "name": "Claws and Fangs",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Choose at Rank 1: two claws or a bite. Your claws are primary natural attacks that deal 1d6 damage each, or your bite is a primary natural attack that deals 1d8 damage, one size larger than normal.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Beastkin",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Potent",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "AZfr6Qrn9ndK0oax",
+  "sort": 2500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "OqLNoKgTwuTBDNJ7",
+  "_key": "!items!OqLNoKgTwuTBDNJ7",
+  "name": "The Nose Knows",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain the scent special quality.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Beastkin",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Potent",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "AZfr6Qrn9ndK0oax",
+  "sort": 2600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "vCsqGEU9oYkclUxU",
+  "_key": "!items!vCsqGEU9oYkclUxU",
+  "name": "Hunting Burst",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Your speeds increase by 10 ft. when you charge, run or withdraw.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Beastkin",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Auxiliary",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "AZfr6Qrn9ndK0oax",
+  "sort": 2700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "20XXpuKvKJbUOYPU",
+  "_key": "!items!20XXpuKvKJbUOYPU",
+  "name": "Heritage",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Choose one at Rank 1, by your animal heritage:</p><ul><li><strong>Climber</strong> (felines, primates): a climb speed of 20 ft.</li> <li><strong>Swimmer</strong> (otters, seals): a swim speed of 30 ft., a +8 origin bonus on Swim checks, and you hold your breath ten times as long.</li> <li><strong>Glider</strong> (bats, flying squirrels): with a DC 15 Fly check you fall safely, and with a second DC 15 check you glide 5 ft. sideways for every 20 ft. you fall.</li> <li><strong>Runner</strong> (canines, hoofed heritages): your base speed increases by 5 ft.</li> <li><strong>Hide</strong> (bears, pangolins): a +1 natural armor bonus to AC.</li></ul>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Beastkin",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Auxiliary",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "AZfr6Qrn9ndK0oax",
+  "sort": 2800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "SQpQv6AImCpcJMNQ",
+  "_key": "!items!SQpQv6AImCpcJMNQ",
+  "name": "Eyeshine",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain darkvision 60 ft.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Beastkin",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Auxiliary",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "AZfr6Qrn9ndK0oax",
+  "sort": 2900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "4iT53YQ9f01XIigp",
+  "_key": "!items!4iT53YQ9f01XIigp",
+  "name": "Keen Ears",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a +2 origin bonus on Perception checks, and low-light vision.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Beastkin",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Utility",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "AZfr6Qrn9ndK0oax",
+  "sort": 3000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "5GSApp9pdHxseAsC",
+  "_key": "!items!5GSApp9pdHxseAsC",
+  "name": "Wild Heart",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a +2 origin bonus on Acrobatics and Survival checks.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Beastkin",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Utility",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "AZfr6Qrn9ndK0oax",
+  "sort": 3100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "6QY5Zpw0c6eH2EKU",
+  "_key": "!folders!6QY5Zpw0c6eH2EKU",
+  "name": "Numen",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 400000,
+  "color": "#f2b043",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "GMfnVXTtBb0HgDb2",
+  "_key": "!items!GMfnVXTtBb0HgDb2",
+  "name": "Native Signal",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a +2 origin bonus on saving throws against Weaving and Radiation effects.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Numen",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Potent",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "6QY5Zpw0c6eH2EKU",
+  "sort": 3300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "FvqnImMSGOGhTbPk",
+  "_key": "!items!FvqnImMSGOGhTbPk",
+  "name": "Birthright",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Choose one sphere of your filigree's magic: a Weaving sphere if your filigree carries the network, a Radiation sphere if it carries radiation, or a Shared sphere for either. You gain a +2 origin bonus to your caster level with it, to a maximum of your Hit Dice.</p><p>A Numen with no casting class can take Specialized Training, a bonus feat, in place of this talent.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Numen",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Potent",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "6QY5Zpw0c6eH2EKU",
+  "sort": 3400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "jzZTUzj1OS3TqJkV",
+  "_key": "!items!jzZTUzj1OS3TqJkV",
+  "name": "Mended by Either",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Weaving repair, such as Patch's, can restore your WP. Radiation healing and medicine work on you as they do on any living creature.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Numen",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Auxiliary",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "6QY5Zpw0c6eH2EKU",
+  "sort": 3500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "SIgiynru7yFYTZ20",
+  "_key": "!items!SIgiynru7yFYTZ20",
+  "name": "Nanite Sense",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You feel the SINs around you move, giving you blindsense 10 ft. In a Corroded zone its range is 5 ft., and in a Dead zone it does not work.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Numen",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Auxiliary",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "6QY5Zpw0c6eH2EKU",
+  "sort": 3600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "cshTeSFKb4E623Cc",
+  "_key": "!items!cshTeSFKb4E623Cc",
+  "name": "Grounded",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain resistance 5 to electricity and resistance 5 to fire.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Numen",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Auxiliary",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "6QY5Zpw0c6eH2EKU",
+  "sort": 3700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "bQlTm2TTRyc0xBSu",
+  "_key": "!items!bQlTm2TTRyc0xBSu",
+  "name": "Filigree Glow",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>As a move action, you make your filigree shed light like a torch, in its own color. Suppressing or resuming it is a move or swift action.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Numen",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Utility",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "6QY5Zpw0c6eH2EKU",
+  "sort": 3800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "t7FvUR2dLp4UsqKN",
+  "_key": "!items!t7FvUR2dLp4UsqKN",
+  "name": "Whisper Channel",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You can communicate telepathically with any creature within 30 ft. that shares a language with you. In a Corroded zone the range is 15 ft., and in a Dead zone it does not work.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "Numen",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Utility",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "6QY5Zpw0c6eH2EKU",
+  "sort": 3900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "py7PHFeA6YJndAom",
+  "_key": "!folders!py7PHFeA6YJndAom",
+  "name": "DEVIL",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 500000,
+  "color": "#f2b043",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "bp4IVfQm4uC3btSl",
+  "_key": "!items!bp4IVfQm4uC3btSl",
+  "name": "Skill Package",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Choose one skill. Your ranks in it equal your Hit Dice, and they rise with each Rank.</p><p>With 8 hours at a terminal, you can uninstall the package and install another, choosing a new skill. You can do this once per week.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "DEVIL",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Potent",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "py7PHFeA6YJndAom",
+  "sort": 4100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "a3e0Vc0VbqAqH8ct",
+  "_key": "!items!a3e0Vc0VbqAqH8ct",
+  "name": "Distributed Core",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Your Core's functions are spread through the frame. When you are hit by a critical hit or sneak attack, there is a 20% chance that it is negated and deals normal damage instead. A negated critical hit deals no extra WP and does not make you Disrupted.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "DEVIL",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Potent",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "py7PHFeA6YJndAom",
+  "sort": 4200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "kltpPimWrvVLkv3U",
+  "_key": "!items!kltpPimWrvVLkv3U",
+  "name": "Data Tail",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Your cable tail can hold an object, and it retrieves a stowed item as a swift action. Plugging it into a terminal, vehicle or DAEMON is a move action; while plugged in, you gain a +2 origin bonus on Computer Use and Disable Device checks against what it is plugged into.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "DEVIL",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Auxiliary",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "py7PHFeA6YJndAom",
+  "sort": 4300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "1CcIxWTcM2n91TXT",
+  "_key": "!items!1CcIxWTcM2n91TXT",
+  "name": "Hardened Firmware",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a +2 origin bonus on saving throws against Intrusion programs and other effects that target a synthetic mind.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "DEVIL",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Auxiliary",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "py7PHFeA6YJndAom",
+  "sort": 4400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "dR5kJ6WTUlYHcSBD",
+  "_key": "!items!dR5kJ6WTUlYHcSBD",
+  "name": "Optics",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain darkvision 60 ft.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "DEVIL",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Auxiliary",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "py7PHFeA6YJndAom",
+  "sort": 4500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "jyUzYRo5xxlrgts7",
+  "_key": "!items!jyUzYRo5xxlrgts7",
+  "name": "Capsule-Fed",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>An hour plugged into the Citadel's power, which comes free with every citizen's daily allotment, or one Capsule Battery in the Vast, can replace a day of food and water for you.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "DEVIL",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Utility",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "py7PHFeA6YJndAom",
+  "sort": 4600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "OnFdfPzx3HQQLQQo",
+  "_key": "!items!OnFdfPzx3HQQLQQo",
+  "name": "Sleep Mode",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Once per day, 2 hours in sleep mode count as 8 hours of sleep.</p>",
+   "source": "Silicon & Solstice rules",
+   "sphere": "DEVIL",
+   "kind": "origin",
+   "role": "talent",
+   "tags": "Utility",
+   "free": true,
+   "legendary": false,
+   "advanced": false,
+   "action": "",
+   "cost": "",
+   "prerequisites": ""
+  },
+  "effects": [],
+  "folder": "py7PHFeA6YJndAom",
+  "sort": 4700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.4.0",
+   "coreVersion": "13"
+  }
+ }
+]

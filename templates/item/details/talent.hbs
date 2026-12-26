@@ -1,10 +1,12 @@
 <div class="details-grid">
   <div class="form-row"><label>Kind</label><select name="system.kind">{{selectOptions config.talentKinds selected=system.kind}}</select></div>
+  <div class="form-row"><label>Entry</label><select name="system.role">{{selectOptions config.talentRoles selected=system.role}}</select></div>
   <div class="form-row"><label>Sphere</label><input type="text" name="system.sphere" value="{{system.sphere}}" placeholder="Ruin, Vanguard, Aptitude..."></div>
   <div class="form-row"><label>Tags</label><input type="text" name="system.tags" value="{{system.tags}}" placeholder="(breach), base, package..."></div>
   <div class="form-row"><label>Action</label><input type="text" name="system.action" value="{{system.action}}" placeholder="Standard, swift..."></div>
   <div class="form-row"><label>Cost</label><input type="text" name="system.cost" value="{{system.cost}}" placeholder="1 sp, martial focus..."></div>
   <div class="form-row"><label>Free</label><input type="checkbox" name="system.free" {{checked system.free}}><span class="hint">Granted by tradition, class or drawback</span></div>
   <div class="form-row"><label>Legendary</label><input type="checkbox" name="system.legendary" {{checked system.legendary}}></div>
+  <div class="form-row"><label>Advanced</label><input type="checkbox" name="system.advanced" {{checked system.advanced}}></div>
   <div class="form-row wide"><label>Prerequisites</label><input type="text" name="system.prerequisites" value="{{system.prerequisites}}"></div>
 </div>

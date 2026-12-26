@@ -2,7 +2,7 @@
   "id": "silicon-and-solstice",
   "title": "Silicon & Solstice",
   "description": "Character sheets and rolls for Silicon & Solstice, a post-post-apocalyptic solarpunk setting on a modified Pathfinder 1e base (Wounds & Vigor, Spheres of Power, Spheres of Might).",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "compatibility": {
     "minimum": "13",
     "verified": "13"
@@ -93,7 +93,7 @@
   "url": "https://github.com/Sweetbabyred/silicon-and-solstice",
   "readme": "https://github.com/Sweetbabyred/silicon-and-solstice/blob/main/README.md",
   "manifest": "https://github.com/Sweetbabyred/silicon-and-solstice/releases/latest/download/system.json",
-  "download": "https://github.com/Sweetbabyred/silicon-and-solstice/releases/download/v0.3.0/silicon-and-solstice.zip",
+  "download": "https://github.com/Sweetbabyred/silicon-and-solstice/releases/download/v0.4.0/silicon-and-solstice.zip",
   "packs": [
     {
       "name": "classes",
@@ -138,6 +138,39 @@
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
+    },
+    {
+      "name": "magic-talents",
+      "label": "Magic Spheres & Talents",
+      "path": "packs/magic-talents",
+      "type": "Item",
+      "system": "silicon-and-solstice",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "combat-talents",
+      "label": "Combat Spheres & Talents",
+      "path": "packs/combat-talents",
+      "type": "Item",
+      "system": "silicon-and-solstice",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "origin-talents",
+      "label": "Origin Talents",
+      "path": "packs/origin-talents",
+      "type": "Item",
+      "system": "silicon-and-solstice",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "packFolders": [
@@ -149,7 +182,10 @@
         "classes",
         "races",
         "weapons",
-        "armor"
+        "armor",
+        "magic-talents",
+        "combat-talents",
+        "origin-talents"
       ]
     }
   ]

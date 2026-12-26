@@ -414,4 +414,11 @@ body.sns-ui .application input[type="checkbox"]:checked {
 /* Compendium text and prices */
 .sns.sheet input[type="number"][name="system.cost"] { width: 84px; }
 .sns.sheet .editor-panel table td { text-align: left; padding: 4px 6px; }
-.sns.sheet .editor-panel table td:first-child { width: 44px; text-align: center; font-family: var(--sns-mono); color: var(--sns-sun); }
+.sns.sheet .editor-panel table td:first-child { color: var(--sns-bright); }
+.sns.sheet .editor-panel table th { text-align: left; padding: 4px 6px; }
+
+/* Talent rows */
+.sns .item-row .tag { max-width: 200px; overflow: hidden; text-overflow: ellipsis; display: inline-block; }
+.sns .tag.role { color: var(--sns-ground); background: var(--sns-sun); border-color: var(--sns-sun); }
+.sns .tag.drawback { color: var(--sns-signal); border-color: rgba(255, 92, 143, 0.5); }
+.sns.sheet .editor-panel h4 { font: 600 13px var(--sns-display); letter-spacing: 0.04em; text-transform: none; color: var(--sns-sun); }

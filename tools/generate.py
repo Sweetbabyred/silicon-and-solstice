@@ -201,3 +201,61 @@ for section, r in rows("armor.txt"):
         "mods": "", "properties": special, "proficient": True})
 assert used == N.keys(), used ^ N.keys()
 p.save()
+
+# ---------------------------------------------------------------- talents (from tools/import_wiki.py)
+D = json.loads((C / "talents.json").read_text())
+PACK = {"magic": "magic-talents", "combat": "combat-talents"}
+MAGIC = {"shared": ("Shared", "#f2b043"), "weave": ("Weaving", "#45d0b3"), "rad": ("Radiation", "#b9d84a"), "martial": ("", "#ff8f3f")}
+ROLE_IMG = {"sphere": "aura", "base": "book", "package": "chest", "talent": "upgrade", "drawback": "hazard"}
+sphere_id = {s["id"]: fid(PACK[s["kind"]], s["id"]) for s in D["spheres"]}
+kind_of = {s["id"]: s["kind"] for s in D["spheres"]}
+def link(h):
+    def one(m):
+        i, label = m[1], m[2]
+        return f"@UUID[Compendium.silicon-and-solstice.{PACK[kind_of[i]]}.Item.{sphere_id[i]}]{{{re.sub('<[^>]+>', '', label)}}}" if i in sphere_id else label
+    return re.sub(r"\{\{([\w-]+)\|(.*?)\}\}", one, h)
+def specline(t, skip=("Action", "Cost")):
+    bits = [f"<strong>{k}:</strong> {html.escape(v, quote=False)}" for k, v in t["spec"].items() if k not in skip]
+    return f"<p>{' · '.join(bits)}</p>" if bits else ""
+def tidy(tag, extra=""):
+    for w in ("Legendary", "Base ability", "[advanced]", "Drawback", "Package · ", "Package"): tag = tag.replace(w, "")
+    return " ".join(x for x in (extra, re.sub(r"\s+", " ", tag).strip()) if x)
+def system(t, sphere, kind, role, desc, extra=""):
+    return {"description": desc, "source": "Silicon & Solstice rules", "sphere": sphere, "kind": kind, "role": role, "tags": tidy(t["tags"], extra),
+            "free": role in ("base", "package", "drawback"), "legendary": t["legendary"], "advanced": t["advanced"],
+            "action": t["spec"].get("Action", ""), "cost": t["spec"].get("Cost", ""), "prerequisites": t["prereq"]}
+
+for kind in ("magic", "combat"):
+    p = Pack(PACK[kind])
+    order = {"shared": 0, "weave": 1, "rad": 2, "martial": 0}
+    for s in sorted((s for s in D["spheres"] if s["kind"] == kind), key=lambda s: (order[s["magic"]], s["name"])):
+        label, color = MAGIC[s["magic"]]
+        f = p.folder(f"{s['name']} ({label})" if label else s["name"], color)
+        by = {t["name"]: t for t in s["talents"]}
+        body = f"<p><em>{html.escape(s['lede'], quote=False)}</em></p>"
+        if s["facts"]: body += "<ul>" + "".join(f"<li><strong>{k}:</strong> {html.escape(v, quote=False)}</li>" for k, v in s["facts"].items()) + "</ul>"
+        for sec in s["sections"]:
+            rules = re.sub(r"(<h3>[^<]*</h3>)+(?=<h3>|$)", "", sec["rules"])   # headings that only introduced talent cards
+            rules = rules.replace("<h3>", "<h4>").replace("</h3>", "</h4>")
+            cards = ""
+            for t in (by[n] for n in sec["talents"] if by[n]["role"] in ("base", "package")):
+                bits = [f"<strong>{k}:</strong> {html.escape(v, quote=False)}" for k, v in t["spec"].items()]
+                note = tidy(t["tags"]) or ("Package" if t["role"] == "package" else "")
+                cards += f"<h4>{html.escape(t['name'], quote=False)}{f' ({html.escape(note, quote=False)})' if note else ''}</h4>" + (f"<p>{' · '.join(bits)}</p>" if bits else "") + t["html"]
+            if rules or cards: body += f"<h3>{html.escape(sec['title'], quote=False)}</h3>{rules}{cards}"
+        blank = {"tags": "", "legendary": False, "advanced": False, "spec": {}, "prereq": ""}
+        p.item(f, "talent", f"{s['name']} Sphere", ROLE_IMG["sphere"], system(blank, s["name"], kind, "sphere", link(body), label))
+        p.docs[-1]["_id"] = sphere_id[s["id"]]; p.docs[-1]["_key"] = f"!items!{sphere_id[s['id']]}"
+        for t in s["talents"]:
+            only = "Weaving" if "SIN Weaving" in t["section"] else "Radiation" if t["section"].startswith("Radiation") else ""
+            p.item(f, "talent", t["name"], "sun" if t["legendary"] else ROLE_IMG[t["role"]], system(t, s["name"], kind, t["role"], link(specline(t) + t["html"]), only if s["magic"] == "shared" else ""))
+            i = fid(p.name, s["id"], t["name"]); p.docs[-1]["_id"] = i; p.docs[-1]["_key"] = f"!items!{i}"
+    p.save()
+
+p = Pack("origin-talents")
+for o in D["origins"]:
+    f = p.folder(o["race"])
+    degen = o["tags"] == "Degeneration"
+    p.item(f, "talent", o["name"], "hazard" if degen else "upgrade", dict(system(o, o["race"], "origin", "drawback" if degen else "talent", link(specline(o) + o["html"])), free=True))
+    i = fid(p.name, o["race"], o["name"]); p.docs[-1]["_id"] = i; p.docs[-1]["_key"] = f"!items!{i}"
+p.save()

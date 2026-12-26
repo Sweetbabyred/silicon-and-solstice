@@ -2,10 +2,16 @@
   <img src="{{img}}" alt="">
   <a class="name" data-action="itemEdit">{{name}}</a>
   <span class="tags">
-    {{#if system.free}}<span class="tag free" title="Granted free: doesn't count against your talents">free</span>{{/if}}
+    {{#if (eq system.role "sphere")}}<span class="tag role">sphere</span>{{/if}}
+    {{#if (eq system.role "base")}}<span class="tag free" title="Comes with the sphere">base</span>{{/if}}
+    {{#if (eq system.role "package")}}<span class="tag free" title="Comes with the sphere, or a talent that grants another">package</span>{{/if}}
+    {{#if (eq system.role "drawback")}}{{#unless (eq system.kind "origin")}}<span class="tag drawback" title="Grants a bonus talent in this sphere">drawback</span>{{/unless}}{{/if}}
+    {{#if (eq system.role "talent")}}{{#if system.free}}{{#unless (eq system.kind "origin")}}<span class="tag free" title="Granted free: doesn't count against your talents">free</span>{{/unless}}{{/if}}{{/if}}
+    {{#if system.tags}}<span class="tag" title="{{system.tags}}">{{system.tags}}</span>{{/if}}
+    {{#if system.advanced}}<span class="tag legendary">advanced</span>{{/if}}
     {{#if system.legendary}}<span class="tag legendary">legendary</span>{{/if}}
-    {{#if system.action}}<span class="tag">{{system.action}}</span>{{/if}}
-    {{#if system.cost}}<span class="tag">{{system.cost}}</span>{{/if}}
+    {{#if system.action}}<span class="tag" title="{{system.action}}">{{system.action}}</span>{{/if}}
+    {{#if system.cost}}<span class="tag" title="{{system.cost}}">{{system.cost}}</span>{{/if}}
   </span>
   <span class="controls">
     <a data-action="itemChat" title="Post to chat"><i class="fa-solid fa-comment"></i></a>

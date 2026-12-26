@@ -24,12 +24,14 @@ The whole of Foundry is restyled to match the Silicon & Solstice Wiki: the under
 Open the **Compendium Packs** tab in the sidebar and look in the **Silicon & Solstice** folder. Drag any entry onto a character sheet.
 
 - **Classes:** the twelve classes, with a table of features by Rank. Raise the Rank on the Features tab.
-- **Races:** the five races, with their origin talents. A Human asks which ability score to raise.
+- **Races:** the five races. Dropping one adds its origin talents too, and removing or replacing it takes them away. A Human asks which ability score to raise.
 - **Weapons & Ammunition** and **Armor & Shields:** ready to roll or wear. Tick *Worn* for armor on the Combat tab.
+- **Magic Spheres & Talents** and **Combat Spheres & Talents:** one folder per sphere. Drag the **sphere** first: it costs one talent and holds the full text of its base abilities and packages. Then add talents. Base abilities and packages are also there as free entries, for a quick button on the sheet. Each sphere drawback adds a talent to your budget.
+- **Origin Talents:** by race, including the Abnormal's Degenerations, which you add yourself.
 
 After adding a class, press **Rest** once to fill BP and spell points.
 
-To change an entry, edit the files in `tools/content/`, run `python3 tools/generate.py`, and commit the result. The release Action compiles and checks the compendiums.
+To change an entry, edit the files in `tools/content/`, run `python3 tools/generate.py`, and commit the result. Talents come from the wiki: `python3 -I tools/import_wiki.py path/to/index.html` refreshes `tools/content/talents.json` first (it skips GM notes). The release Action compiles and checks the compendiums.
 
 ## Building a Reclaimer
 
@@ -70,7 +72,8 @@ Tip: build each class, race, weapon and talent once in the **Items** sidebar, th
 ## Not yet (planned)
 
 - NPC, DAEMON and vehicle sheets.
-- Compendiums for talents, feats, other gear, Hypertech, cybernetics and class features.
+- Compendiums for casting and martial traditions, feats, other gear, Hypertech, cybernetics and class features.
+- Skill-specific armor check penalties, and class spheres that use full Rank as caster level.
 - Hypertech and feat bonuses applied automatically (type them into the Bonus/Misc fields for now).
 
 ## Updating

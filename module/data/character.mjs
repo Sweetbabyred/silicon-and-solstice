@@ -275,16 +275,20 @@ export class CharacterData extends foundry.abstract.TypeDataModel {
     m.dc = 10 + Math.floor(m.cl / 2) + m.abilityMod;
     m.concentration = m.cl + m.abilityMod;
     m.sp.max = Math.max(0, (castingLevels > 0 ? castingLevels + m.abilityMod : 0) + m.sp.bonus);
-    m.talentsAvailable = (castingLevels > 0 ? 2 + classCL : 0) + m.talentBonus;
-    m.talentsUsed = items.filter(i => i.type === "talent" && i.system.kind === "magic" && !i.system.free).length;
+    // A sphere costs a talent and brings its base abilities; each drawback grants one back.
+    const talents = kind => items.filter(i => i.type === "talent" && i.system.kind === kind);
+    const paid = kind => talents(kind).filter(i => !i.system.free && ["sphere", "talent"].includes(i.system.role)).length;
+    const drawbacks = kind => talents(kind).filter(i => i.system.role === "drawback").length;
+    m.talentsAvailable = (castingLevels > 0 ? 2 + classCL : 0) + m.talentBonus + drawbacks("magic");
+    m.talentsUsed = paid("magic");
 
     /* ----- Martial (Spheres of Might) ----- */
     const mt = this.martial;
     mt.abilityKey = mt.ability || practitionerFromClass;
     mt.practitionerMod = mt.abilityKey ? mod(mt.abilityKey) : 0;
     mt.dc = 10 + Math.floor(at.bab.total / 2) + mt.practitionerMod;
-    mt.talentsAvailable = combatTalents + mt.talentBonus;
-    mt.talentsUsed = items.filter(i => i.type === "talent" && i.system.kind === "combat" && !i.system.free).length;
+    mt.talentsAvailable = combatTalents + mt.talentBonus + drawbacks("combat");
+    mt.talentsUsed = paid("combat");
 
     /* ----- Skills ----- */
     const isClass = key => classSkillSet.has(key) || this.skills[key]?.classSkill;
