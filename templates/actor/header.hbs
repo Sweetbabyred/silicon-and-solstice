@@ -1,0 +1,36 @@
+<header class="sns-header">
+  <figure class="portrait-frame"><img src="{{actor.img}}" alt="{{actor.name}}" data-action="editPortrait" title="Change portrait"></figure>
+  <div class="identity">
+    <div class="procline">
+      <span class="proc">{{rin.proc}}</span>
+      <a class="uplink {{rin.uplink.cls}}" data-action="cycleNetwork" title="Network state here (click to change)">{{rin.uplink.label}}</a>
+    </div>
+    <input class="name" type="text" name="name" value="{{actor.name}}" placeholder="Name">
+    <div class="chips">
+      {{#if rin.raceChip}}<span class="chip">{{rin.raceChip.label}}</span>{{else}}<span class="chip dashed">No race on file</span>{{/if}}
+      {{#each rin.classChips}}<span class="chip {{kind}}">{{label}}</span>{{else}}<span class="chip dashed">No class on file</span>{{/each}}
+      {{#if rin.magicChip}}<span class="chip {{rin.magicChip.kind}}">{{rin.magicChip.label}}</span>{{/if}}
+      {{#each rin.status}}<span class="chip {{cls}}">{{label}}</span>{{/each}}
+    </div>
+    <div class="quick-stats">
+      <div class="stat wp" title="Wound Points (threshold {{system.health.wp.threshold}})">
+        <label>WP</label><span>{{system.health.wp.value}}<small>/{{system.health.wp.max}}</small></span>
+      </div>
+      <div class="stat bp" title="Barrier Points">
+        <label>BP</label><span>{{system.health.bp.value}}<small>/{{system.health.bp.max}}</small>{{#if system.health.bp.temp}}<small class="temp"> +{{system.health.bp.temp}}</small>{{/if}}</span>
+      </div>
+      <div class="stat" title="AC / touch / flat-footed">
+        <label>AC · T · FF</label><span>{{system.attributes.ac.total}}<small> {{system.attributes.ac.touch}} · {{system.attributes.ac.flat}}</small></span>
+      </div>
+      <div class="stat rollable" data-action="rollInit" title="Roll initiative">
+        <label>Init</label><span>{{labels.init}}</span>
+      </div>
+      <div class="stat" title="Speed">
+        <label>Speed</label><span>{{system.attributes.speed.total}}<small> ft</small></span>
+      </div>
+      <div class="stat" title="Base attack bonus">
+        <label>BAB</label><span>{{labels.bab}}</span>
+      </div>
+    </div>
+  </div>
+</header>

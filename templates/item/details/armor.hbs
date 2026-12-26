@@ -1,0 +1,18 @@
+<div class="details-grid">
+  <div class="form-row"><label>Category</label><select name="system.category">{{selectOptions config.armorCategories selected=system.category}}</select></div>
+  <div class="form-row"><label>Material</label><select name="system.material">{{selectOptions config.armorMaterials selected=system.material}}</select></div>
+  <div class="form-row"><label>Armor / shield bonus</label><input type="number" name="system.armorBonus" value="{{system.armorBonus}}" min="0"></div>
+  <div class="form-row"><label>Enhancement</label><input type="number" name="system.enhancement" value="{{system.enhancement}}" min="0"></div>
+  <div class="form-row"><label>Max Dex</label><input type="number" name="system.maxDex" value="{{system.maxDex}}" min="0" placeholder="none"><span class="hint">blank = no limit</span></div>
+  <div class="form-row"><label>Armor check penalty</label><input type="number" name="system.acp" value="{{system.acp}}" max="0"></div>
+  <div class="form-row"><label>Spell failure %</label><input type="number" name="system.spellFailure" value="{{system.spellFailure}}" min="0" max="100"></div>
+  <div class="form-row"><label>Also counts vs touch</label><input type="checkbox" name="system.touch" {{checked system.touch}}><span class="hint">Hardlight shields</span></div>
+  <div class="form-row"><label>Charges</label><input type="number" name="system.charges.value" value="{{system.charges.value}}" min="0"> / <input type="number" name="system.charges.max" value="{{system.charges.max}}" min="0"></div>
+  <div class="form-row"><label>Worn</label><input type="checkbox" name="system.equipped" {{checked system.equipped}}></div>
+  <div class="form-row"><label>Proficient</label><input type="checkbox" name="system.proficient" {{checked system.proficient}}><span class="hint">ACP applies to attacks if not</span></div>
+  <div class="form-row wide"><label>Tech mods</label><input type="text" name="system.mods" value="{{system.mods}}" placeholder="Rebreather, Hazmat..."></div>
+  <div class="form-row wide"><label>Special</label><input type="text" name="system.properties" value="{{system.properties}}"></div>
+  <div class="form-row"><label>Weight (lb.)</label><input type="number" name="system.weight" value="{{system.weight}}" min="0" step="any"></div>
+  <div class="form-row"><label>Cost (ℂ𝕣)</label><input type="number" name="system.cost" value="{{system.cost}}" min="0"></div>
+</div>
+<p class="hint">Impervium stops 1/2/3 WP per attack (light/medium/heavy). Aurumite works like mithral.</p>

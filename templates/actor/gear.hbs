@@ -1,0 +1,90 @@
+<section class="tab gear {{tab.cssClass}}" data-group="primary" data-tab="gear">
+  <div class="combat-strip">
+    <div><label>Credits (digital)</label><span><input type="number" name="system.credits.digital" value="{{system.credits.digital}}" min="0"></span></div>
+    <div><label>Credstick</label><span><input type="number" name="system.credits.credstick" value="{{system.credits.credstick}}" min="0"></span></div>
+    <div><label>Total ℂ𝕣</label><span>{{snsNum system.credits.total}}</span></div>
+    <div title="Light {{system.encumbrance.light}} / medium {{system.encumbrance.medium}} / heavy {{system.encumbrance.heavy}} lb."><label>{{system.encumbrance.state}}</label><span>{{system.encumbrance.load}}<small> / {{system.encumbrance.heavy}} lb.</small></span></div>
+  </div>
+
+  <div class="panel">
+    <h3>Gear <a class="add" data-action="itemCreate" data-type="gear" title="Add gear"><i class="fa-solid fa-plus"></i></a></h3>
+    <table class="item-table">
+      <thead><tr><th></th><th>Item</th><th>Qty</th><th>Charges</th><th>Weight</th><th></th></tr></thead>
+      <tbody>
+        {{#each gear}}
+        <tr data-item-id="{{id}}" draggable="true">
+          <td class="img"><img src="{{img}}" alt=""></td>
+          <td class="name"><a data-action="itemEdit">{{name}}</a>{{#if system.category}}<div class="sub">{{system.category}}</div>{{/if}}</td>
+          <td><input type="number" data-item-field="system.quantity" value="{{system.quantity}}" min="0"></td>
+          <td class="charges">{{#if system.charges.max}}<input type="number" data-item-field="system.charges.value" value="{{system.charges.value}}" min="0"> / {{system.charges.max}}{{else}}—{{/if}}</td>
+          <td>{{system.weight}}</td>
+          <td class="controls">
+            <a data-action="itemChat" title="Post to chat"><i class="fa-solid fa-comment"></i></a>
+            <a data-action="itemEdit" title="Edit"><i class="fa-solid fa-pen"></i></a>
+            <a data-action="itemDelete" title="Delete"><i class="fa-solid fa-trash"></i></a>
+          </td>
+        </tr>
+        {{else}}
+        <tr><td colspan="6" class="empty">Inventory empty.</td></tr>
+        {{/each}}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="panel">
+    <h3>Hypertech <a class="add" data-action="itemCreate" data-type="hypertech" title="Add Hypertech"><i class="fa-solid fa-plus"></i></a></h3>
+    <table class="item-table">
+      <thead><tr><th></th><th>Item</th><th>Slot</th><th>CL</th><th>Charges</th><th>Worn</th><th></th></tr></thead>
+      <tbody>
+        {{#each hypertech}}
+        <tr data-item-id="{{id}}" draggable="true">
+          <td class="img"><img src="{{img}}" alt=""></td>
+          <td class="name"><a data-action="itemEdit">{{name}}</a>
+            <div class="sub">{{snsLookup @root.config.hypertechCategories system.category}}{{#if system.effect}} · {{system.effect}}{{/if}}{{#if system.woven}} · [Woven]{{/if}}</div></td>
+          <td>{{snsLookup @root.config.slots system.slot}}</td>
+          <td>{{#if system.casterLevel}}{{system.casterLevel}}{{else}}—{{/if}}</td>
+          <td class="charges">{{#if system.charges.max}}<input type="number" data-item-field="system.charges.value" value="{{system.charges.value}}" min="0"> / {{system.charges.max}}{{else}}—{{/if}}</td>
+          <td><input type="checkbox" data-item-field="system.equipped" {{checked system.equipped}}></td>
+          <td class="controls">
+            <a data-action="itemChat" title="Post to chat"><i class="fa-solid fa-comment"></i></a>
+            <a data-action="itemEdit" title="Edit"><i class="fa-solid fa-pen"></i></a>
+            <a data-action="itemDelete" title="Delete"><i class="fa-solid fa-trash"></i></a>
+          </td>
+        </tr>
+        {{else}}
+        <tr><td colspan="7" class="empty">No Hypertech registered.</td></tr>
+        {{/each}}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="panel">
+    <h3>
+      Cybernetics
+      <span class="count {{#if system.augmented}}over{{/if}}" title="Major cybernetics / Augmented Threshold (Cha modifier)">{{system.cyber.majors}} major / threshold {{system.cyber.threshold}}</span>
+      <a class="add" data-action="itemCreate" data-type="cybernetic" title="Add a cybernetic"><i class="fa-solid fa-plus"></i></a>
+    </h3>
+    <table class="item-table">
+      <thead><tr><th></th><th>Implant</th><th>Grade</th><th>Slot</th><th>Installed</th><th></th></tr></thead>
+      <tbody>
+        {{#each cybernetics}}
+        <tr data-item-id="{{id}}" draggable="true">
+          <td class="img"><img src="{{img}}" alt=""></td>
+          <td class="name"><a data-action="itemEdit">{{name}}</a>{{#if system.effect}}<div class="sub">{{system.effect}}</div>{{/if}}</td>
+          <td>{{snsLookup @root.config.cyberGrades system.grade}}</td>
+          <td>{{snsLookup @root.config.slots system.slot}}</td>
+          <td><input type="checkbox" data-item-field="system.installed" {{checked system.installed}}></td>
+          <td class="controls">
+            <a data-action="itemChat" title="Post to chat"><i class="fa-solid fa-comment"></i></a>
+            <a data-action="itemEdit" title="Edit"><i class="fa-solid fa-pen"></i></a>
+            <a data-action="itemDelete" title="Delete"><i class="fa-solid fa-trash"></i></a>
+          </td>
+        </tr>
+        {{else}}
+        <tr><td colspan="6" class="empty">No implants registered. Ocular Interface Implant assumed.</td></tr>
+        {{/each}}
+      </tbody>
+    </table>
+    {{#if system.augmented}}<p class="hint">You are <b>Augmented</b>: Weaving that targets constructs, and Intrusion, can reach you through your implants.</p>{{/if}}
+  </div>
+</section>

@@ -1,0 +1,15 @@
+<li class="item-row" data-item-id="{{id}}" draggable="true">
+  <img src="{{img}}" alt="">
+  <a class="name" data-action="itemEdit">{{name}}</a>
+  <span class="tags">
+    {{#if system.free}}<span class="tag free" title="Granted free: doesn't count against your talents">free</span>{{/if}}
+    {{#if system.legendary}}<span class="tag legendary">legendary</span>{{/if}}
+    {{#if system.action}}<span class="tag">{{system.action}}</span>{{/if}}
+    {{#if system.cost}}<span class="tag">{{system.cost}}</span>{{/if}}
+  </span>
+  <span class="controls">
+    <a data-action="itemChat" title="Post to chat"><i class="fa-solid fa-comment"></i></a>
+    <a data-action="itemEdit" title="Edit"><i class="fa-solid fa-pen"></i></a>
+    <a data-action="itemDelete" title="Delete"><i class="fa-solid fa-trash"></i></a>
+  </span>
+</li>

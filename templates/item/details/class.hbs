@@ -1,0 +1,25 @@
+<div class="details-grid">
+  <div class="form-row"><label>Rank in class</label><input type="number" name="system.levels" value="{{system.levels}}" min="0" max="20"></div>
+  <div class="form-row"><label>Role</label><input type="text" name="system.role" value="{{system.role}}"></div>
+  <div class="form-row"><label>Hit Die</label><select name="system.hd">{{selectOptions choices.hd selected=system.hd}}</select></div>
+  <div class="form-row"><label>Base attack</label><select name="system.bab">{{selectOptions config.babProgressions selected=system.bab}}</select></div>
+  <div class="form-row"><label>Skills per Rank</label><input type="number" name="system.skillsPerRank" value="{{system.skillsPerRank}}" min="0"></div>
+  <div class="form-row"><label>Good saves</label>
+    <span class="checks">
+      <label><input type="checkbox" name="system.saves.fort" {{checked system.saves.fort}}> Fort</label>
+      <label><input type="checkbox" name="system.saves.ref" {{checked system.saves.ref}}> Ref</label>
+      <label><input type="checkbox" name="system.saves.will" {{checked system.saves.will}}> Will</label>
+    </span></div>
+  <div class="form-row"><label>Casting</label><select name="system.casting">{{selectOptions config.castingProgressions selected=system.casting}}</select></div>
+  <div class="form-row"><label>Magic</label><select name="system.magicType">{{selectOptions config.magicTypes selected=system.magicType}}</select></div>
+  <div class="form-row"><label>Combat talents</label><select name="system.combatTalents">{{selectOptions config.combatTalentSchedules selected=system.combatTalents}}</select></div>
+  <div class="form-row"><label>Practitioner</label><select name="system.practitioner">{{selectOptions choices.practitioner selected=system.practitioner}}</select></div>
+  <div class="form-row"><label>Bonus sphere</label><input type="text" name="system.bonusSphere" value="{{system.bonusSphere}}"></div>
+</div>
+<h4>Class skills</h4>
+<div class="class-skills">
+  {{#each skillList}}
+  <label class="{{#if bg}}bg{{/if}}"><input type="checkbox" name="system.classSkills.{{key}}" {{checked on}}> {{label}}</label>
+  {{/each}}
+</div>
+<p class="hint">Lore is a class skill for everyone. A class with Craft or Perform also has Artistry.</p>

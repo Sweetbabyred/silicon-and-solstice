@@ -1,0 +1,96 @@
+<section class="tab combat {{tab.cssClass}}" data-group="primary" data-tab="combat">
+  <div class="combat-strip">
+    <div><label>BAB</label><span>{{labels.bab}}</span></div>
+    <div class="rollable" data-action="rollCMB"><label>CMB</label><span>{{labels.cmb}}</span></div>
+    <div><label>CMD</label><span>{{system.attributes.cmd.total}}</span></div>
+    <div class="rollable" data-action="rollInit"><label>Initiative</label><span>{{labels.init}}</span></div>
+    <div><label>Practitioner DC</label><span>{{system.martial.dc}}</span></div>
+    <div><label>Martial focus</label><span><input type="checkbox" name="system.martial.focus" {{checked system.martial.focus}}></span></div>
+  </div>
+
+  <div class="panel accent-sun">
+    <h3>Weapons <a class="add" data-action="itemCreate" data-type="weapon" title="Add a weapon"><i class="fa-solid fa-plus"></i></a></h3>
+    <table class="item-table weapons">
+      <thead><tr><th></th><th>Weapon</th><th>Attack</th><th>Damage</th><th>Crit</th><th>Charges</th><th></th></tr></thead>
+      <tbody>
+        {{#each weapons}}
+        <tr data-item-id="{{item.id}}" draggable="true">
+          <td class="img"><img src="{{item.img}}" alt=""></td>
+          <td class="name">
+            <a data-action="itemEdit">{{item.name}}</a>
+            <div class="sub">{{snsLookup @root.config.weaponFamilies item.system.family}} · {{item.system.damageType}}{{#if item.system.energy}} · touch{{/if}}{{#if item.system.penetrating}} · Pen {{item.system.penetrating}}{{/if}}{{#if item.system.burnThrough}} · BT {{item.system.burnThrough}}{{/if}}{{#if item.system.range}} · {{item.system.range}}{{/if}}</div>
+          </td>
+          <td><button type="button" class="roll-btn" data-action="attack" title="Roll attack">{{stats.attackLabel}}</button></td>
+          <td><button type="button" class="roll-btn" data-action="damage" title="Roll damage">{{stats.damageLabel}}</button></td>
+          <td><button type="button" class="roll-btn crit" data-action="critDamage" title="Roll critical damage">{{stats.threat}}</button></td>
+          <td class="charges">{{#if item.system.charges.max}}<input type="number" data-item-field="system.charges.value" value="{{item.system.charges.value}}" min="0"> / {{item.system.charges.max}}{{else}}—{{/if}}</td>
+          <td class="controls">
+            <a data-action="itemChat" title="Post to chat"><i class="fa-solid fa-comment"></i></a>
+            <a data-action="itemEdit" title="Edit"><i class="fa-solid fa-pen"></i></a>
+            <a data-action="itemDelete" title="Delete"><i class="fa-solid fa-trash"></i></a>
+          </td>
+        </tr>
+        {{else}}
+        <tr><td colspan="7" class="empty">No weapons on file. Drag one in, or use +.</td></tr>
+        {{/each}}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="two-col">
+    <div class="col">
+      <div class="panel">
+        <h3>Armor &amp; Shields <a class="add" data-action="itemCreate" data-type="armor" title="Add armor"><i class="fa-solid fa-plus"></i></a></h3>
+        <table class="item-table">
+          <thead><tr><th></th><th>Item</th><th>Bonus</th><th>Max Dex</th><th>ACP</th><th>Worn</th><th></th></tr></thead>
+          <tbody>
+            {{#each armor}}
+            <tr data-item-id="{{id}}" draggable="true">
+              <td class="img"><img src="{{img}}" alt=""></td>
+              <td class="name"><a data-action="itemEdit">{{name}}</a>
+                <div class="sub">{{snsLookup @root.config.armorCategories system.category}}{{#unless (eq system.material "standard")}} · {{snsLookup @root.config.armorMaterials system.material}}{{/unless}}{{#if system.touch}} · counts vs touch{{/if}}</div></td>
+              <td>+{{system.armorBonus}}{{#if system.enhancement}}+{{system.enhancement}}{{/if}}</td>
+              <td>{{#if (eq system.maxDex null)}}—{{else}}+{{system.maxDex}}{{/if}}</td>
+              <td>{{system.acp}}</td>
+              <td><input type="checkbox" data-item-field="system.equipped" {{checked system.equipped}}></td>
+              <td class="controls">
+                <a data-action="itemEdit" title="Edit"><i class="fa-solid fa-pen"></i></a>
+                <a data-action="itemDelete" title="Delete"><i class="fa-solid fa-trash"></i></a>
+              </td>
+            </tr>
+            {{else}}
+            <tr><td colspan="7" class="empty">No armor on file.</td></tr>
+            {{/each}}
+          </tbody>
+        </table>
+        <p class="hint">ACP {{system.armor.acp}}{{#if system.armor.maxDex includeZero=true}} · max Dex +{{system.armor.maxDex}}{{/if}} · spell failure {{system.armor.spellFailure}}% (Somatic Casting only){{#if system.armor.impervium}} · Impervium stops {{system.armor.impervium}} WP per attack{{/if}}</p>
+      </div>
+    </div>
+    <div class="col">
+      <div class="panel">
+        <h3>Armor Class</h3>
+        <table class="ac-table">
+          <tbody>
+            <tr><th>Armor</th><td class="derived">{{system.attributes.ac.armor}}</td><th>Shield</th><td class="derived">{{system.attributes.ac.shield}}</td></tr>
+            <tr><th>Dex</th><td class="derived">{{system.attributes.ac.dex}}</td><th>Size</th><td class="derived">{{system.attributes.ac.size}}</td></tr>
+            <tr><th>Natural</th><td><input type="number" name="system.attributes.ac.natural" value="{{system.attributes.ac.natural}}"></td>
+                <th>Deflection</th><td><input type="number" name="system.attributes.ac.deflection" value="{{system.attributes.ac.deflection}}"></td></tr>
+            <tr><th>Dodge</th><td><input type="number" name="system.attributes.ac.dodge" value="{{system.attributes.ac.dodge}}"></td>
+                <th>Misc</th><td><input type="number" name="system.attributes.ac.misc" value="{{system.attributes.ac.misc}}"></td></tr>
+          </tbody>
+        </table>
+        <div class="glance">
+          <div><label>AC</label><span>{{system.attributes.ac.total}}</span></div>
+          <div><label>Touch</label><span>{{system.attributes.ac.touch}}</span></div>
+          <div><label>Flat-footed</label><span>{{system.attributes.ac.flat}}</span></div>
+        </div>
+        <h4>Other bonuses</h4>
+        <div class="form-row"><label>BAB</label><input type="number" name="system.attributes.bab.bonus" value="{{system.attributes.bab.bonus}}"><span class="hint">from classes: {{system.attributes.bab.base}}</span></div>
+        <div class="form-row"><label>CMB</label><input type="number" name="system.attributes.cmb.bonus" value="{{system.attributes.cmb.bonus}}"></div>
+        <div class="form-row"><label>CMD</label><input type="number" name="system.attributes.cmd.bonus" value="{{system.attributes.cmd.bonus}}"></div>
+        <div class="form-row"><label>Initiative</label><input type="number" name="system.attributes.init.bonus" value="{{system.attributes.init.bonus}}"></div>
+        <div class="form-row"><label>Speed</label><input type="number" name="system.attributes.speed.bonus" value="{{system.attributes.speed.bonus}}"><span class="hint">base {{system.attributes.speed.base}} ft.</span></div>
+      </div>
+    </div>
+  </div>
+</section>

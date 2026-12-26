@@ -1,0 +1,95 @@
+<section class="tab spheres {{tab.cssClass}}" data-group="primary" data-tab="spheres">
+  <div class="two-col">
+    <div class="col">
+      <div class="panel magic {{#if (eq system.magic.type "radiation")}}accent-rad{{else}}accent-weave{{/if}}">
+        <h3>Casting</h3>
+        <div class="form-row"><label>Tradition</label><input type="text" name="system.magic.tradition" value="{{system.magic.tradition}}" placeholder="Rigger, Wired, Geiger..."></div>
+        <div class="form-row"><label>Magic</label><select name="system.magic.type">{{selectOptions choices.magicTypes selected=system.magic.type}}</select></div>
+        <div class="form-row"><label>Casting ability</label><select name="system.magic.ability">{{selectOptions choices.mental selected=system.magic.ability}}</select></div>
+
+        <div class="glance">
+          <div><label>Caster level</label><span>{{system.magic.cl}}</span></div>
+          <div class="rollable" data-action="rollMagic" data-kind="msb"><label>MSB</label><span>{{snsSigned system.magic.msb}}</span></div>
+          <div><label>MSD</label><span>{{system.magic.msd}}</span></div>
+          <div><label>Save DC</label><span>{{system.magic.dc}}</span></div>
+          <div class="rollable" data-action="rollMagic" data-kind="concentration"><label>Concentration</label><span>{{snsSigned system.magic.concentration}}</span></div>
+          <div><label>CAM</label><span>{{labels.cam}}</span></div>
+        </div>
+
+        <div class="sp-row">
+          <label>Spell points</label>
+          <input type="number" name="system.magic.sp.value" value="{{system.magic.sp.value}}"> / {{system.magic.sp.max}}
+          <button type="button" data-action="spendSP" {{#unless system.magic.sp.value}}disabled{{/unless}}><i class="fa-solid fa-bolt"></i> Spend</button>
+        </div>
+
+        {{#if (eq system.magic.type "weaving")}}
+        <div class="form-row"><label>Network</label><select name="system.magic.network">{{selectOptions choices.network selected=system.magic.network}}</select></div>
+        {{#if (eq system.magic.network "corroded")}}<p class="alert">Corroded zone: Network Dependent ranges drop a step.</p>{{/if}}
+        {{#if (eq system.magic.network "dead")}}<p class="alert">Dead zone: only personal and touch Weaving works.</p>{{/if}}
+        {{/if}}
+        {{#if (eq system.magic.type "radiation")}}
+        <div class="form-row"><label>Fallout here</label><select name="system.magic.fallout">{{selectOptions choices.fallout selected=system.magic.fallout}}</select>{{#if system.magic.hotZone}}<span class="hint">+{{system.magic.hotZone}} CL</span>{{/if}}</div>
+        <div class="form-row"><label>Radiation Sickness</label><select name="system.magic.sickness">{{selectOptions choices.sickness selected=system.magic.sickness}}</select></div>
+        {{/if}}
+
+        <details class="settings">
+          <summary>Tradition details and bonuses</summary>
+          <div class="form-row"><label>Drawbacks</label><input type="text" name="system.magic.drawbacks" value="{{system.magic.drawbacks}}"></div>
+          <div class="form-row"><label>Boons</label><input type="text" name="system.magic.boons" value="{{system.magic.boons}}"></div>
+          <div class="form-row"><label>Bonus spell points</label><input type="number" name="system.magic.sp.bonus" value="{{system.magic.sp.bonus}}"><span class="hint">From drawbacks, feats</span></div>
+          <div class="form-row"><label>Bonus caster level</label><input type="number" name="system.magic.clBonus" value="{{system.magic.clBonus}}"><span class="hint">classes give {{system.magic.classCL}}</span></div>
+          <div class="form-row"><label>Bonus magic talents</label><input type="number" name="system.magic.talentBonus" value="{{system.magic.talentBonus}}"><span class="hint">Sphere drawbacks, Extra Magic Talent</span></div>
+        </details>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="panel martial accent-martial">
+        <h3>Martial</h3>
+        <div class="form-row"><label>Tradition</label><input type="text" name="system.martial.tradition" value="{{system.martial.tradition}}" placeholder="Lodge Basics, Fire Team..."></div>
+        <div class="form-row"><label>Practitioner ability</label><select name="system.martial.ability">{{selectOptions choices.practitioner selected=system.martial.ability}}</select></div>
+        <div class="glance">
+          <div><label>Practitioner</label><span>{{labels.practitioner}}</span></div>
+          <div><label>DC</label><span>{{system.martial.dc}}</span></div>
+          <div><label>Martial focus</label><span><input type="checkbox" name="system.martial.focus" {{checked system.martial.focus}}></span></div>
+        </div>
+        <div class="form-row"><label>Bonus combat talents</label><input type="number" name="system.martial.talentBonus" value="{{system.martial.talentBonus}}"><span class="hint">Extra Combat Talent</span></div>
+        <p class="hint">DC = 10 + ½ BAB + practitioner modifier. Mark talents your tradition grants as free.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h3>
+      Magic Talents
+      <span class="count {{#if (gt system.magic.talentsUsed system.magic.talentsAvailable)}}over{{/if}}">{{system.magic.talentsUsed}} / {{system.magic.talentsAvailable}}</span>
+      <a class="add" data-action="itemCreate" data-type="talent" data-kind="magic" title="Add a magic talent"><i class="fa-solid fa-plus"></i></a>
+    </h3>
+    {{#each magicTalents}}
+    <div class="sphere-group">
+      <h4>{{sphere}}</h4>
+      <ul class="item-list">
+        {{#each items}}{{> "systems/silicon-and-solstice/templates/actor/talent-row.hbs"}}{{/each}}
+      </ul>
+    </div>
+    {{else}}<p class="empty-line">No magic talents on file. Each talent's sphere groups it here.</p>
+    {{/each}}
+  </div>
+
+  <div class="panel">
+    <h3>
+      Combat Talents
+      <span class="count {{#if (gt system.martial.talentsUsed system.martial.talentsAvailable)}}over{{/if}}">{{system.martial.talentsUsed}} / {{system.martial.talentsAvailable}}</span>
+      <a class="add" data-action="itemCreate" data-type="talent" data-kind="combat" title="Add a combat talent"><i class="fa-solid fa-plus"></i></a>
+    </h3>
+    {{#each combatTalents}}
+    <div class="sphere-group">
+      <h4>{{sphere}}</h4>
+      <ul class="item-list">
+        {{#each items}}{{> "systems/silicon-and-solstice/templates/actor/talent-row.hbs"}}{{/each}}
+      </ul>
+    </div>
+    {{else}}<p class="empty-line">No combat talents on file.</p>
+    {{/each}}
+  </div>
+</section>

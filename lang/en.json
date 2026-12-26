@@ -1,0 +1,18 @@
+{
+  "TYPES": {
+    "Actor": {
+      "character": "Reclaimer"
+    },
+    "Item": {
+      "class": "Class",
+      "race": "Race",
+      "feat": "Feat",
+      "talent": "Talent",
+      "weapon": "Weapon",
+      "armor": "Armor",
+      "gear": "Gear",
+      "hypertech": "Hypertech",
+      "cybernetic": "Cybernetic"
+    }
+  }
+}

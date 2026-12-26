@@ -1,0 +1,62 @@
+# Silicon & Solstice for Foundry VTT (v0.2.0)
+
+A from-scratch game system for Foundry VTT V13: a Reclaimer (PC) sheet that does the math and rolls to chat. Built for theater of the mind, so nothing needs targeted tokens.
+
+## Installing on Molten Hosting
+
+1. Start your server, and open your server's details on Molten to find the File Manager connection details.
+2. Unzip `silicon-and-solstice.zip` and upload the `silicon-and-solstice` folder into `Data/systems/`, so you have `Data/systems/silicon-and-solstice/system.json`.
+3. Restart Foundry (or return to Setup). The system appears under **Game Systems**.
+4. Create a new world with the Silicon & Solstice system.
+
+To update later, replace the folder's contents and restart.
+
+## The RIN interface
+
+The whole of Foundry is restyled to match the Silicon & Solstice Wiki: the underground dark, Banded Star gold, signal pink, Chakra Petch and IBM Plex type, RIN log labels on every chat card, and the Banded Star on the pause screen.
+
+- Each player can turn it off under **Game Settings → Configure Settings → Silicon & Solstice → RIN interface theme**, if a module clashes with it. The sheets keep their own style either way.
+- The fonts load from Google Fonts, so players need an internet connection to see them; otherwise similar system fonts stand in.
+- Click the **Uplink** indicator in a sheet's header to cycle the network state there (Saturated, Corroded, Dead).
+
+## Building a Reclaimer
+
+1. Create an Actor (type **Reclaimer**).
+2. **Features tab:** add a **Race** (set its ability bonuses and size) and a **Class** (set Hit Die, BAB, good saves, skills per Rank, casting, combat talent schedule, practitioner ability and class skills). Set the class's Rank on the sheet.
+3. **Main tab:** type the base ability scores. WP, threshold, BP, saves, AC and so on fill in.
+4. **Skills:** type ranks. The counters show normal and background ranks spent.
+5. **Spheres:** set your casting tradition, magic type and casting ability; your martial tradition. Add talents (mark tradition-granted ones as *free*).
+6. **Combat / Gear:** add weapons, armor (tick *Worn*), gear, Hypertech and cybernetics.
+
+Tip: build each class, race, weapon and talent once in the **Items** sidebar, then drag it onto any sheet.
+
+## What the sheet works out
+
+- **Rank** from class levels; **BAB**, iteratives and **saves** per class (multiclass adds up).
+- **WP** = 2 × Con score; **threshold** = Con score; Con damage and burn cost 2 WP a point, drain 1.
+- **BP** from Hit Dice (max first die, then average; or a rolled total), plus per-Rank and bonus BP. **Regen** is 3, or Rank from Rank 4.
+- **Wounded**, **Dead** and **Disrupted** states, shown in the header.
+- **AC / touch / flat-footed** from worn armor and shields (max Dex, hardlight shields on touch, Aurumite); **ACP** on skills; medium and heavy armor slow you.
+- **CMB / CMD**, initiative, size modifiers, speed.
+- **Skills**: class skills (+3 with a rank; Lore always; Artistry with Craft or Perform), trained-only, ACP, normal and background rank budgets.
+- **Casting**: caster level by High/Mid/Low progression, Hot Zone bonus, MSB, MSD, save DC, concentration, spell points, magic talent budget.
+- **Martial**: practitioner modifier and DC, combat talent budget (Expert/Adept/Proficient), martial focus.
+- **Augmented**: major cybernetics past your Cha modifier (Numen always; DEVILs never).
+- **Carrying load** (Pathfinder table) and Credits.
+
+## Buttons
+
+- **Take damage:** walks the damage order (temp BP → BP → temp VP → VP → WP), adds crit WP, handles nonlethal, Impervium and "straight to WP", sets Disrupted and posts a summary.
+- **Heal:** restores BP, WP, VP or temporary points.
+- **Regen:** one round of Barrier Regeneration (blocked while Disrupted).
+- **Reboot:** refills BP, ends Disrupted, adds Con burn and takes the WP.
+- **Rest:** full night or a day of bed rest.
+- **Spend** spell points: Radiation casters roll the Radiation Sickness Fortitude save, unless they bank it as Heat.
+- **Weapons:** attack (auto-confirms threats, spends per-attack charges), damage, and critical damage with the WP reminder.
+- Click any ability, save, skill, initiative, CMB, MSB or concentration to roll it.
+
+## Not yet (planned)
+
+- NPC, DAEMON and vehicle sheets.
+- Compendiums built from the rules docs.
+- Hypertech and feat bonuses applied automatically (type them into the Bonus/Misc fields for now).

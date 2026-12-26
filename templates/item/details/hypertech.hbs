@@ -1,0 +1,14 @@
+<div class="details-grid">
+  <div class="form-row"><label>Category</label><select name="system.category">{{selectOptions config.hypertechCategories selected=system.category}}</select></div>
+  <div class="form-row"><label>Slot</label><select name="system.slot">{{selectOptions config.slots selected=system.slot}}</select></div>
+  <div class="form-row"><label>Caster level</label><input type="number" name="system.casterLevel" value="{{system.casterLevel}}" min="0"></div>
+  <div class="form-row"><label>Charges</label><input type="number" name="system.charges.value" value="{{system.charges.value}}" min="0"> / <input type="number" name="system.charges.max" value="{{system.charges.max}}" min="0"></div>
+  <div class="form-row wide"><label>Effect summary</label><input type="text" name="system.effect" value="{{system.effect}}" placeholder="+2 enhancement to Dex"></div>
+  <div class="form-row"><label>Keyed to</label><input type="text" name="system.keyed" value="{{system.keyed}}"></div>
+  <div class="form-row"><label>[Woven]</label><input type="checkbox" name="system.woven" {{checked system.woven}}><span class="hint">Stops in a Dead zone</span></div>
+  <div class="form-row"><label>Worn</label><input type="checkbox" name="system.equipped" {{checked system.equipped}}></div>
+  <div class="form-row"><label>Quantity</label><input type="number" name="system.quantity" value="{{system.quantity}}" min="0"></div>
+  <div class="form-row"><label>Weight (lb.)</label><input type="number" name="system.weight" value="{{system.weight}}" min="0" step="any"></div>
+  <div class="form-row"><label>Cost (ℂ𝕣)</label><input type="number" name="system.cost" value="{{system.cost}}" min="0"></div>
+</div>
+<p class="hint">Bonuses from Hypertech aren't applied automatically yet: add them to the matching Bonus or Misc fields on the sheet.</p>

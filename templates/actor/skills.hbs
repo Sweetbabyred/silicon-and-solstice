@@ -1,0 +1,81 @@
+<section class="tab skills {{tab.cssClass}}" data-group="primary" data-tab="skills">
+  <div class="skill-points">
+    <div class="{{#if system.skillPoints.normal.over}}over{{/if}}">
+      <label>Skill ranks</label>
+      <span>{{system.skillPoints.normal.spent}} / {{system.skillPoints.normal.available}}</span>
+    </div>
+    <div>
+      <label>Background ranks</label>
+      <span>{{system.skillPoints.background.spent}} / {{system.skillPoints.background.available}}</span>
+    </div>
+    <div class="bonus">
+      <label title="Favored class, Human, feats...">Bonus ranks</label>
+      <input type="number" name="system.skillRankBonus" value="{{system.skillRankBonus}}">
+    </div>
+    {{#if system.skillPoints.overflow}}<p class="hint">{{system.skillPoints.overflow}} background rank(s) paid from normal ranks.</p>{{/if}}
+    {{#if system.skillPoints.perRankNote}}<p class="hint">{{system.skillPoints.perRankNote}}</p>{{/if}}
+  </div>
+
+  <div class="two-col">
+    <div class="col">
+      <table class="skill-table">
+        <thead><tr><th class="cs" title="Class skill">CS</th><th>Adventuring skills</th><th>Total</th><th>Ranks</th><th>Misc</th></tr></thead>
+        <tbody>
+          {{#each adventuring}}
+          <tr class="{{#if untrained}}untrained{{/if}}">
+            <td class="cs"><input type="checkbox" name="system.skills.{{key}}.classSkill" {{checked classSkill}} title="Class skill (classes mark their own automatically)">{{#if isClass}}<span class="dot" title="Class skill"></span>{{/if}}</td>
+            <td class="name rollable" data-action="rollSkill" data-key="{{key}}">{{label}} <span class="abbr">{{abbr}}</span>{{#if trained}}<span class="flag" title="Trained only">T</span>{{/if}}{{#if acp}}<span class="flag" title="Armor check penalty">A</span>{{/if}}</td>
+            <td class="mod rollable" data-action="rollSkill" data-key="{{key}}">{{totalLabel}}</td>
+            <td><input type="number" name="system.skills.{{key}}.ranks" value="{{ranks}}" min="0"></td>
+            <td><input type="number" name="system.skills.{{key}}.misc" value="{{misc}}"></td>
+          </tr>
+          {{/each}}
+        </tbody>
+      </table>
+    </div>
+    <div class="col">
+      <table class="skill-table">
+        <thead><tr><th class="cs" title="Class skill">CS</th><th>Background skills</th><th>Total</th><th>Ranks</th><th>Misc</th></tr></thead>
+        <tbody>
+          {{#each background}}
+          <tr class="{{#if untrained}}untrained{{/if}}">
+            <td class="cs"><input type="checkbox" name="system.skills.{{key}}.classSkill" {{checked classSkill}}>{{#if isClass}}<span class="dot" title="Class skill"></span>{{/if}}</td>
+            <td class="name rollable" data-action="rollSkill" data-key="{{key}}">{{label}} <span class="abbr">{{abbr}}</span>{{#if trained}}<span class="flag" title="Trained only">T</span>{{/if}}{{#if acp}}<span class="flag" title="Armor check penalty">A</span>{{/if}}</td>
+            <td class="mod rollable" data-action="rollSkill" data-key="{{key}}">{{totalLabel}}</td>
+            <td><input type="number" name="system.skills.{{key}}.ranks" value="{{ranks}}" min="0"></td>
+            <td><input type="number" name="system.skills.{{key}}.misc" value="{{misc}}"></td>
+          </tr>
+          {{/each}}
+        </tbody>
+      </table>
+
+      <div class="panel custom-skills">
+        <h3>Specialties <a class="add" data-action="addCustomSkill" title="Add a skill, such as Craft (mechanical) or Lore (Zabul gangs)"><i class="fa-solid fa-plus"></i></a></h3>
+        {{#if customSkills.length}}
+        <table class="skill-table custom">
+          <thead><tr><th class="cs">CS</th><th>Skill</th><th>Abl</th><th>Total</th><th>Ranks</th><th>Misc</th><th title="Background skill">Bg</th><th title="Trained only">T</th><th title="Armor check penalty">A</th><th></th></tr></thead>
+          <tbody>
+            {{#each customSkills}}
+            <tr class="{{#if untrained}}untrained{{/if}}">
+              <td class="cs"><input type="checkbox" name="system.customSkills.{{id}}.classSkill" {{checked classSkill}}></td>
+              <td><input type="text" name="system.customSkills.{{id}}.name" value="{{name}}"></td>
+              <td><select name="system.customSkills.{{id}}.ability">{{selectOptions @root.config.abilityAbbr selected=ability}}</select></td>
+              <td class="mod rollable" data-action="rollCustomSkill" data-id="{{id}}">{{totalLabel}}</td>
+              <td><input type="number" name="system.customSkills.{{id}}.ranks" value="{{ranks}}" min="0"></td>
+              <td><input type="number" name="system.customSkills.{{id}}.misc" value="{{misc}}"></td>
+              <td><input type="checkbox" name="system.customSkills.{{id}}.background" {{checked background}}></td>
+              <td><input type="checkbox" name="system.customSkills.{{id}}.trained" {{checked trained}}></td>
+              <td><input type="checkbox" name="system.customSkills.{{id}}.acp" {{checked acp}}></td>
+              <td><a class="delete" data-action="deleteCustomSkill" data-id="{{id}}" title="Remove"><i class="fa-solid fa-xmark"></i></a></td>
+            </tr>
+            {{/each}}
+          </tbody>
+        </table>
+        {{else}}
+        <p class="hint">Add Craft, Perform, Profession, Lore or Artistry specialties here. The generic rows on the left work too.</p>
+        {{/if}}
+      </div>
+    </div>
+  </div>
+  <p class="hint legend"><b>T</b> trained only · <b>A</b> armor check penalty ({{system.armor.acp}}) · class skills with at least 1 rank get +3 · Lore is a class skill for everyone.</p>
+</section>

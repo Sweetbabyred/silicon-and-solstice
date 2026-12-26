@@ -1,0 +1,156 @@
+<section class="tab main {{tab.cssClass}}" data-group="primary" data-tab="main">
+  <div class="two-col">
+    <div class="col">
+      <div class="panel accent-sun">
+        <h3>Ability Scores</h3>
+        <table class="abilities">
+          <thead>
+            <tr><th></th><th>Base</th><th>Bonus</th><th title="From your race item">Race</th><th title="Damage (Con burn is tracked separately)">Dmg</th><th title="Drain and penalties">Drain</th><th>Score</th><th>Mod</th></tr>
+          </thead>
+          <tbody>
+            {{#each abilities}}
+            <tr>
+              <th class="rollable" data-action="rollAbility" data-key="{{key}}" title="Roll {{label}} check">{{label}}</th>
+              <td><input type="number" name="system.abilities.{{key}}.base" value="{{src.base}}"></td>
+              <td><input type="number" name="system.abilities.{{key}}.bonus" value="{{src.bonus}}"></td>
+              <td class="derived">{{racial}}</td>
+              <td><input type="number" name="system.abilities.{{key}}.damage" value="{{src.damage}}" min="0"></td>
+              <td><input type="number" name="system.abilities.{{key}}.drain" value="{{src.drain}}" min="0"></td>
+              <td class="derived strong">{{total}}</td>
+              <td class="mod rollable" data-action="rollAbility" data-key="{{key}}">{{modLabel}}</td>
+            </tr>
+            {{/each}}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="panel">
+        <h3>Saving Throws</h3>
+        <table class="saves">
+          <thead><tr><th></th><th>Total</th><th>Base</th><th>Ability</th><th>Misc</th></tr></thead>
+          <tbody>
+            {{#each saves}}
+            <tr>
+              <th class="rollable" data-action="rollSave" data-key="{{key}}">{{label}}</th>
+              <td class="mod rollable" data-action="rollSave" data-key="{{key}}">{{totalLabel}}</td>
+              <td class="derived">{{base}}</td>
+              <td class="derived">{{ability}}</td>
+              <td><input type="number" name="system.attributes.saves.{{key}}.bonus" value="{{bonus}}"></td>
+            </tr>
+            {{/each}}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="panel">
+        <h3>At a Glance</h3>
+        <div class="glance">
+          <div><label>AC</label><span>{{system.attributes.ac.total}}</span></div>
+          <div><label>Touch</label><span>{{system.attributes.ac.touch}}</span></div>
+          <div><label>Flat-footed</label><span>{{system.attributes.ac.flat}}</span></div>
+          <div class="rollable" data-action="rollCMB"><label>CMB</label><span>{{labels.cmb}}</span></div>
+          <div><label>CMD</label><span>{{system.attributes.cmd.total}}</span></div>
+          <div><label>Size</label><span>{{labels.size}}</span></div>
+        </div>
+        <div class="form-row"><label>Resistances &amp; DR</label><input type="text" name="system.attributes.resistances" value="{{system.attributes.resistances}}"></div>
+        <div class="form-row"><label>Senses</label><input type="text" name="system.attributes.senses" value="{{system.attributes.senses}}"></div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="panel health accent-weave">
+        <h3>Wounds &amp; Barrier</h3>
+        <p class="proc">Barrier Network // {{#if system.health.disrupted}}Fault: Barrier Disrupted{{else if system.health.dead}}No vitals{{else}}Link nominal · regen {{system.health.regen}}/rd{{/if}}</p>
+
+        <div class="pool bp {{#if system.health.disrupted}}disrupted{{/if}}">
+          <div class="pool-head">
+            <span class="pool-name">Barrier <small>BP</small></span>
+            <span class="pool-nums">
+              <input type="number" name="system.health.bp.value" value="{{system.health.bp.value}}"> / {{system.health.bp.max}}
+              <span class="temp-label">temp</span><input type="number" name="system.health.bp.temp" value="{{system.health.bp.temp}}" min="0">
+            </span>
+          </div>
+          <div class="bar"><div class="fill" style="width: {{system.health.bp.pct}}%"></div></div>
+          <div class="pool-foot">
+            <span>Regen {{system.health.regen}}/round</span>
+            <label class="check {{#if system.health.disrupted}}on{{/if}}"><input type="checkbox" name="system.health.disrupted" {{checked system.health.disrupted}}> Disrupted</label>
+          </div>
+        </div>
+
+        {{#if system.health.showVP}}
+        <div class="pool vp">
+          <div class="pool-head">
+            <span class="pool-name">Vigor <small>VP</small></span>
+            <span class="pool-nums">
+              <input type="number" name="system.health.vp.value" value="{{system.health.vp.value}}"> / {{system.health.vp.max}}
+              <span class="temp-label">temp</span><input type="number" name="system.health.vp.temp" value="{{system.health.vp.temp}}" min="0">
+            </span>
+          </div>
+          <div class="bar"><div class="fill" style="width: {{system.health.vp.pct}}%"></div></div>
+        </div>
+        {{/if}}
+
+        <div class="pool wp">
+          <div class="pool-head">
+            <span class="pool-name">Wounds <small>WP</small></span>
+            <span class="pool-nums"><input type="number" name="system.health.wp.value" value="{{system.health.wp.value}}"> / {{system.health.wp.max}}</span>
+          </div>
+          <div class="bar"><div class="fill" style="width: {{system.health.wp.pct}}%"></div><div class="threshold" style="left: {{system.health.wp.thresholdPct}}%" title="Wound threshold"></div></div>
+          <div class="pool-foot">
+            <span>Threshold {{system.health.wp.threshold}}</span>
+            {{#if system.health.dead}}<span class="state dead">Dead</span>
+            {{else if system.health.wounded}}<span class="state wounded">Wounded &amp; staggered</span>{{/if}}
+          </div>
+        </div>
+
+        <div class="strain">
+          <span>Con burn <input type="number" name="system.health.burn" value="{{system.health.burn}}" min="0"></span>
+          <span class="muted">{{system.health.reboots}} Reboot{{#unless (eq system.health.reboots 1)}}s{{/unless}} since rest</span>
+        </div>
+
+        <div class="button-row">
+          <button type="button" data-action="takeDamage"><i class="fa-solid fa-burst"></i> Damage</button>
+          <button type="button" data-action="heal"><i class="fa-solid fa-kit-medical"></i> Heal</button>
+          <button type="button" data-action="regen" {{#if system.health.disrupted}}disabled{{/if}}><i class="fa-solid fa-rotate"></i> Regen</button>
+          <button type="button" data-action="reboot" class="{{#if system.health.disrupted}}hot{{/if}}"><i class="fa-solid fa-power-off"></i> Reboot</button>
+          <button type="button" data-action="rest"><i class="fa-solid fa-bed"></i> Rest</button>
+        </div>
+
+        <details class="settings">
+          <summary>Pool settings</summary>
+          <div class="form-row"><label>BP from Hit Dice</label>
+            <select name="system.health.bp.method">{{selectOptions choices.bpMethod selected=system.health.bp.method}}</select></div>
+          {{#if (eq system.health.bp.method "manual")}}
+          <div class="form-row"><label>Rolled BP total</label><input type="number" name="system.health.bp.manual" value="{{system.health.bp.manual}}" min="0"></div>
+          {{else}}
+          <div class="form-row"><label>Average from Hit Dice</label><span class="derived">{{system.health.bp.fromHD}}</span></div>
+          {{/if}}
+          <div class="form-row"><label>BP per Rank</label><input type="number" name="system.health.bp.perRank" value="{{system.health.bp.perRank}}"><span class="hint">Bastion's Heavy Barrier: 2</span></div>
+          <div class="form-row"><label>Bonus BP</label><input type="number" name="system.health.bp.bonus" value="{{system.health.bp.bonus}}"></div>
+          <div class="form-row"><label>Bonus WP</label><input type="number" name="system.health.wp.bonus" value="{{system.health.wp.bonus}}"><span class="hint">Toughness: +1 per Rank</span></div>
+          <div class="form-row"><label>Maximum VP</label><input type="number" name="system.health.vp.max" value="{{system.health.vp.max}}" min="0"></div>
+          <div class="form-row"><label>Con burn per Reboot</label><input type="number" name="system.health.rebootBurn" value="{{system.health.rebootBurn}}" min="0"><span class="hint">Normally 2</span></div>
+        </details>
+      </div>
+
+      <div class="panel">
+        <h3>Resources <a class="add" data-action="addResource" title="Add a resource"><i class="fa-solid fa-plus"></i></a></h3>
+        {{#if resources.length}}
+        <ul class="resources">
+          {{#each resources}}
+          <li>
+            <input type="text" class="res-name" name="system.resources.{{id}}.name" value="{{name}}">
+            <input type="number" name="system.resources.{{id}}.value" value="{{value}}">
+            <span>/</span>
+            <input type="number" name="system.resources.{{id}}.max" value="{{max}}">
+            <a class="delete" data-action="deleteResource" data-id="{{id}}" title="Remove"><i class="fa-solid fa-xmark"></i></a>
+          </li>
+          {{/each}}
+        </ul>
+        {{else}}
+        <p class="empty-line">No class resources on file. Track Heat, Flux, Read, Prep, Breakout rounds or frame BP here.</p>
+        {{/if}}
+      </div>
+    </div>
+  </div>
+</section>

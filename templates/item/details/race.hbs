@@ -1,0 +1,15 @@
+<div class="details-grid">
+  <div class="form-row"><label>Type</label><input type="text" name="system.creatureType" value="{{system.creatureType}}"></div>
+  <div class="form-row"><label>Size</label><select name="system.size">{{selectOptions config.sizes selected=system.size labelAttr="label"}}</select></div>
+  <div class="form-row"><label>Base speed (ft.)</label><input type="number" name="system.speed" value="{{system.speed}}" min="0"></div>
+  <div class="form-row"><label>Languages</label><input type="text" name="system.languages" value="{{system.languages}}"></div>
+  <div class="form-row"><label>Augmented from birth</label><input type="checkbox" name="system.augmented" {{checked system.augmented}}><span class="hint">Numen</span></div>
+  <div class="form-row"><label>Construct (never Augmented)</label><input type="checkbox" name="system.construct" {{checked system.construct}}><span class="hint">DEVIL</span></div>
+</div>
+<h4>Ability score bonuses</h4>
+<div class="ability-bonuses">
+  {{#each abilityList}}
+  <label>{{abbr}} <input type="number" name="system.abilityBonus.{{key}}" value="{{value}}"></label>
+  {{/each}}
+</div>
+<p class="hint">Humans: +2 to any one score. Abnormal: Con and Wis. Beastkin: Dex and Wis. Numen: Int and Cha. DEVIL: Str and Int.</p>

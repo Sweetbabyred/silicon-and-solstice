@@ -1,0 +1,32 @@
+<div class="details-grid">
+  <div class="form-row"><label>Family</label><select name="system.family">{{selectOptions config.weaponFamilies selected=system.family}}</select></div>
+  <div class="form-row"><label>Proficiency</label><select name="system.proficiency">{{selectOptions config.proficiencyGroups selected=system.proficiency}}</select></div>
+  <div class="form-row"><label>Handedness</label><select name="system.handedness">{{selectOptions config.weaponHandedness selected=system.handedness}}</select></div>
+  <div class="form-row"><label>Melee / ranged</label><select name="system.rangeType">{{selectOptions config.weaponRanges selected=system.rangeType}}</select></div>
+  <div class="form-row"><label>Damage</label><input type="text" name="system.damage" value="{{system.damage}}" placeholder="1d8"></div>
+  <div class="form-row"><label>Type</label><input type="text" name="system.damageType" value="{{system.damageType}}" placeholder="S, B & P, E/F..."></div>
+  <div class="form-row"><label>Threat range</label><input type="number" name="system.critRange" value="{{system.critRange}}" min="2" max="20"><span class="hint">19 for 19–20</span></div>
+  <div class="form-row"><label>Crit multiplier</label><input type="number" name="system.critMult" value="{{system.critMult}}" min="1"></div>
+  <div class="form-row"><label>Range</label><input type="text" name="system.range" value="{{system.range}}" placeholder="80 ft."></div>
+  <div class="form-row"><label>Enhancement</label><input type="number" name="system.enhancement" value="{{system.enhancement}}" min="0"></div>
+  <div class="form-row"><label>Penetrating</label><input type="number" name="system.penetrating" value="{{system.penetrating}}" min="0"></div>
+  <div class="form-row"><label>Burn-through</label><input type="number" name="system.burnThrough" value="{{system.burnThrough}}" min="0"></div>
+  <div class="form-row"><label>Energy (touch AC)</label><input type="checkbox" name="system.energy" {{checked system.energy}}><span class="hint">No Strength to damage</span></div>
+  <div class="form-row"><label>Modern</label><input type="checkbox" name="system.modern" {{checked system.modern}}></div>
+  <div class="form-row"><label>Charges / rounds</label><input type="number" name="system.charges.value" value="{{system.charges.value}}" min="0"> / <input type="number" name="system.charges.max" value="{{system.charges.max}}" min="0"></div>
+  <div class="form-row"><label>Usage</label><input type="number" name="system.usage" value="{{system.usage}}" min="0"><select name="system.usagePer">{{selectOptions config.usagePer selected=system.usagePer}}</select></div>
+  <div class="form-row wide"><label>Properties</label><input type="text" name="system.properties" value="{{system.properties}}" placeholder="Deadly, Disarm, Automatic, Unwieldy..."></div>
+</div>
+<h4>On the sheet</h4>
+<div class="details-grid">
+  <div class="form-row"><label>Attack ability</label><select name="system.attackAbility">{{selectOptions config.attackAbilities selected=system.attackAbility}}</select></div>
+  <div class="form-row"><label>Damage ability</label><select name="system.damageAbility">{{selectOptions config.damageAbilities selected=system.damageAbility}}</select></div>
+  <div class="form-row"><label>Damage ability ×</label><select name="system.damageMult">{{selectOptions config.damageMults selected=system.damageMult}}</select><span class="hint">×1½ two-handed, ×½ off hand</span></div>
+  <div class="form-row"><label>Attack bonus</label><input type="number" name="system.attackBonus" value="{{system.attackBonus}}"></div>
+  <div class="form-row"><label>Damage bonus</label><input type="number" name="system.damageBonus" value="{{system.damageBonus}}"></div>
+  <div class="form-row"><label>Proficient</label><input type="checkbox" name="system.proficient" {{checked system.proficient}}><span class="hint">−4 to attack if not</span></div>
+  <div class="form-row"><label>Quantity</label><input type="number" name="system.quantity" value="{{system.quantity}}" min="0"></div>
+  <div class="form-row"><label>Weight (lb.)</label><input type="number" name="system.weight" value="{{system.weight}}" min="0" step="any"></div>
+  <div class="form-row"><label>Cost (ℂ𝕣)</label><input type="number" name="system.cost" value="{{system.cost}}" min="0"></div>
+</div>
+<p class="hint">Charges only drop automatically for usage per attack or per burst. Per-round weapons: tick them down yourself.</p>

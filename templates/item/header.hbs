@@ -1,0 +1,8 @@
+<header class="sns-header item-header">
+  <figure class="portrait-frame"><img src="{{item.img}}" alt="{{item.name}}" data-action="editImage" title="Change image"></figure>
+  <div class="identity">
+    <div class="procline"><span class="proc">RIN // Data entry · {{typeLabel}}</span></div>
+    <input class="name" type="text" name="name" value="{{item.name}}" placeholder="Name">
+    <div class="chips"><span class="chip sun">{{typeLabel}}</span>{{#if item.actor}}<span class="chip">Held by {{item.actor.name}}</span>{{/if}}</div>
+  </div>
+</header>

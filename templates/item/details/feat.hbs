@@ -1,0 +1,6 @@
+<div class="details-grid">
+  <div class="form-row"><label>Category</label><select name="system.category">{{selectOptions config.featCategories selected=system.category}}</select></div>
+  <div class="form-row"><label>Tags</label><input type="text" name="system.tags" value="{{system.tags}}" placeholder="Combat, Casting, Champion..."></div>
+  <div class="form-row wide"><label>Prerequisites</label><input type="text" name="system.prerequisites" value="{{system.prerequisites}}"></div>
+  <div class="form-row"><label>Uses</label><input type="number" name="system.uses.value" value="{{system.uses.value}}" min="0"> / <input type="number" name="system.uses.max" value="{{system.uses.max}}" min="0"></div>
+</div>

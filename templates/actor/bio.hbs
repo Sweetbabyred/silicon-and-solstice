@@ -1,0 +1,23 @@
+<section class="tab bio {{tab.cssClass}}" data-group="primary" data-tab="bio">
+  <div class="panel">
+    <h3>Personnel File</h3>
+    <div class="details-grid">
+      <div class="form-row"><label>Player</label><input type="text" name="system.details.player" value="{{system.details.player}}"></div>
+      <div class="form-row"><label>Concept</label><input type="text" name="system.details.concept" value="{{system.details.concept}}"></div>
+      <div class="form-row"><label>Lodge / Agency</label><input type="text" name="system.details.lodge" value="{{system.details.lodge}}"></div>
+      <div class="form-row"><label>Home Layer</label><input type="text" name="system.details.layer" value="{{system.details.layer}}"></div>
+      <div class="form-row"><label>Age</label><input type="text" name="system.details.age" value="{{system.details.age}}"></div>
+      <div class="form-row"><label>Height</label><input type="text" name="system.details.height" value="{{system.details.height}}"></div>
+      <div class="form-row"><label>Weight</label><input type="text" name="system.details.weight" value="{{system.details.weight}}"></div>
+      <div class="form-row"><label>Languages</label><input type="text" name="system.details.languages" value="{{system.details.languages}}"></div>
+    </div>
+  </div>
+  <div class="panel editor-panel">
+    <h3>Biography</h3>
+    <prose-mirror name="system.biography" value="{{system.biography}}" toggled>{{{enriched.biography}}}</prose-mirror>
+  </div>
+  <div class="panel editor-panel">
+    <h3>Notes</h3>
+    <prose-mirror name="system.notes" value="{{system.notes}}" toggled>{{{enriched.notes}}}</prose-mirror>
+  </div>
+</section>

@@ -1,0 +1,74 @@
+<section class="tab features {{tab.cssClass}}" data-group="primary" data-tab="features">
+  <div class="two-col">
+    <div class="col">
+      <div class="panel">
+        <h3>Race {{#unless race}}<a class="add" data-action="itemCreate" data-type="race" title="Add a race"><i class="fa-solid fa-plus"></i></a>{{/unless}}</h3>
+        {{#if race}}
+        <ul class="item-list">
+          <li class="item-row" data-item-id="{{race.id}}">
+            <img src="{{race.img}}" alt="">
+            <a class="name" data-action="itemEdit">{{race.name}}</a>
+            <span class="tags"><span class="tag">{{race.system.creatureType}}</span><span class="tag">{{labels.size}}</span><span class="tag">{{race.system.speed}} ft.</span></span>
+            <span class="controls">
+              <a data-action="itemEdit" title="Edit"><i class="fa-solid fa-pen"></i></a>
+              <a data-action="itemDelete" title="Delete"><i class="fa-solid fa-trash"></i></a>
+            </span>
+          </li>
+        </ul>
+        {{else}}<p class="empty-line">No race on file. Drag one here, or use +.</p>{{/if}}
+
+        <h4>Origin talents <a class="add" data-action="itemCreate" data-type="talent" data-kind="origin" title="Add an origin talent"><i class="fa-solid fa-plus"></i></a></h4>
+        {{#each originTalents}}
+        <ul class="item-list">{{#each items}}{{> "systems/silicon-and-solstice/templates/actor/talent-row.hbs"}}{{/each}}</ul>
+        {{else}}<p class="empty-line">No origin talents on file.</p>
+        {{/each}}
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="panel">
+        <h3>Classes <a class="add" data-action="itemCreate" data-type="class" title="Add a class"><i class="fa-solid fa-plus"></i></a></h3>
+        <ul class="item-list">
+          {{#each classes}}
+          <li class="item-row" data-item-id="{{id}}" draggable="true">
+            <img src="{{img}}" alt="">
+            <a class="name" data-action="itemEdit">{{name}}</a>
+            <span class="tags"><span class="tag">d{{system.hd}}</span><span class="tag">{{snsLookup @root.config.babProgressions system.bab}} BAB</span></span>
+            <span class="levels">Rank <input type="number" data-item-field="system.levels" value="{{system.levels}}" min="0" max="20"></span>
+            <span class="controls">
+              <a data-action="itemEdit" title="Edit"><i class="fa-solid fa-pen"></i></a>
+              <a data-action="itemDelete" title="Delete"><i class="fa-solid fa-trash"></i></a>
+            </span>
+          </li>
+          {{else}}<li class="empty-line">No class on file. Add one to work out BAB, saves, BP, caster level and talents.</li>
+          {{/each}}
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  {{#each featGroups}}
+  {{#if (or items.length (eq key "feat") (eq key "classFeature"))}}
+  <div class="panel">
+    <h3>{{label}}s <a class="add" data-action="itemCreate" data-type="feat" data-category="{{key}}" title="Add"><i class="fa-solid fa-plus"></i></a></h3>
+    {{#if items.length}}
+    <ul class="item-list">
+      {{#each items}}
+      <li class="item-row" data-item-id="{{id}}" draggable="true">
+        <img src="{{img}}" alt="">
+        <a class="name" data-action="itemEdit">{{name}}</a>
+        <span class="tags">{{#if system.tags}}<span class="tag">{{system.tags}}</span>{{/if}}</span>
+        {{#if system.uses.max}}<span class="levels">Uses <input type="number" data-item-field="system.uses.value" value="{{system.uses.value}}" min="0"> / {{system.uses.max}}</span>{{/if}}
+        <span class="controls">
+          <a data-action="itemChat" title="Post to chat"><i class="fa-solid fa-comment"></i></a>
+          <a data-action="itemEdit" title="Edit"><i class="fa-solid fa-pen"></i></a>
+          <a data-action="itemDelete" title="Delete"><i class="fa-solid fa-trash"></i></a>
+        </span>
+      </li>
+      {{/each}}
+    </ul>
+    {{else}}<p class="empty-line">None on file.</p>{{/if}}
+  </div>
+  {{/if}}
+  {{/each}}
+</section>

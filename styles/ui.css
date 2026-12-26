@@ -1,0 +1,292 @@
+/* Silicon & Solstice — RIN interface theme for Foundry V13.
+   Active while body has .sns-ui (client setting "RIN interface theme").
+   Colors, borders and type only: no layout changes, so core and module UIs keep working. */
+
+/* ----- Core variables: forced dark, Wiki palette ----- */
+body.sns-ui,
+body.sns-ui .themed,
+body.sns-ui .theme-light,
+body.sns-ui .theme-dark {
+  color-scheme: dark;
+  --font-body: var(--sns-body);
+  --font-sans: var(--sns-body);
+  --font-primary: var(--sns-body);
+  --font-mono: var(--sns-mono);
+  --font-h1: var(--sns-display);
+  --font-h2: var(--sns-display);
+  --font-h3: var(--sns-display);
+
+  --color-text-primary: var(--sns-ink);
+  --color-text-secondary: var(--sns-dim);
+  --color-text-subtle: var(--sns-faint);
+  --color-text-emphatic: var(--sns-bright);
+  --color-text-light-highlight: var(--sns-sun);
+  --color-text-hyperlink: var(--sns-sun);
+  --color-text-selection: var(--sns-ground);
+  --color-text-selection-bg: var(--sns-sun);
+  --color-border: var(--sns-line);
+  --color-border-light: var(--sns-line);
+  --color-border-dark: var(--sns-line);
+  --color-border-highlight: var(--sns-sun);
+  --color-border-highlight-alt: var(--sns-signal);
+  --color-fieldset-border: var(--sns-line);
+  --color-form-label: var(--sns-dim);
+  --color-form-hint: var(--sns-faint);
+  --color-form-hint-hover: var(--sns-dim);
+  --color-warm-1: var(--sns-sun);
+  --color-warm-2: #d98f2a;
+  --color-warm-3: #8a5a1c;
+  --color-cool-3: #2a2545;
+  --color-cool-4: var(--sns-panel);
+  --color-cool-5: var(--sns-ground);
+  --color-shadow-primary: var(--sns-sun);
+  --color-shadow-highlight: var(--sns-sun);
+  --color-scrollbar: #4a4370;
+  --color-scrollbar-track: transparent;
+
+  --background: var(--sns-ground);
+  --sidebar-background: rgba(16, 14, 24, 0.94);
+
+  --input-background-color: rgba(255, 255, 255, 0.04);
+  --input-border-color: var(--sns-line);
+  --input-text-color: var(--sns-ink);
+  --input-placeholder-color: var(--sns-faint);
+  --input-focus-outline-color: var(--sns-sun);
+
+  --button-background-color: rgba(255, 255, 255, 0.03);
+  --button-border-color: var(--sns-line);
+  --button-text-color: var(--sns-ink);
+  --button-hover-background-color: var(--sns-sun-soft);
+  --button-hover-border-color: var(--sns-sun);
+  --button-hover-text-color: var(--sns-bright);
+  --button-focus-outline-color: var(--sns-sun);
+
+  --control-bg-color: rgba(25, 22, 42, 0.92);
+  --control-border-color: var(--sns-line);
+  --control-icon-color: var(--sns-dim);
+  --control-hover-bg-color: var(--sns-panel-2);
+  --control-hover-border-color: var(--sns-sun);
+  --control-hover-icon-color: var(--sns-bright);
+  --control-active-bg-color: rgba(242, 176, 67, 0.18);
+  --control-active-border-color: var(--sns-sun);
+  --control-active-icon-color: var(--sns-sun);
+}
+
+body.sns-ui ::selection { background: var(--sns-sun); color: var(--sns-ground); }
+body.sns-ui * { scrollbar-color: #4a4370 transparent; }
+
+/* ----- Windows (ApplicationV2 and legacy apps) ----- */
+body.sns-ui .application,
+body.sns-ui .app.window-app {
+  background-color: var(--sns-ground);
+  background-image: var(--sns-grid);
+  background-size: auto, 32px 32px, 32px 32px;
+  color: var(--sns-ink);
+  border: 1px solid var(--sns-line);
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.6), 0 14px 40px rgba(0, 0, 0, 0.6), 0 0 30px rgba(242, 176, 67, 0.05);
+}
+body.sns-ui .application > .window-header,
+body.sns-ui .app.window-app > .window-header {
+  background: rgba(16, 14, 24, 0.96);
+  border-bottom: 1px solid var(--sns-line);
+  box-shadow: inset 0 -1px 0 rgba(242, 176, 67, 0.25);
+  color: var(--sns-ink);
+}
+body.sns-ui .window-header .window-title {
+  font: 600 13px var(--sns-display);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sns-bright);
+}
+body.sns-ui .window-header .header-control,
+body.sns-ui .window-header a,
+body.sns-ui .window-header button { color: var(--sns-dim); }
+body.sns-ui .window-header .header-control:hover,
+body.sns-ui .window-header a:hover,
+body.sns-ui .window-header button:hover { color: var(--sns-sun); text-shadow: none; }
+body.sns-ui .app.window-app .window-content { background: transparent; color: var(--sns-ink); }
+
+body.sns-ui .application h1,
+body.sns-ui .application h2,
+body.sns-ui .application h3,
+body.sns-ui .app h1,
+body.sns-ui .app h2,
+body.sns-ui .app h3 { font-family: var(--sns-display); letter-spacing: 0.05em; color: var(--sns-bright); border-color: var(--sns-line); }
+body.sns-ui .application legend,
+body.sns-ui .app legend { font: 500 10px var(--sns-mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--sns-signal); }
+body.sns-ui .application fieldset,
+body.sns-ui .app fieldset { border-color: var(--sns-line); }
+body.sns-ui .application .form-group > label,
+body.sns-ui .app .form-group > label { color: var(--sns-dim); }
+body.sns-ui .application .hint,
+body.sns-ui .app .notes { color: var(--sns-faint); }
+
+body.sns-ui .application button,
+body.sns-ui .app button { border-radius: 2px; }
+body.sns-ui .application footer button[type="submit"],
+body.sns-ui .application .form-footer button,
+body.sns-ui .dialog .dialog-button,
+body.sns-ui dialog.application .form-footer button {
+  font: 500 11px var(--sns-mono); letter-spacing: 0.1em; text-transform: uppercase;
+}
+body.sns-ui .application .form-footer button.default,
+body.sns-ui .application .form-footer button[autofocus],
+body.sns-ui .dialog .dialog-button.default {
+  border-color: var(--sns-sun); color: var(--sns-sun); background: rgba(242, 176, 67, 0.08);
+}
+
+/* Tabs inside core windows */
+body.sns-ui .application nav.tabs [data-tab],
+body.sns-ui .app nav.tabs .item {
+  font: 500 11px var(--sns-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--sns-dim);
+}
+body.sns-ui .application nav.tabs [data-tab].active,
+body.sns-ui .app nav.tabs .item.active { color: var(--sns-bright); text-shadow: none; border-color: var(--sns-sun); }
+
+/* ----- Sidebar ----- */
+body.sns-ui #sidebar { color: var(--sns-ink); }
+body.sns-ui #sidebar-content,
+body.sns-ui #sidebar .sidebar-tab {
+  background-color: rgba(16, 14, 24, 0.94);
+  background-image: var(--sns-grid);
+  background-size: auto, 32px 32px, 32px 32px;
+  border-color: var(--sns-line);
+}
+body.sns-ui #sidebar-tabs { background: transparent; border-color: var(--sns-line); }
+body.sns-ui #sidebar .directory-header,
+body.sns-ui #sidebar .directory-footer { border-color: var(--sns-line); }
+body.sns-ui #sidebar .directory-item { border-color: rgba(46, 41, 69, 0.6); }
+body.sns-ui #sidebar .directory-item:hover { background: rgba(242, 176, 67, 0.06); }
+body.sns-ui #sidebar .directory-item .entry-name,
+body.sns-ui #sidebar .directory-item .document-name { font-family: var(--sns-body); color: var(--sns-ink); }
+body.sns-ui #sidebar .folder > .folder-header {
+  font: 600 12px var(--sns-display); letter-spacing: 0.08em; text-transform: uppercase;
+  border-color: var(--sns-line);
+}
+body.sns-ui #sidebar .directory-header input[type="search"],
+body.sns-ui #sidebar .header-search input {
+  font-family: var(--sns-mono); background: var(--sns-panel); border-color: var(--sns-line); color: var(--sns-ink);
+}
+
+/* ----- Chat log ----- */
+body.sns-ui #chat-log .chat-message,
+body.sns-ui .chat-popout .chat-message,
+body.sns-ui #chat-notifications .chat-message {
+  background: var(--sns-panel);
+  background-image: none;
+  border: 1px solid var(--sns-line);
+  border-radius: 2px;
+  color: var(--sns-ink);
+  box-shadow: inset 2px 0 0 rgba(242, 176, 67, 0.55);
+}
+body.sns-ui .chat-message.whisper { box-shadow: inset 2px 0 0 var(--sns-signal); }
+body.sns-ui .chat-message.blind { box-shadow: inset 2px 0 0 var(--sns-faint); }
+body.sns-ui .chat-message .message-header { border-color: var(--sns-line); }
+body.sns-ui .chat-message .message-sender {
+  font: 600 12px var(--sns-display); letter-spacing: 0.08em; text-transform: uppercase; color: var(--sns-sun);
+}
+body.sns-ui .chat-message .message-metadata,
+body.sns-ui .chat-message .message-timestamp,
+body.sns-ui .chat-message .whisper-to { font-family: var(--sns-mono); font-size: 10px; color: var(--sns-faint); }
+body.sns-ui .chat-message .flavor-text { color: var(--sns-ink); }
+body.sns-ui .chat-message .message-content { color: var(--sns-ink); }
+
+body.sns-ui .dice-roll .dice-formula,
+body.sns-ui .dice-roll .dice-total {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--sns-line);
+  border-radius: 2px;
+  color: var(--sns-ink);
+  box-shadow: none;
+}
+body.sns-ui .dice-roll .dice-formula { font: 400 11px var(--sns-mono); color: var(--sns-dim); }
+body.sns-ui .dice-roll .dice-total {
+  font: 700 22px var(--sns-display); letter-spacing: 0.04em; color: var(--sns-bright);
+  background: linear-gradient(0deg, rgba(242, 176, 67, 0.12), transparent);
+  border-color: rgba(242, 176, 67, 0.4);
+}
+body.sns-ui .dice-roll .dice-total.critical { color: var(--sns-sun); border-color: var(--sns-sun); text-shadow: 0 0 10px rgba(242, 176, 67, 0.6); }
+body.sns-ui .dice-roll .dice-total.fumble { color: var(--sns-signal); border-color: var(--sns-signal); }
+body.sns-ui .dice-tooltip,
+body.sns-ui .dice-tooltip .tooltip-part { background: rgba(0, 0, 0, 0.2); border-color: var(--sns-line); color: var(--sns-ink); }
+body.sns-ui .dice-tooltip .part-formula,
+body.sns-ui .dice-tooltip .part-total { font-family: var(--sns-mono); color: var(--sns-dim); }
+body.sns-ui #chat-message,
+body.sns-ui #chat-form textarea,
+body.sns-ui .chat-form textarea {
+  background: var(--sns-panel); color: var(--sns-ink); border: 1px solid var(--sns-line); border-radius: 2px;
+  font-family: var(--sns-body);
+}
+body.sns-ui #chat-message:focus,
+body.sns-ui .chat-form textarea:focus { border-color: var(--sns-sun); box-shadow: 0 0 0 1px rgba(242, 176, 67, 0.3); }
+
+/* ----- Controls, players, hotbar, scene navigation ----- */
+body.sns-ui .ui-control { border-radius: 2px; }
+body.sns-ui .ui-control.active,
+body.sns-ui .ui-control[aria-pressed="true"] { box-shadow: 0 0 10px rgba(242, 176, 67, 0.35); }
+
+body.sns-ui #players {
+  background: rgba(16, 14, 24, 0.92); border: 1px solid var(--sns-line); border-radius: 2px;
+  font-family: var(--sns-mono); font-size: 11px; color: var(--sns-ink);
+}
+body.sns-ui #players .player-name { font-family: var(--sns-body); }
+
+body.sns-ui #hotbar .slot,
+body.sns-ui #hotbar .macro {
+  background-color: rgba(25, 22, 42, 0.92); border: 1px solid var(--sns-line); border-radius: 2px;
+}
+body.sns-ui #hotbar .slot:hover,
+body.sns-ui #hotbar .macro:hover { border-color: var(--sns-sun); box-shadow: 0 0 10px rgba(242, 176, 67, 0.3); }
+body.sns-ui #hotbar .slot .key,
+body.sns-ui #hotbar .macro .key { font-family: var(--sns-mono); color: var(--sns-sun); }
+
+body.sns-ui #scene-navigation .scene,
+body.sns-ui #navigation .scene {
+  font: 500 11px var(--sns-mono); letter-spacing: 0.06em; text-transform: uppercase;
+  background: rgba(16, 14, 24, 0.92); border: 1px solid var(--sns-line); border-radius: 2px; color: var(--sns-dim);
+}
+body.sns-ui #scene-navigation .scene.view,
+body.sns-ui #navigation .scene.view { color: var(--sns-bright); border-color: var(--sns-sun); box-shadow: inset 0 -2px 0 var(--sns-sun); }
+
+/* ----- Notifications, tooltips, context menus ----- */
+body.sns-ui #notifications .notification {
+  background: rgba(25, 22, 42, 0.97); color: var(--sns-ink);
+  border: 1px solid var(--sns-line); border-left: 3px solid var(--sns-weave); border-radius: 2px;
+  font-family: var(--sns-body); box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+}
+body.sns-ui #notifications .notification.warning { border-left-color: var(--sns-sun); }
+body.sns-ui #notifications .notification.error { border-left-color: var(--sns-signal); }
+body.sns-ui #notifications .notification.success { border-left-color: var(--sns-champion); }
+
+body.sns-ui #tooltip,
+body.sns-ui .locked-tooltip {
+  background: rgba(25, 22, 42, 0.97); color: var(--sns-ink);
+  border: 1px solid var(--sns-line); border-radius: 2px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+  font-family: var(--sns-body);
+}
+
+body.sns-ui #context-menu,
+body.sns-ui .context-menu {
+  background: rgba(25, 22, 42, 0.98); color: var(--sns-ink);
+  border: 1px solid var(--sns-line); border-radius: 2px;
+}
+body.sns-ui #context-menu .context-item:hover,
+body.sns-ui .context-menu .context-item:hover { background: rgba(242, 176, 67, 0.12); color: var(--sns-bright); text-shadow: none; }
+
+/* ----- Pause: the Banded Star ----- */
+body.sns-ui #pause > img { display: none; }
+body.sns-ui #pause::before {
+  content: ""; display: block; width: 112px; height: 112px; margin: 0 auto 14px; border-radius: 50%;
+  background: repeating-linear-gradient(166deg, #fff0c4 0 4%, #ffc95e 4% 11%, #f39a35 11% 15%, #ffd98a 15% 22%, #de782a 22% 25%, #ffbf55 25% 33%);
+  background-size: 300% 300%;
+  animation: sns-bands 48s linear infinite;
+  box-shadow: 0 0 0 1px rgba(255, 214, 140, 0.25), 0 0 40px 10px rgba(242, 160, 60, 0.34), 0 0 110px 40px rgba(242, 120, 40, 0.13),
+    inset -12px -14px 26px rgba(90, 30, 0, 0.62), inset 9px 8px 20px rgba(255, 245, 215, 0.45);
+}
+body.sns-ui #pause figcaption,
+body.sns-ui #pause .pause-label {
+  font: 600 22px var(--sns-display); letter-spacing: 0.24em; text-transform: uppercase; color: var(--sns-bright);
+  text-shadow: 0 0 12px rgba(242, 176, 67, 0.5);
+}
+@keyframes sns-bands { to { background-position: 300% 0; } }

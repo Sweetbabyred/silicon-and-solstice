@@ -1,0 +1,96 @@
+{
+  "id": "silicon-and-solstice",
+  "title": "Silicon & Solstice",
+  "description": "Character sheets and rolls for Silicon & Solstice, a post-post-apocalyptic solarpunk setting on a modified Pathfinder 1e base (Wounds & Vigor, Spheres of Power, Spheres of Might).",
+  "version": "0.2.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "authors": [
+    {
+      "name": "Redsworth"
+    }
+  ],
+  "esmodules": [
+    "module/sns.mjs"
+  ],
+  "styles": [
+    "styles/sns.css",
+    "styles/ui.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "character": {
+        "htmlFields": [
+          "biography",
+          "notes"
+        ]
+      }
+    },
+    "Item": {
+      "class": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "race": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "feat": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "talent": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "weapon": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "armor": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "gear": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "hypertech": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "cybernetic": {
+        "htmlFields": [
+          "description"
+        ]
+      }
+    }
+  },
+  "grid": {
+    "distance": 5,
+    "units": "ft"
+  },
+  "primaryTokenAttribute": "health.bp",
+  "secondaryTokenAttribute": "health.wp",
+  "initiative": "1d20 + @init",
+  "url": "https://github.com/Sweetbabyred/silicon-and-solstice",
+  "manifest": "https://github.com/Sweetbabyred/silicon-and-solstice/releases/latest/download/system.json",
+  "download": "https://github.com/Sweetbabyred/silicon-and-solstice/releases/download/v0.2.0/silicon-and-solstice.zip"
+}

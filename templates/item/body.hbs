@@ -1,0 +1,10 @@
+<section class="item-body">
+  <div class="panel details">
+    {{> (lookup this "detailsPartial")}}
+    <div class="form-row"><label>Source</label><input type="text" name="system.source" value="{{system.source}}" placeholder="Rules doc or book"></div>
+  </div>
+  <div class="panel editor-panel">
+    <h3>Description</h3>
+    <prose-mirror name="system.description" value="{{system.description}}" toggled>{{{enrichedDescription}}}</prose-mirror>
+  </div>
+</section>
