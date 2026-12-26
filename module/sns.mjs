@@ -11,6 +11,32 @@ import { SnSItemSheet } from "./sheets/item-sheet.mjs";
 
 const ID = "silicon-and-solstice";
 
+/**
+ * RIN interface theme. Foundry V13 marks the interface and each window with
+ * .theme-light or .theme-dark from the player's color scheme setting (or their
+ * device's light/dark preference). While the RIN theme is on, every
+ * .theme-light is swapped for .theme-dark, so the light theme's own styles
+ * never apply. The player's stored setting is left untouched.
+ */
+function setRinTheme(on) {
+  document.body.classList.toggle("sns-ui", on);
+  if (!on) return;
+  const swap = el => {
+    if (el.classList?.contains("theme-light")) el.classList.replace("theme-light", "theme-dark");
+  };
+  const sweep = root => {
+    swap(root);
+    root.querySelectorAll?.(".theme-light").forEach(swap);
+  };
+  sweep(document.body);
+  new MutationObserver(mutations => {
+    for (const m of mutations) {
+      if (m.type === "attributes") swap(m.target);
+      else for (const node of m.addedNodes) if (node.nodeType === 1) sweep(node);
+    }
+  }).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ["class"] });
+}
+
 Hooks.once("init", () => {
   console.log("Silicon & Solstice | Initializing");
   CONFIG.SNS = SNS;
@@ -51,9 +77,9 @@ Hooks.once("init", () => {
     config: true,
     type: Boolean,
     default: true,
-    onChange: on => document.body.classList.toggle("sns-ui", on)
+    requiresReload: true
   });
-  document.body.classList.toggle("sns-ui", game.settings.get(ID, "rinTheme"));
+  setRinTheme(game.settings.get(ID, "rinTheme"));
 
   // The Wiki's fonts, for text and drawing tools (the files load through styles/sns.css).
   for (const family of ["Chakra Petch", "IBM Plex Sans", "IBM Plex Mono"]) {
