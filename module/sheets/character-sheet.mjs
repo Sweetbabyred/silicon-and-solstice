@@ -20,7 +20,7 @@ export class SnSCharacterSheet extends HandlebarsApplicationMixin(ActorSheetV2) 
 
   static DEFAULT_OPTIONS = {
     classes: ["sns", "sheet", "actor", "character"],
-    position: { width: 820, height: 860 },
+    position: { width: 960, height: 860 },
     window: { resizable: true },
     form: { submitOnChange: true },
     actions: {

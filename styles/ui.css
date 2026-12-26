@@ -287,6 +287,11 @@ body.sns-ui #pause {
   border-block: 1px solid rgba(242, 176, 67, 0.35);
   pointer-events: none;
 }
+/* Hold the banner steady: core animates it, and only the lines and star should move */
+body.sns-ui #pause,
+body.sns-ui #pause::before,
+body.sns-ui #pause::after { animation: none !important; }
+body.sns-ui #pause.paused { opacity: 1; }
 body.sns-ui #pause > img { display: none; }
 body.sns-ui #pause > figcaption {
   position: absolute; width: 1px; height: 1px; margin: 0; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
