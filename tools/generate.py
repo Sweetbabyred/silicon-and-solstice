@@ -259,3 +259,192 @@ for o in D["origins"]:
     p.item(f, "talent", o["name"], "hazard" if degen else "upgrade", dict(system(o, o["race"], "origin", "drawback" if degen else "talent", link(specline(o) + o["html"])), free=True))
     i = fid(p.name, o["race"], o["name"]); p.docs[-1]["_id"] = i; p.docs[-1]["_key"] = f"!items!{i}"
 p.save()
+
+# ================================================================ stage 3 (from tools/import_wiki.py)
+X = json.loads((C / "items.json").read_text())
+SRC = "Silicon & Solstice rules"
+esc = lambda s: html.escape(s, quote=False)
+bare = lambda h: html.unescape(re.sub(r"<[^>]+>", "", re.sub(r"\{\{[\w-]+\|(.*?)\}\}", r"\1", h)))
+def spec(d): return f"<p>{' · '.join(f'<strong>{k}:</strong> {v}' for k, v in d.items() if v and v != '—')}</p>"
+def price(s):
+    """The lowest price in the text, or 0 when it is not for sale by the piece."""
+    m = re.search(r"\d[\d,]*", s) if re.search(r"\d[\d,]* ℂ𝕣|\d (?:to|or|/) ", s) else None
+    return int(m[0].replace(",", "")) if m else 0
+def tiers(s):
+    """'+2: 400,000 · +4: 1,600,000 ℂ𝕣' as a list, for items sold at several strengths."""
+    t = [dict(label=re.sub(r"^Electricity ", "", a.strip()), cost=int(b.replace(",", ""))) for a, b in re.findall(r"([^·:]+): ([\d,]+)", s)]
+    return t if len(t) > 1 else []
+def pounds(s):
+    s = s.replace("about ", ""); m = re.match(r"(\d+) (\d)/(\d)|(\d)/(\d)|(\d+)", s)
+    if not m: return 0
+    return int(m[1]) + int(m[2]) / int(m[3]) if m[1] else int(m[4]) / int(m[5]) if m[4] else int(m[6])
+def put(p, folder, type, name, img, system, flags=None, key=None):
+    """Like Pack.item, but with drop instructions, and an id that can tell two entries of one name apart."""
+    p.item(p.folder(*folder) if isinstance(folder, tuple) else p.folder(folder), type, name, img, system)
+    if flags: p.docs[-1]["flags"] = {"silicon-and-solstice": flags}
+    if key: i = fid(p.name, key, name); p.docs[-1]["_id"] = i; p.docs[-1]["_key"] = f"!items!{i}"
+nth = lambda s: int(re.match(r"\d+", s)[0])
+WEAVE, RADC = "#45d0b3", "#b9d84a"
+
+# ---------------------------------------------------------------- feats
+p = Pack("feats")
+FCOL = {"Combat": "#ff8f3f", "General": "#f2b043", "Casting": "#f474c9", "Metamagic": "#f474c9", "Hypertech": WEAVE}
+for f in X["feats"]:
+    put(p, (f"{f['page']}: {f['section']}", FCOL[f["page"]]), "feat", f["name"], "upgrade", {
+        "description": link((specline(f, ()) if f["spec"] else "") + f["html"]), "source": SRC, "category": "feat", "tags": f["tags"], "prerequisites": f["prereq"], "uses": {"value": 0, "max": 0}})
+p.save()
+
+# ---------------------------------------------------------------- traditions
+p = Pack("traditions")
+MT = {"weaving": ("Weaving", WEAVE), "radiation": ("Radiation", RADC)}
+def tradition(desc, tags, prereq=""):
+    return {"description": link(desc), "source": SRC, "category": "tradition", "tags": tags, "prerequisites": prereq, "uses": {"value": 0, "max": 0}}
+CONV = {"Draining Casting": "Draining Casting", "Deathful Magic": "Deathful Magic", "Center of Power": "Center of Power and crits", "Somatic Casting": "Spell failure"}
+def option_text(o):
+    flavor = f"<p><em>{esc(o['flavor'])}</em></p>" if o["flavor"] else ""
+    return flavor + o["html"] + (f"<p>{X['conversions'][CONV[o['name']]]}</p>" if o["name"] in CONV else "")
+OPT = {(o["kind"], o["name"]): o for o in X["drawbacks"] + X["boons"]}
+SPB = {"6 levels": 1, "3 levels": 2, "1.5 levels": 4}   # which row of the leftover-drawback table a sample uses
+for t in X["magic"]:
+    label, color = MT[t["kind"]]
+    body = t["html"] + f"<p><strong>Casting ability:</strong> {esc(t['cam'])}</p>"
+    draws = [d.strip() for d in t["drawbacks"].split(",")]; boons, points = [], 0
+    for bn in re.split(r"[;,] (?!\+1 per)", t["boons"]):
+        m = re.search(r"per ([\d.]+ levels)", bn)
+        if m: points = SPB[m[1]]
+        else: boons.append(bn)
+    assert len(draws) == 2 * len(boons) + points, t["name"]          # each boon costs two general drawbacks
+    for title, group in (("Drawbacks", draws), ("Boons", boons)):
+        if not group: continue
+        body += f"<h3>{title}</h3>"
+        for g in group:
+            o = OPT[(t["kind"], re.sub(r" \(.*", "", g))]
+            body += f"<h4>{esc(g)}</h4>" + (o["html"] if o.get("defining") else re.sub(r"^<p><em>.*?</em></p>", "", option_text(o)))
+    if points: body += f"<p><strong>Bonus spell points:</strong> {esc(t['boons'].split('; ')[-1])}, from {points} leftover drawback{'s' * (points > 1)}.</p>"
+    put(p, (f"{label} traditions", color), "feat", t["name"], "book", tradition(body, f"{label} · {t['cam'].split(' ')[0]}"),
+        {"magic": {"type": t["kind"], "ability": {"Intelligence": "int", "Wisdom": "wis", "Charisma": "cha"}[t["cam"].split(" ")[0]], "fortified": "Fortified Casting" in boons,
+                   "drawbacks": ", ".join(draws), "boons": ", ".join(boons), "leftover": points}})
+
+COMBAT = {s["name"]: s for s in D["spheres"] if s["kind"] == "combat"}
+def cid(sphere, talent=None):
+    """A combat talent's id in its pack, or the sphere's own entry."""
+    s = COMBAT[sphere]
+    if talent is None: return sphere_id[s["id"]]
+    assert any(t["name"] == talent for t in s["talents"]), (sphere, talent)
+    return fid("combat-talents", s["id"], talent)
+def one(label, ids): return {"label": label, "items": ids}
+def loadout(s):
+    if s.startswith("Any one (discipline)"): return [one(t["name"], [cid("Loadout", t["name"])]) for t in COMBAT["Loadout"]["talents"] if t["tags"] == "(discipline)"]
+    return [one(n, [cid("Loadout", n)]) for n in s.split(" or ")]
+def sphere_options(s):
+    """'Freerun , with the Vault package' as choices, each a sphere and its package. An unnamed package becomes a choice."""
+    out = []
+    s = s.replace(" (choose one)", "")
+    named = re.match(r"(.+?) ?,? with the (.+?) (?:package|post)", s)
+    extra = ["Rad Flush"] if "Rad Flush as its mix" in s else []
+    for sp in ([named[1].strip()] if named else re.split(r", | or ", s)):
+        packs = named[2].split(" or ") if named else [t["name"] for t in COMBAT[sp]["talents"] if t["role"] == "package"] or [None]
+        for k in packs: out.append(one(sp + (f" ({k})" if k else ""), [cid(sp)] + ([cid(sp, k)] if k else []) + [cid(sp, e) for e in extra]))
+    return out
+def bonus(s, spheres):
+    n = re.sub(r" \([^)]*\)$|, for .*", "", s)
+    home = [sp for sp in [*spheres, "Loadout"] if any(t["name"] == n for t in COMBAT[sp]["talents"])]
+    assert len(home) == 1, (s, spheres, home)
+    return [one(n, [cid(home[0], n)])]
+for t in X["martial"]:
+    sp = t["spec"]
+    a, b = sp["Loadout"].split(", ")
+    so = sphere_options(sp["Sphere"]); names = {o["label"].split(" (")[0] for o in so}
+    grants = [one("Loadout", [one("Loadout", [cid("Loadout")])]), one("Loadout talent (from Kit)", loadout(a)), one("Second Loadout talent", loadout(b)), one("Sphere", so)]
+    if "Variable" in sp: grants.append(one("Variable", [o for v in sp["Variable"].split(", or ") for o in sphere_options(v)]))
+    else: grants.append(one("Bonus talent", bonus(sp["Bonus talent"], names)))
+    put(p, (f"Martial: {t['section']}", "#ff8f3f"), "feat", t["name"], "combat", tradition(specline(t) + t["html"], "Martial", t["prereq"]),
+        {"martial": True, "grants": [{"label": g["label"], "options": g["items"]} for g in grants]})
+for group, key, img in (("drawbacks", "Drawback", "hazard"), ("boons", "Boon", "aura")):
+    for o in X[group]:
+        label, color = MT[o["kind"]]
+        put(p, (f"{label} {group}", color), "feat", o["name"], img, tradition(option_text(o), f"{label} · {'Defining drawback' if o.get('defining') else key}"), key=o["kind"] + group)
+p.save()
+
+# ---------------------------------------------------------------- Hypertech
+SLOT = {"None": "none", "Loaded": "none", "Neural": "none", "Orbiter": "orbiter", "Held": "held"}
+def slot(s): w = s.split(" ")[0]; return SLOT.get(w, w.lower())
+def hyper(category, desc, cost, tag="", s="", cl=0, uses=0, effect="", daily=False):
+    return {"description": link(desc), "source": SRC, "quantity": 1, "weight": 0, "cost": cost, "equipped": False, "category": category, "slot": slot(s) if s else "none",
+            "casterLevel": cl, "charges": {"value": uses, "max": uses}, "daily": daily, "keyed": "", "woven": "[Woven]" in tag, "irradiated": "[Irradiated]" in tag, "effect": effect}
+p = Pack("hypertech")
+for key, folder, img in (("constant", "Constant Gear", "aura"), ("activated", "Activated Gear", "lightning"), ("charged", "Charged Devices", "explosion"), ("focus", "Named Foci", "eye"), ("relics", "Relics", "sun")):
+    for f in X[key]:
+        sp = f["spec"]; n = sp.get("Uses", ""); uses = 0; daily = False; effect = ""
+        if n.endswith("/day"): uses, daily, effect = int(n[0]), True, n
+        elif n: effect = n
+        m = re.search(r"(\d+) charges?$", sp.get("Holds", ""))
+        if m: uses, effect = int(m[1]), sp["Holds"]
+        if "Bonus" in sp:
+            effect = sp["Bonus"]; m = re.search(r"Reservoir \((\d)\)", effect)
+            if m: uses, daily = int(m[1]), True
+        if sp.get("Action"): effect += f" · {sp['Action']} action"
+        if "Tuned Armor" in f["tags"]: continue          # Warden's Aegis is a shield you wear; built with the samples below
+        lead = spec({k: esc(v) for k, v in sp.items()})
+        t = tiers(sp["Price"])
+        put(p, folder, "hypertech", f["name"], img, hyper({"relics": "other"}.get(key, key), lead + f["html"], t[0]["cost"] if t else price(sp["Price"]), f["tags"], sp.get("Slot", "Held" if key == "charged" else ""), nth(sp["CL"]), uses, effect, daily), {"tiers": t} if t else None)
+for f in X["foci"]:
+    t = [dict(label=f"+{n}", cost=200000 * n * n, cl=3 * n) for n in range(1, 6)]
+    put(p, "Standard Foci", "hypertech", f["Focus"], "eye", hyper("focus", spec({"Sphere": f["Sphere"], "Slot": f["Slot"], "Price": "+1 for 200,000 ℂ𝕣, up to +5 for 5,000,000 ℂ𝕣"}) +
+        f"<p>Your caster level with {f['Sphere']} gains an enhancement bonus of +1 to +5. A standard Focus carries that bonus and nothing else, and its caster level is at least 3 × the bonus.</p>", 200000, f["Tag"], f["Slot"], 3, 0, f"{f['Sphere']} caster level"), {"tiers": t})
+for f in X["focusMods"]:
+    put(p, "Focus Properties", "hypertech", f["Property"], "upgrade", hyper("focus", spec({"Tag": f["Tag"], "Counts as": f["Counts as"]}) + f"<p>{f['Effect']}</p>", price(f["Counts as"]), f["Tag"], effect=f"Counts as {f['Counts as']}" if "ℂ" not in f["Counts as"] else bare(f["Counts as"])), key="property")
+for f in X["consumables"]:
+    name = re.sub(r" \[.*", "", f["Item"]); tag = f["Item"] + {"Code Chips": "[Woven]", "Isotope Capsules": "[Irradiated]"}.get(f["section"], "")
+    put(p, f["section"], "hypertech", name, "pill" if f["section"] == "Injectors" else "item-bag", hyper("consumable", spec({"CL": f["CL"], "Complexity": f["Complexity"], "Price": f["Price"]}) + f"<p>{f['Effect']}</p>", price(f["Price"]), tag, "", nth(f["CL"]), 0, f["section"][:-1]))
+for k, cat, folder in (("modsArms", "tunedArms", "Weapon Mods"), ("modsArmor", "tunedArmor", "Armor and Shield Mods")):
+    for f in X[k]:
+        flat = "ℂ" in f["Counts as"]
+        put(p, folder, "hypertech", f["Mod"], "upgrade", hyper(cat, spec({"Tag": f["Tag"], "Price" if flat else "Counts as": f["Counts as"]}) + f"<p>{f['Effect']}</p>", price(f["Counts as"]) if flat else 0, f["Tag"], effect="" if flat else f"Counts as {bare(f['Counts as'])}"), key=k)
+def base_item(pack, name):
+    return next(json.loads(json.dumps(d)) for d in json.loads((ROOT / f"packs-src/{pack}.json").read_text()) if d["name"] == name and "Item" not in d.get("sorting", ""))
+MODS = {k: {m["Mod"]: m["Effect"] for m in X[k]} for k in ("modsArms", "modsArmor")}
+for k, pack, mods, folder in (("samplesArms", "weapons", "modsArms", "Sample Tuned Arms"), ("samplesArmor", "armor", "modsArmor", "Sample Tuned Armor")):
+    for f in X[k]:
+        built = bare(f["Built on"]); bn = re.sub(r" \([\d,]+ ℂ𝕣\)$", "", built).replace("SIN Weapon, Medium", "SIN Weapon (Medium)")
+        d = base_item(pack, bn); s = d["system"]; tuning = bare(f["Tuning"]); s["enhancement"] = int(tuning[1])
+        names = re.split(r", ", tuning[3:]); s["cost"] = price(f["Price"]); s["properties"] = ", ".join(x for x in (s["properties"], *names) if x)
+        s["description"] = link(spec({"Built on": built, "Tuning": tuning, "Price": f["Price"]}) + "".join(f"<p><strong>{esc(n)}.</strong> {MODS[mods][re.sub(r' [(].*', '', n)]}</p>" for n in names)) + s["description"]
+        put(p, folder, d["type"], f["Item"], d["img"].split("/")[-1][:-4], s)
+wa = next(f for f in X["focus"] if "Tuned Armor" in f["tags"]); d = base_item("armor", "Large Aegis"); s = d["system"]
+s.update(enhancement=1, cost=price(wa["spec"]["Price"]), description=link(spec({k: esc(v) for k, v in wa["spec"].items()}) + wa["html"]) + s["description"], properties=", ".join(x for x in (s["properties"], "+1 Lattice Focus") if x))
+put(p, "Sample Tuned Armor", "armor", wa["name"], d["img"].split("/")[-1][:-4], s)
+p.save()
+
+# ---------------------------------------------------------------- cybernetics
+p = Pack("cybernetics")
+GRADE = {"Trinket": ("trinket", "Trinkets"), "Minor implant": ("minor", "Minor Implants"), "Major cybernetic": ("major", "Major Cybernetics"), "Neural port": ("chip", "Talent Chips")}
+for g in GRADE:
+    for f in X["cybernetics"]:
+        tag, kind = f["tags"].split(" · ")
+        if kind != g: continue
+        sp = f["spec"]; t = tiers(sp["Price"]); grade, folder = GRADE[g]
+        put(p, folder, "cybernetic", f["name"], "radiation" if "Irr" in tag else "clockwork" if grade == "trinket" else "upgrade", {
+            "description": link(spec({k: esc(v) for k, v in sp.items()}) + f["html"]), "source": SRC, "grade": grade, "slot": slot(sp["Slot"]), "installed": True, "woven": "[Woven]" in tag, "irradiated": "[Irradiated]" in tag,
+            "cost": t[0]["cost"] if t else price(sp["Price"]), "effect": sp["Slot"] if "(" in sp["Slot"] else ""}, {"tiers": t} if t else None)
+p.save()
+
+# ---------------------------------------------------------------- gear
+p = Pack("gear")
+GIMG = {"Medicine": "pill", "Chemical Tools": "acid", "Chemical Weapons": "explosion", "Clothing": "item-bag", "Entertainment": "dice-target", "Food and Drink": "tankard", "Reclaiming Gear": "item-bag", "Tools": "anchor", "Kits": "chest", "Insurance": "heal"}
+for f in X["gear"]:
+    raw = f.get("Item") or f["Drug"]; m = re.search(r" \((Restricted|Illegal)\)$", raw); status = m[1] if m else ""
+    name = raw[:m.start()] if m else raw
+    n = re.search(r" \((\d+)\)$", name); n = int(n[1]) if n else 0
+    lead = {"Price": f["Price"], "Weight": f.get("Weight", ""), "Craft DC": f.get("Craft DC", ""), "Form": f.get("Form", ""), "Status": f.get("Status") or status, "Addiction": f.get("Addiction", "")}
+    put(p, f["page"], "gear", name, GIMG[f["page"]], {"description": link(spec(lead) + f"<p>{f['Effect']}</p>"), "source": SRC, "quantity": 1, "weight": pounds(f.get("Weight", "")), "cost": price(f["Price"]), "equipped": False,
+        "category": f["section"].replace("Reclaimer Insurance", "Insurance") + (f" · {status}" if status else ""), "charges": {"value": n, "max": n}})
+for f in X["vehicles"]:
+    lead = {k: v for k, v in f.items() if k not in ("section", "Vehicle", "Notes")}
+    put(p, "Vehicles", "gear", f["Vehicle"], "wing", {"description": link("<ul>" + "".join(f"<li><strong>{k}:</strong> {v}</li>" for k, v in lead.items() if v != "—") + f"</ul><p>{f['Notes']}</p>"), "source": SRC, "quantity": 1, "weight": 0,
+        "cost": price(f["Price"]), "equipped": False, "category": f"Vehicle · {bare(f['Package'])}", "charges": {"value": 0, "max": 0}})
+for f in X["vehicleMods"]:
+    m = re.search(r" \((Restricted|Illegal)\)$", f["Mod"]); status = m[1] if m else ""
+    put(p, "Vehicle Mods", "gear", f["Mod"][:m.start()] if m else f["Mod"], "upgrade", {"description": link(spec({"Price": f["Price"], "Status": status}) + f"<p>{f['Effect']}</p>"), "source": SRC, "quantity": 1, "weight": 0,
+        "cost": price(f["Price"]), "equipped": False, "category": "Vehicle mod" + (f" · {status}" if status else ""), "charges": {"value": 0, "max": 0}})
+p.save()

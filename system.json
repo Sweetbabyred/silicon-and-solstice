@@ -1,8 +1,8 @@
 {
   "id": "silicon-and-solstice",
   "title": "Silicon & Solstice",
-  "description": "Character sheets and rolls for Silicon & Solstice, a post-post-apocalyptic solarpunk setting on a modified Pathfinder 1e base (Wounds & Vigor, Spheres of Power, Spheres of Might).",
-  "version": "0.4.0",
+  "description": "Character sheets and rolls for Silicon & Solstice, a post-post-apocalyptic solarpunk setting. Uses Open Game Content; see OGL-NOTICE.md.",
+  "version": "0.5.0",
   "compatibility": {
     "minimum": "13",
     "verified": "13"
@@ -93,7 +93,7 @@
   "url": "https://github.com/Sweetbabyred/silicon-and-solstice",
   "readme": "https://github.com/Sweetbabyred/silicon-and-solstice/blob/main/README.md",
   "manifest": "https://github.com/Sweetbabyred/silicon-and-solstice/releases/latest/download/system.json",
-  "download": "https://github.com/Sweetbabyred/silicon-and-solstice/releases/download/v0.4.0/silicon-and-solstice.zip",
+  "download": "https://github.com/Sweetbabyred/silicon-and-solstice/releases/download/v0.5.0/silicon-and-solstice.zip",
   "packs": [
     {
       "name": "classes",
@@ -171,6 +171,61 @@
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
+    },
+    {
+      "name": "traditions",
+      "label": "Casting & Martial Traditions",
+      "path": "packs/traditions",
+      "type": "Item",
+      "system": "silicon-and-solstice",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "feats",
+      "label": "Feats",
+      "path": "packs/feats",
+      "type": "Item",
+      "system": "silicon-and-solstice",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "hypertech",
+      "label": "Hypertech",
+      "path": "packs/hypertech",
+      "type": "Item",
+      "system": "silicon-and-solstice",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cybernetics",
+      "label": "Cybernetics",
+      "path": "packs/cybernetics",
+      "type": "Item",
+      "system": "silicon-and-solstice",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "gear",
+      "label": "Gear, Kits & Vehicles",
+      "path": "packs/gear",
+      "type": "Item",
+      "system": "silicon-and-solstice",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "packFolders": [
@@ -185,7 +240,12 @@
         "armor",
         "magic-talents",
         "combat-talents",
-        "origin-talents"
+        "origin-talents",
+        "traditions",
+        "feats",
+        "hypertech",
+        "cybernetics",
+        "gear"
       ]
     }
   ]

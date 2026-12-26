@@ -171,8 +171,10 @@ export class HypertechData extends PhysicalItemData {
       slot: str("none", { choices: Object.keys(SNS.slots) }),
       casterLevel: int(0, { min: 0 }),
       charges: charges(),
+      daily: bool(false),
       keyed: str(),
       woven: bool(false),
+      irradiated: bool(false),
       effect: str()
     };
   }
@@ -186,6 +188,7 @@ export class CyberneticData extends BaseItemData {
       slot: str("none", { choices: Object.keys(SNS.slots) }),
       installed: bool(true),
       woven: bool(false),
+      irradiated: bool(false),
       cost: int(0, { min: 0 }),
       effect: str()
     };

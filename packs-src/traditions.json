@@ -1,0 +1,4352 @@
+[
+ {
+  "_id": "KWguHhj4rV01gYkP",
+  "_key": "!folders!KWguHhj4rV01gYkP",
+  "name": "Weaving traditions",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 100000,
+  "color": "#45d0b3",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "peJinDiYb3SvTjvX",
+  "_key": "!items!peJinDiYb3SvTjvX",
+  "name": "Rigger",
+  "type": "feat",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "description": "<p>Citadel-trained Weavers working through a worn or handheld rig. Most Reclaimer Weavers start here.</p><p><strong>Casting ability:</strong> Intelligence</p><h3>Drawbacks</h3><h4>Network Dependent</h4><p>Weaving acts through the network around you, so the network's condition limits what you can do.</p><table><thead><tr><th>Network</th><th>Where</th><th>Effect on your sphere abilities</th></tr></thead> <tbody><tr><td>Saturated</td><td>Citadel Nu-Seattle; Outpost Colonies with maintained networks</td><td>No penalty</td></tr> <tr><td>Corroded</td><td>Most of the Vast</td><td>Range drops one step (Long → Medium → Close → Touch). Nothing reaches beyond Medium.</td></tr> <tr><td>Dead</td><td>Inert SIN-Code (the Great Glass Cordillera); shielded vaults; areas wiped by Weaving</td><td>Only personal or touch range works. Your own SINs still answer you; the world's do not.</td></tr></tbody></table><p><strong>Weaving works at range.</strong> Most Weaving sphere abilities start at close range or better, not touch. Range talents push them further; Network Dependent pulls them back wherever the network is damaged.</p><p><strong>Network nodes.</strong> Weavers can push back. A @UUID[Compendium.silicon-and-solstice.magic-talents.Item.jYvlSYu7UYZmecef]{Link} node makes the network inside its area one step better (Dead counts as Corroded, Corroded as Saturated), or two steps with Deep Node. Network Dependent checks the network where the caster stands.</p><h4>Focus Casting (weave rig)</h4><p>Need the focus wielded or equipped, or make a concentration check. A lost focus takes 8 hours to rebond.</p><h4>Somatic Casting</h4><p>Need a free hand; armor heavier than light risks spell failure.</p><p><strong>Spell failure:</strong> Somatic Casting's \"arcane spell failure\" applies to both magic types.</p><h4>Verbal Casting</h4><p>Need a clear voice; casting is audible and impossible in magical silence.</p><h3>Boons</h3><h4>Easy Focus</h4><p>Maintaining concentration takes a move action.</p><p><strong>Bonus spell points:</strong> +1 spell point, +1 per 3 levels in casting classes, from 2 leftover drawbacks.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Weaving · Intelligence",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "KWguHhj4rV01gYkP",
+  "sort": 100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "magic": {
+     "type": "weaving",
+     "ability": "int",
+     "fortified": false,
+     "drawbacks": "Network Dependent, Focus Casting (weave rig), Somatic Casting, Verbal Casting",
+     "boons": "Easy Focus",
+     "leftover": 2
+    }
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "B3PSagKhZsdhnmGA",
+  "_key": "!items!B3PSagKhZsdhnmGA",
+  "name": "Wired",
+  "type": "feat",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "description": "<p>The interface is built into the nervous system. Common in the Defense Force and corporate security. DEVILs can take it too.</p><p><strong>Casting ability:</strong> Intelligence</p><h3>Drawbacks</h3><h4>Network Dependent</h4><p>Weaving acts through the network around you, so the network's condition limits what you can do.</p><table><thead><tr><th>Network</th><th>Where</th><th>Effect on your sphere abilities</th></tr></thead> <tbody><tr><td>Saturated</td><td>Citadel Nu-Seattle; Outpost Colonies with maintained networks</td><td>No penalty</td></tr> <tr><td>Corroded</td><td>Most of the Vast</td><td>Range drops one step (Long → Medium → Close → Touch). Nothing reaches beyond Medium.</td></tr> <tr><td>Dead</td><td>Inert SIN-Code (the Great Glass Cordillera); shielded vaults; areas wiped by Weaving</td><td>Only personal or touch range works. Your own SINs still answer you; the world's do not.</td></tr></tbody></table><p><strong>Weaving works at range.</strong> Most Weaving sphere abilities start at close range or better, not touch. Range talents push them further; Network Dependent pulls them back wherever the network is damaged.</p><p><strong>Network nodes.</strong> Weavers can push back. A @UUID[Compendium.silicon-and-solstice.magic-talents.Item.jYvlSYu7UYZmecef]{Link} node makes the network inside its area one step better (Dead counts as Corroded, Corroded as Saturated), or two steps with Deep Node. Network Dependent checks the network where the caster stands.</p><h4>Center of Power (neural port)</h4><p>A confirmed crit on you costs 1d4 spell points and dazes you 1 round. Incompatible with Focus Casting.</p><p><strong>Center of Power and crits:</strong> a confirmed crit already Disrupts; against a Center of Power caster it also costs 1d4 spell points and dazes them.</p><h4>Consciousness Linked</h4><p>Your effects end if you sleep, fall unconscious or lose coherent thought.</p><h4>Exposed Matrix</h4><p>Each active effect forms a matrix with hit points equal to caster level; sundering it ends the effect.</p><h3>Boons</h3><h4>Overcharge</h4><p>+2 caster level on one ability, then fatigued (→ exhausted → unconscious 1d4 rounds). Fatigue-immune creatures cannot use it. DEVILs are not fatigue-immune.</p><p><strong>Bonus spell points:</strong> +1 spell point, +1 per 3 levels in casting classes, from 2 leftover drawbacks.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Weaving · Intelligence",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "KWguHhj4rV01gYkP",
+  "sort": 200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "magic": {
+     "type": "weaving",
+     "ability": "int",
+     "fortified": false,
+     "drawbacks": "Network Dependent, Center of Power (neural port), Consciousness Linked, Exposed Matrix",
+     "boons": "Overcharge",
+     "leftover": 2
+    }
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "iKhQmPriaw4nMe3f",
+  "_key": "!items!iKhQmPriaw4nMe3f",
+  "name": "Nanoborn",
+  "type": "feat",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "description": "<p>Born with SINs woven through their nerves. Casting DEVILs are usually Nanoborn.</p><p><strong>Casting ability:</strong> Charisma</p><h3>Drawbacks</h3><h4>Network Dependent</h4><p>Weaving acts through the network around you, so the network's condition limits what you can do.</p><table><thead><tr><th>Network</th><th>Where</th><th>Effect on your sphere abilities</th></tr></thead> <tbody><tr><td>Saturated</td><td>Citadel Nu-Seattle; Outpost Colonies with maintained networks</td><td>No penalty</td></tr> <tr><td>Corroded</td><td>Most of the Vast</td><td>Range drops one step (Long → Medium → Close → Touch). Nothing reaches beyond Medium.</td></tr> <tr><td>Dead</td><td>Inert SIN-Code (the Great Glass Cordillera); shielded vaults; areas wiped by Weaving</td><td>Only personal or touch range works. Your own SINs still answer you; the world's do not.</td></tr></tbody></table><p><strong>Weaving works at range.</strong> Most Weaving sphere abilities start at close range or better, not touch. Range talents push them further; Network Dependent pulls them back wherever the network is damaged.</p><p><strong>Network nodes.</strong> Weavers can push back. A @UUID[Compendium.silicon-and-solstice.magic-talents.Item.jYvlSYu7UYZmecef]{Link} node makes the network inside its area one step better (Dead counts as Corroded, Corroded as Saturated), or two steps with Deep Node. Network Dependent checks the network where the caster stands.</p><h4>Magical Signs (nanite haze)</h4><p>Casting breaks stealth; observers within 60 ft. identify your sphere, talents and tradition.</p><h4>Emotional Casting</h4><p>Cannot cast while under a non-harmless emotion effect.</p><h3>Boons</h3><h4>Draw Magic</h4><p>+1 caster level with 3+ creatures under your effects within 30 ft.; +2 with 6+.</p><p><strong>Bonus spell points:</strong> +1 spell point, +1 per 6 levels in casting classes, from 1 leftover drawback.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Weaving · Charisma",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "KWguHhj4rV01gYkP",
+  "sort": 300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "magic": {
+     "type": "weaving",
+     "ability": "cha",
+     "fortified": false,
+     "drawbacks": "Network Dependent, Magical Signs (nanite haze), Emotional Casting",
+     "boons": "Draw Magic",
+     "leftover": 1
+    }
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "uYUzLpOmaXxgT95A",
+  "_key": "!folders!uYUzLpOmaXxgT95A",
+  "name": "Radiation traditions",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 200000,
+  "color": "#b9d84a",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "oIPqycNLNF148Jt6",
+  "_key": "!items!oIPqycNLNF148Jt6",
+  "name": "Geiger",
+  "type": "feat",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "description": "<p>Spontaneous mutants: Abnormals, Vast-born survivors, anyone the fallout changed. Raw, unstable and loud.</p><p><strong>Casting ability:</strong> Charisma</p><h3>Drawbacks</h3><h4>Radiation Sickness</h4><p>Each time you spend spell points, make a Fortitude save or become <strong>sickened</strong>; if already sickened, you become <strong>nauseated</strong>.</p><h4>Magical Signs (Geiger crackle and flash)</h4><p>Casting breaks stealth; observers within 60 ft. identify your sphere, talents and tradition.</p><h4>Wild Magic</h4><p>10% chance of a wild magic event on each ability, rolled on the <em>rod of wonder</em> table.</p><h4>Emotional Casting</h4><p>Cannot cast while under a non-harmless emotion effect.</p><h3>Boons</h3><h4>Wild Surge</h4><p>Free action: +2 caster level on your next effect, but your wild magic chance doubles.</p><h4>Deathful Magic</h4><p>+1 caster level while wounded; +2 deeper in (see conversions).</p><p><strong>Deathful Magic:</strong> \"half your hit points\" becomes <strong>at or below your wound threshold</strong> (+1 caster level); \"one-quarter\" becomes <strong>at or below half your wound threshold</strong> (+2). BP does not count.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Radiation · Charisma",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "uYUzLpOmaXxgT95A",
+  "sort": 500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "magic": {
+     "type": "radiation",
+     "ability": "cha",
+     "fortified": false,
+     "drawbacks": "Radiation Sickness, Magical Signs (Geiger crackle and flash), Wild Magic, Emotional Casting",
+     "boons": "Wild Surge, Deathful Magic",
+     "leftover": 0
+    }
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "JVMKSVJZi9kIkH08",
+  "_key": "!items!JVMKSVJZi9kIkH08",
+  "name": "Curie",
+  "type": "feat",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "description": "<p>Clinical casters made by controlled gene therapy, trained in Shehaqim's hospitals. Precise and supply-hungry, with the deepest spell point pools.</p><p><strong>Casting ability:</strong> Intelligence</p><h3>Drawbacks</h3><h4>Radiation Sickness</h4><p>Each time you spend spell points, make a Fortitude save or become <strong>sickened</strong>; if already sickened, you become <strong>nauseated</strong>.</p><h4>Material Casting (isotope capsules)</h4><p>You consume materials when casting.</p><h4>Focus Casting (shielded emitter)</h4><p>Need the focus wielded or equipped, or make a concentration check.</p><h4>Somatic Casting</h4><p>Need a free hand; armor heavier than light risks spell failure.</p><p><strong>Spell failure:</strong> Somatic Casting's \"arcane spell failure\" applies to both magic types.</p><p><strong>Bonus spell points:</strong> +1 spell point, +1 per 1.5 levels in casting classes, from 4 leftover drawbacks.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Radiation · Intelligence",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "uYUzLpOmaXxgT95A",
+  "sort": 600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "magic": {
+     "type": "radiation",
+     "ability": "int",
+     "fortified": false,
+     "drawbacks": "Radiation Sickness, Material Casting (isotope capsules), Focus Casting (shielded emitter), Somatic Casting",
+     "boons": "",
+     "leftover": 4
+    }
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "LOULojqOr4zoAonp",
+  "_key": "!items!LOULojqOr4zoAonp",
+  "name": "Gray",
+  "type": "feat",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "description": "<p>Fitted with an implanted micro-reactor; common in Machon's industry and the Defense Force. Named for the pallor it leaves.</p><p><strong>Casting ability:</strong> Wisdom (Con via Fortified)</p><h3>Drawbacks</h3><h4>Radiation Sickness</h4><p>Each time you spend spell points, make a Fortitude save or become <strong>sickened</strong>; if already sickened, you become <strong>nauseated</strong>.</p><h4>Center of Power (micro-reactor)</h4><p>A confirmed crit on you costs 1d4 spell points and dazes you 1 round.</p><p><strong>Center of Power and crits:</strong> a confirmed crit already Disrupts; against a Center of Power caster it also costs 1d4 spell points and dazes them.</p><h4>Witchmarked (gray pallor and glow)</h4><p>Observers can make a Knowledge check to learn your caster level and spheres. Incompatible with Magical Signs.</p><h4>Draining Casting</h4><p>Each spell point costs you (see conversions). Required for Fortified Casting.</p><p><strong>Draining Casting:</strong> instead of nonlethal damage, each spell point spent lowers your <strong>maximum BP (or VP)</strong> by 1, +1 per 5 caster levels, until you rest. With no BP or VP left to lower, you take 1 WP per spell point instead.</p><h3>Boons</h3><h4>Fortified Casting</h4><p>Use Constitution as CAM if higher. Requires Draining Casting.</p><h4>Overcharge</h4><p>+2 caster level on one ability, then fatigued (→ exhausted → unconscious 1d4 rounds).</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Radiation · Wisdom",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "uYUzLpOmaXxgT95A",
+  "sort": 700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "magic": {
+     "type": "radiation",
+     "ability": "wis",
+     "fortified": true,
+     "drawbacks": "Radiation Sickness, Center of Power (micro-reactor), Witchmarked (gray pallor and glow), Draining Casting",
+     "boons": "Fortified Casting, Overcharge",
+     "leftover": 0
+    }
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "y664NGecJliAIQDW",
+  "_key": "!folders!y664NGecJliAIQDW",
+  "name": "Martial: The Lodges and the Citadel's Forces",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 300000,
+  "color": "#ff8f3f",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "k04xIusAQbJNh2lj",
+  "_key": "!items!k04xIusAQbJNh2lj",
+  "name": "Lodge Basics",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Any one (discipline) talent, Armor Training · <strong>Sphere:</strong> Medic, Recon or Engineering (choose one) · <strong>Bonus talent:</strong> Covered Switch</p><p>The Civil Dominion's standard course, taught at every Reclaimer Lodge. Most new Reclaimers start here, and plenty never need anything else. Lodges drill the Reboot before anything else.</p><p><strong>Carries:</strong> A weapon from the chosen family, and medium armor.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "y664NGecJliAIQDW",
+  "sort": 900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Ballistic Training",
+        "items": [
+         "l0QrOnvgMTUMJPI7"
+        ]
+       },
+       {
+        "label": "Bio Training",
+        "items": [
+         "cruhcAb0JBjkJm0r"
+        ]
+       },
+       {
+        "label": "Bolt Training",
+        "items": [
+         "edzeoVBOQQus8u65"
+        ]
+       },
+       {
+        "label": "Chain Training",
+        "items": [
+         "isTEyqXwTQKkh1s5"
+        ]
+       },
+       {
+        "label": "Custom Training",
+        "items": [
+         "RUJZBCcWknnbZBnk"
+        ]
+       },
+       {
+        "label": "Gauntlet Training",
+        "items": [
+         "dyZjG7ehfauxUypZ"
+        ]
+       },
+       {
+        "label": "Heavy Training",
+        "items": [
+         "VdgLTGDvfTJyx7fu"
+        ]
+       },
+       {
+        "label": "Hardlight Training",
+        "items": [
+         "WtzcXH45cpbAtOu6"
+        ]
+       },
+       {
+        "label": "Kinetic Training",
+        "items": [
+         "NMkVKbmaKVZg8BDK"
+        ]
+       },
+       {
+        "label": "Mono Training",
+        "items": [
+         "P1VxUkc0pC4QUMDK"
+        ]
+       },
+       {
+        "label": "Power Training",
+        "items": [
+         "XeMmDlKB16MJvUle"
+        ]
+       },
+       {
+        "label": "Shield Training",
+        "items": [
+         "QWvowasVi6PB4anN"
+        ]
+       },
+       {
+        "label": "SIN Training",
+        "items": [
+         "O9dCRO11C247Hn7p"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Armor Training",
+        "items": [
+         "TQYLlqCFN0kBKAIK"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Medic",
+        "items": [
+         "j9xFWdBvA1YHxpZG"
+        ]
+       },
+       {
+        "label": "Recon",
+        "items": [
+         "g5Cf4GMQUS5DnDNP"
+        ]
+       },
+       {
+        "label": "Engineering",
+        "items": [
+         "teLcUfuQc8o4BAmV"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Covered Switch",
+        "items": [
+         "7h3jWoILkdlGmqTl"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "0VPFHECChe3cAOIm",
+  "_key": "!items!0VPFHECChe3cAOIm",
+  "name": "Fire Team",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Ballistic Training or Hardlight Training, Armor Training · <strong>Sphere:</strong> Volley · <strong>Bonus talent:</strong> Suppressing Fire (salvo)</p><p>Civil Dominion Defense Force infantry: four rifles, one plan, and a line of fire that keeps the enemy's head down while someone else moves.</p><p><strong>Carries:</strong> An automatic rifle or an auto hardlight longarm, and medium armor.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "y664NGecJliAIQDW",
+  "sort": 1000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Ballistic Training",
+        "items": [
+         "l0QrOnvgMTUMJPI7"
+        ]
+       },
+       {
+        "label": "Hardlight Training",
+        "items": [
+         "WtzcXH45cpbAtOu6"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Armor Training",
+        "items": [
+         "TQYLlqCFN0kBKAIK"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Volley",
+        "items": [
+         "wf80NGEitJicTc86"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Suppressing Fire",
+        "items": [
+         "vsWyFMzqqUy2OSuy"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "pXeoH9MtF1Dzrgfh",
+  "_key": "!items!pXeoH9MtF1Dzrgfh",
+  "name": "Breaching Team",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Power Training or Kinetic Training, Armor Training · <strong>Sphere:</strong> Vanguard · <strong>Bonus talent:</strong> First Through the Door</p><p>The P.D. and the Defense Force both field breaching teams, trained to break Barriers and doors alike. Being first through the door is a job, not an accident.</p><p><strong>Carries:</strong> A power waraxe or a kinetic warhammer, and medium armor.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "y664NGecJliAIQDW",
+  "sort": 1100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Power Training",
+        "items": [
+         "XeMmDlKB16MJvUle"
+        ]
+       },
+       {
+        "label": "Kinetic Training",
+        "items": [
+         "NMkVKbmaKVZg8BDK"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Armor Training",
+        "items": [
+         "TQYLlqCFN0kBKAIK"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Vanguard",
+        "items": [
+         "gBjkyxoQSQFsjCyW"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "First Through the Door",
+        "items": [
+         "L2zO2K8v24kSy9vX"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "6HjYlvQmA3EuSsnd",
+  "_key": "!items!6HjYlvQmA3EuSsnd",
+  "name": "Riot Line",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Shield Training, Armor Training · <strong>Sphere:</strong> Bulwark , with the Hold Ground post · <strong>Bonus talent:</strong> Riot Wall</p><p>Citadel P.D. riot squads hold a corridor with a wall of Riot Aegises while the crowd decides to go home.</p><p><strong>Carries:</strong> A Riot Aegis and a kinetic mace.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "y664NGecJliAIQDW",
+  "sort": 1200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Shield Training",
+        "items": [
+         "QWvowasVi6PB4anN"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Armor Training",
+        "items": [
+         "TQYLlqCFN0kBKAIK"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Bulwark (Hold Ground)",
+        "items": [
+         "lm2SpuwYR6WO0pLk",
+         "f7WJIps6rJjZSuKB"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Riot Wall",
+        "items": [
+         "lNoYgXt0DRZWUpxp"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "TCzYRyyxOuOZIaif",
+  "_key": "!items!TCzYRyyxOuOZIaif",
+  "name": "Wall Watch",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Ballistic Training, Heavy Training · <strong>Sphere:</strong> Overwatch · <strong>Bonus talent:</strong> Long Range</p><p>Vilon is the Citadel's outer wall, and the Defense Force marksmen posted on it watch the Vast through a scope all day. They hit what they can see, at ranges most people cannot.</p><p><strong>Carries:</strong> A rifle, or a Rail Driver on the wall.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "y664NGecJliAIQDW",
+  "sort": 1300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Ballistic Training",
+        "items": [
+         "l0QrOnvgMTUMJPI7"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Heavy Training",
+        "items": [
+         "VdgLTGDvfTJyx7fu"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Overwatch",
+        "items": [
+         "QGzZaV2ITeVHcp7P"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Long Range",
+        "items": [
+         "BUjyy70104HtBJF3"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "JP3wQn8Al2hnbbgy",
+  "_key": "!items!JP3wQn8Al2hnbbgy",
+  "name": "Hazmat Response",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Hardlight Training, Armor Training · <strong>Sphere:</strong> Chemistry , with the Mixes package and Rad Flush as its mix · <strong>Bonus talent:</strong> Sticky Foam (mix)</p><p>The Dominion's hazard crews go where the air is toxic and the Fallout is heavy: spills in Machon's plants, Hot Zones in the Vast. Many are Abnormals, whose fortitude makes the work survivable.</p><p><strong>Carries:</strong> A hardlight sidearm, medium armor and a sealed mask.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "y664NGecJliAIQDW",
+  "sort": 1400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Hardlight Training",
+        "items": [
+         "WtzcXH45cpbAtOu6"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Armor Training",
+        "items": [
+         "TQYLlqCFN0kBKAIK"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Chemistry (Mixes)",
+        "items": [
+         "jdSnUjz3qOBlkuZQ",
+         "62rsyUZBxg2fxgkP",
+         "XWGC9RK77VNTAE65"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Sticky Foam",
+        "items": [
+         "ifnbPMk7O9vG21n6"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "MW9zh3qsCqtlEUPD",
+  "_key": "!items!MW9zh3qsCqtlEUPD",
+  "name": "Interdiction Corps",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Armor Training, Kinetic Training · <strong>Sphere:</strong> Vanguard · <strong>Bonus talent:</strong> Wallbreaker</p><p>The Defense Force's mage-breakers: plated heavy infantry trained to walk through a lattice wall, smash it down and bring the hammer down on the Weaver behind it. Most Auditors in uniform came up through the Corps, and the Nullifiers it finds, it keeps.</p><p><strong>Carries:</strong> A kinetic warhammer or a kinetic maul, and a Mars Pattern Armorsuit.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "y664NGecJliAIQDW",
+  "sort": 1500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Armor Training",
+        "items": [
+         "TQYLlqCFN0kBKAIK"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Kinetic Training",
+        "items": [
+         "NMkVKbmaKVZg8BDK"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Vanguard",
+        "items": [
+         "gBjkyxoQSQFsjCyW"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Wallbreaker",
+        "items": [
+         "an2v0ETFV4xDKDFY"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "hZYk2b0sXfgU21Xd",
+  "_key": "!items!hZYk2b0sXfgU21Xd",
+  "name": "Dominion Inquest",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Ballistic Training, Concealed Carry · <strong>Sphere:</strong> Recon · <strong>Bonus talent:</strong> Read Their Style</p><p>The Civil Dominion's own investigators, and the office the Auditors grew out of. They read the scene before they read the suspect, and they serve the warrant once they are sure. Writ Hunters learn here before they go out alone.</p><p><strong>Carries:</strong> A heavy automatic handgun under Io Pattern Outerwear, and a Dominion credential.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "y664NGecJliAIQDW",
+  "sort": 1600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Ballistic Training",
+        "items": [
+         "l0QrOnvgMTUMJPI7"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Concealed Carry",
+        "items": [
+         "4XVd7UveFefpwG9R"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Recon",
+        "items": [
+         "g5Cf4GMQUS5DnDNP"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Read Their Style",
+        "items": [
+         "ecQ4Il01sbhkZo0c"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "QJ3i9hH6czt6ebYU",
+  "_key": "!items!QJ3i9hH6czt6ebYU",
+  "name": "Triage Corps",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Hardlight Training, Light Kit · <strong>Sphere:</strong> Medic · <strong>Bonus talent:</strong> Drag to Cover</p><p>Medics trained in Shehaqim's hospitals for the front line: the Defense Force, the Lodges, and anyone else who needs someone who can work under fire.</p><p><strong>Carries:</strong> A hardlight sidearm and a trauma kit.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "y664NGecJliAIQDW",
+  "sort": 1700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Hardlight Training",
+        "items": [
+         "WtzcXH45cpbAtOu6"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Light Kit",
+        "items": [
+         "IzsFGNSlxWQSdU3Q"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Medic",
+        "items": [
+         "j9xFWdBvA1YHxpZG"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Drag to Cover",
+        "items": [
+         "SqS5YariqMHHSP5w"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "ZKKLPErKx6LePWHP",
+  "_key": "!folders!ZKKLPErKx6LePWHP",
+  "name": "Martial: Work in the Layers",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 400000,
+  "color": "#ff8f3f",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "U7JXDCCHj7FrfFX0",
+  "_key": "!items!U7JXDCCHj7FrfFX0",
+  "name": "Close Protection",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Shield Training, Concealed Carry · <strong>Sphere:</strong> Bulwark , with the Guard post · <strong>Bonus talent:</strong> Step In</p><p>Corporate security and private bodyguards, from Shehaqim's affluent districts to the corporate lobbies that refuse open carry.</p><p><strong>Carries:</strong> A Hardlight Bracer and a concealed hardlight sidearm.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "ZKKLPErKx6LePWHP",
+  "sort": 1900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Shield Training",
+        "items": [
+         "QWvowasVi6PB4anN"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Concealed Carry",
+        "items": [
+         "4XVd7UveFefpwG9R"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Bulwark (Guard)",
+        "items": [
+         "lm2SpuwYR6WO0pLk",
+         "0AiEQ3EyiQNFBAhq"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Step In",
+        "items": [
+         "YrB8ymDQYp3Nl9Kh"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "jTFUeAygT1Fmze1w",
+  "_key": "!items!jTFUeAygT1Fmze1w",
+  "name": "Tower Compliance",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Power Training, Concealed Carry · <strong>Sphere:</strong> Command , with the Outfit package · <strong>Bonus talent:</strong> Analysts (outfit)</p><p>Corporate compliance in Shehaqim's towers: the administrators who audit Contracts and licenses, and the quiet teams that take an unlicensed caster off the payroll before the Dominion hears of it. Compliance Officers come from here, and so do many Auditors who left the towers for Reclaimer work.</p><p><strong>Carries:</strong> A power saber and a handgun under Io Pattern Outerwear, and a firm's credentials.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "ZKKLPErKx6LePWHP",
+  "sort": 2000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Power Training",
+        "items": [
+         "XeMmDlKB16MJvUle"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Concealed Carry",
+        "items": [
+         "4XVd7UveFefpwG9R"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Command (Outfit)",
+        "items": [
+         "29hVaBqqAEACZ1LO",
+         "DUPB2bDF5nngDIHW"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Analysts",
+        "items": [
+         "OScDlYIwoaII0Bqn"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "dhcFO7QPJitVNOut",
+  "_key": "!items!dhcFO7QPJitVNOut",
+  "name": "Banded Star Crew",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Hardlight Training, Armor Training · <strong>Sphere:</strong> Engineering · <strong>Bonus talent:</strong> Jury-Rig</p><p>The engineers who keep Machon's plants, and the Banded Star itself, running. A fusion sun does not stop for a fight, so neither do they.</p><p><strong>Carries:</strong> A hardlight handaxe, a tool belt and medium armor.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "ZKKLPErKx6LePWHP",
+  "sort": 2100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Hardlight Training",
+        "items": [
+         "WtzcXH45cpbAtOu6"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Armor Training",
+        "items": [
+         "TQYLlqCFN0kBKAIK"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Engineering",
+        "items": [
+         "teLcUfuQc8o4BAmV"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Jury-Rig",
+        "items": [
+         "rCYbO4AzoNeKEsBX"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "mseWyfyYpf6EnolQ",
+  "_key": "!items!mseWyfyYpf6EnolQ",
+  "name": "Heavy Freight",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Kinetic Training, Heavy Training · <strong>Sphere:</strong> Juggernaut · <strong>Bonus talent:</strong> Heavy Lifter</p><p>Machon's freight crews move cargo with exo-frames, Pile Drivers and brute force, and settle disputes on the loading floor the same way.</p><p><strong>Carries:</strong> A kinetic maul, or a Pile Driver.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "ZKKLPErKx6LePWHP",
+  "sort": 2200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Kinetic Training",
+        "items": [
+         "NMkVKbmaKVZg8BDK"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Heavy Training",
+        "items": [
+         "VdgLTGDvfTJyx7fu"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Juggernaut",
+        "items": [
+         "NvpjNvlP4AXPEJaB"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Heavy Lifter",
+        "items": [
+         "yaIXVj0RgifZY4oV"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "hRtm90xWZ5jBDZyf",
+  "_key": "!items!hRtm90xWZ5jBDZyf",
+  "name": "Demo Crew",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Kinetic Training, Armor Training · <strong>Sphere:</strong> Demolitions · <strong>Bonus talent:</strong> Blow a Hole</p><p>Zabul builds spires, and Machon tears plants down to build new ones. Demolition crews do both, and know exactly where a wall wants to break.</p><p><strong>Carries:</strong> A kinetic hammer, a demo kit and medium armor.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "ZKKLPErKx6LePWHP",
+  "sort": 2300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Kinetic Training",
+        "items": [
+         "NMkVKbmaKVZg8BDK"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Armor Training",
+        "items": [
+         "TQYLlqCFN0kBKAIK"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Demolitions",
+        "items": [
+         "8dip64C42hZFtfPL"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Blow a Hole",
+        "items": [
+         "ToprdJZSzUFUhwxX"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "ZooGX0CXERMHJSX7",
+  "_key": "!items!ZooGX0CXERMHJSX7",
+  "name": "Air Lane Courier",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Light Kit, Quickdraw · <strong>Sphere:</strong> Pilot , with the Aerial package · <strong>Bonus talent:</strong> Ace Pilot</p><p>Couriers and hover-jockeys who run the Citadel's SIN-lit air lanes, licensed or not. They know every lane, and every no-fly zone worth cutting through.</p><p><strong>Carries:</strong> A hoverbike and a sidearm.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "ZKKLPErKx6LePWHP",
+  "sort": 2400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Light Kit",
+        "items": [
+         "IzsFGNSlxWQSdU3Q"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Quickdraw",
+        "items": [
+         "9aSFmbMt92PPBWos"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Pilot (Aerial)",
+        "items": [
+         "IX2ozMGIY0S9aq3O",
+         "hPpBcY6dsvngHhnl"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Ace Pilot",
+        "items": [
+         "nsUrkbEnQe7Y7F2m"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "NTsBeIW0QU0iZSDK",
+  "_key": "!items!NTsBeIW0QU0iZSDK",
+  "name": "Filter Diver",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Mono Training, Light Kit · <strong>Sphere:</strong> Freerun , with the Dive package · <strong>Bonus talent:</strong> Deep Lungs (dive)</p><p>The divers who maintain the deep water-filtration plants under Raki'a's Great Subterranean Lake. A mono edge has no cell to short out.</p><p><strong>Carries:</strong> A monogladius and a rebreather.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "ZKKLPErKx6LePWHP",
+  "sort": 2500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Mono Training",
+        "items": [
+         "P1VxUkc0pC4QUMDK"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Light Kit",
+        "items": [
+         "IzsFGNSlxWQSdU3Q"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Freerun (Dive)",
+        "items": [
+         "WZ8mExvTCNS1inSj",
+         "FhAZoCjK3SJTHKHh"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Deep Lungs",
+        "items": [
+         "YQJ84UIFIduGHqy9"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "MPK8jvUdVgHaJjGr",
+  "_key": "!items!MPK8jvUdVgHaJjGr",
+  "name": "Jungle Warden",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Bolt Training, Light Kit · <strong>Sphere:</strong> Wrangler , with the Handler package · <strong>Bonus talent:</strong> Know the Wilds, for the Grand Ma'on Jungle</p><p>Wardens keep the Grand Ma'on Jungle's aberrant wildlife in, its tourists safe, and smugglers out.</p><p><strong>Carries:</strong> A light repeater and a trained hound.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "ZKKLPErKx6LePWHP",
+  "sort": 2600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Bolt Training",
+        "items": [
+         "edzeoVBOQQus8u65"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Light Kit",
+        "items": [
+         "IzsFGNSlxWQSdU3Q"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Wrangler (Handler)",
+        "items": [
+         "3y9GDFLn7nueXKtE",
+         "qZDBzGyRxzMK0ATk"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Know the Wilds",
+        "items": [
+         "xDqSh3tn9nOGLtXp"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "1JPQneUbzSUY5xje",
+  "_key": "!folders!1JPQneUbzSUY5xje",
+  "name": "Martial: The Circuit and the Streets",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 500000,
+  "color": "#ff8f3f",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "tMywbPaszJEA7CLs",
+  "_key": "!items!tMywbPaszJEA7CLs",
+  "name": "Circuit Fencing",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Power Training, Light Kit · <strong>Sphere:</strong> Riposte , with the Fatal Thrust package · <strong>Bonus talent:</strong> Touché (exploit)</p><p>The classic style of Shehaqim's dueling circuit: power sabers and rapiers, scored touches, and first Disruption for the win.</p><p><strong>Carries:</strong> A power saber or a power rapier.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "1JPQneUbzSUY5xje",
+  "sort": 2800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Power Training",
+        "items": [
+         "XeMmDlKB16MJvUle"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Light Kit",
+        "items": [
+         "IzsFGNSlxWQSdU3Q"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Riposte (Fatal Thrust)",
+        "items": [
+         "kHbiEkGpOB96qoNp",
+         "6h9HRexS0kwuORrX"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Touché",
+        "items": [
+         "KWNM7RLzJABaDwAf"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "zoM0yRTZJasU9FJj",
+  "_key": "!items!zoM0yRTZJasU9FJj",
+  "name": "Circuit Brawling",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Gauntlet Training, Light Kit · <strong>Sphere:</strong> Hand-to-Hand , with the Counter or Takedown package · <strong>Bonus talent:</strong> Pin the Switch</p><p>Mixed martial arts, still popular across the Citadel and on the circuit. Gyms in every Layer teach it, and every one of them teaches you to keep a hand on the other fighter's switch.</p><p><strong>Carries:</strong> Power gauntlets.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "1JPQneUbzSUY5xje",
+  "sort": 2900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Gauntlet Training",
+        "items": [
+         "dyZjG7ehfauxUypZ"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Light Kit",
+        "items": [
+         "IzsFGNSlxWQSdU3Q"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Hand-to-Hand (Counter)",
+        "items": [
+         "9DXQhHN2nqntXSXB",
+         "wlLCAaIRHOxOA0mL"
+        ]
+       },
+       {
+        "label": "Hand-to-Hand (Takedown)",
+        "items": [
+         "9DXQhHN2nqntXSXB",
+         "NmYEScp5X2sPQcCu"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Pin the Switch",
+        "items": [
+         "2ZnK7LCwuCRjHIXc"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "ztPTA1SP6WE8HCx0",
+  "_key": "!items!ztPTA1SP6WE8HCx0",
+  "name": "Headliner",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Chain Training, Light Kit · <strong>Sphere:</strong> Bravado · <strong>Bonus talent:</strong> Broadcast</p><p>Streamed showfighters who fight for the feed as much as for the win: big blades, bigger talk, and a fan base watching every bout.</p><p><strong>Carries:</strong> A chainsword and a drone camera.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "1JPQneUbzSUY5xje",
+  "sort": 3000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Chain Training",
+        "items": [
+         "isTEyqXwTQKkh1s5"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Light Kit",
+        "items": [
+         "IzsFGNSlxWQSdU3Q"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Bravado",
+        "items": [
+         "FH28cOhm1z1Yvqb1"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Broadcast",
+        "items": [
+         "YW4bxemU3QZgW0eE"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "cPCkzV6QUTxsbjAM",
+  "_key": "!items!cPCkzV6QUTxsbjAM",
+  "name": "Spire Running",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Light Kit, Hardlight Training · <strong>Sphere:</strong> Freerun , with the Vault package · <strong>Bonus talent:</strong> Barrier Drop (vault)</p><p>Zabul's spire runners climb, jump and fall between habitat towers, for work, for sport and for the feed. Most learn early to let the Barrier take the landing.</p><p><strong>Carries:</strong> A hardlight grappling hook.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "1JPQneUbzSUY5xje",
+  "sort": 3100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Light Kit",
+        "items": [
+         "IzsFGNSlxWQSdU3Q"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Hardlight Training",
+        "items": [
+         "WtzcXH45cpbAtOu6"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Freerun (Vault)",
+        "items": [
+         "WZ8mExvTCNS1inSj",
+         "GIWbz5NtBuc2CIx0"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Barrier Drop",
+        "items": [
+         "cShKNg4DXjZKIEJN"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "my7gB20XLeoKMGg7",
+  "_key": "!items!my7gB20XLeoKMGg7",
+  "name": "Backstreet Hustle",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Mono Training, Concealed Carry · <strong>Sphere:</strong> Grift · <strong>Bonus talent:</strong> Hidden Blade</p><p>Far below Zabul's spire-tops, the backstreets run rough. People there learn to hide a blade, lift a credstick and leave before anyone's sure what happened.</p><p><strong>Carries:</strong> A monoknife nobody's scanner can find.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "1JPQneUbzSUY5xje",
+  "sort": 3200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Mono Training",
+        "items": [
+         "P1VxUkc0pC4QUMDK"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Concealed Carry",
+        "items": [
+         "4XVd7UveFefpwG9R"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Grift",
+        "items": [
+         "QV1FCuKtSxnnlIoA"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Hidden Blade",
+        "items": [
+         "DKE48LUimlVfa8xw"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "abWOtqrwkC1uun47",
+  "_key": "!items!abWOtqrwkC1uun47",
+  "name": "Outlander Brawl",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Ballistic Training, Light Kit · <strong>Sphere:</strong> Junkyard · <strong>Bonus talent:</strong> Scrounger</p><p>Vilon's Outlander bars are where the Vast's travelers drink, trade and settle arguments. Whatever's on the table is a weapon.</p><p><strong>Carries:</strong> A trench gun and a bar stool.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "1JPQneUbzSUY5xje",
+  "sort": 3300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Ballistic Training",
+        "items": [
+         "l0QrOnvgMTUMJPI7"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Light Kit",
+        "items": [
+         "IzsFGNSlxWQSdU3Q"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Junkyard",
+        "items": [
+         "AbGHP33QRDQdLeRn"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Scrounger",
+        "items": [
+         "uA6gIBPOuskVAB8k"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "CrYDQBsUAERggEdx",
+  "_key": "!folders!CrYDQBsUAERggEdx",
+  "name": "Martial: Crews and the Vast",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 600000,
+  "color": "#ff8f3f",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "uye9dZJ7JJYBmSQH",
+  "_key": "!items!uye9dZJ7JJYBmSQH",
+  "name": "Crew Boss",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Any one (discipline) talent, Armor Training · <strong>Sphere:</strong> Command , with the Crew package · <strong>Bonus talent:</strong> Fireteam (crew)</p><p>Reclaimers who run a mercenary crew under their own license, and answer for everything it does.</p><p><strong>Carries:</strong> A crew, and medium armor.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CrYDQBsUAERggEdx",
+  "sort": 3500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Ballistic Training",
+        "items": [
+         "l0QrOnvgMTUMJPI7"
+        ]
+       },
+       {
+        "label": "Bio Training",
+        "items": [
+         "cruhcAb0JBjkJm0r"
+        ]
+       },
+       {
+        "label": "Bolt Training",
+        "items": [
+         "edzeoVBOQQus8u65"
+        ]
+       },
+       {
+        "label": "Chain Training",
+        "items": [
+         "isTEyqXwTQKkh1s5"
+        ]
+       },
+       {
+        "label": "Custom Training",
+        "items": [
+         "RUJZBCcWknnbZBnk"
+        ]
+       },
+       {
+        "label": "Gauntlet Training",
+        "items": [
+         "dyZjG7ehfauxUypZ"
+        ]
+       },
+       {
+        "label": "Heavy Training",
+        "items": [
+         "VdgLTGDvfTJyx7fu"
+        ]
+       },
+       {
+        "label": "Hardlight Training",
+        "items": [
+         "WtzcXH45cpbAtOu6"
+        ]
+       },
+       {
+        "label": "Kinetic Training",
+        "items": [
+         "NMkVKbmaKVZg8BDK"
+        ]
+       },
+       {
+        "label": "Mono Training",
+        "items": [
+         "P1VxUkc0pC4QUMDK"
+        ]
+       },
+       {
+        "label": "Power Training",
+        "items": [
+         "XeMmDlKB16MJvUle"
+        ]
+       },
+       {
+        "label": "Shield Training",
+        "items": [
+         "QWvowasVi6PB4anN"
+        ]
+       },
+       {
+        "label": "SIN Training",
+        "items": [
+         "O9dCRO11C247Hn7p"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Armor Training",
+        "items": [
+         "TQYLlqCFN0kBKAIK"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Command (Crew)",
+        "items": [
+         "29hVaBqqAEACZ1LO",
+         "bOeNyS8vrBloWD90"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Fireteam",
+        "items": [
+         "DBFU6xPXKKHeaXDI"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "FTQn7JAXjvcPkgfk",
+  "_key": "!items!FTQn7JAXjvcPkgfk",
+  "name": "Vast Walker",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Ballistic Training, Solar Rig · <strong>Sphere:</strong> Recon · <strong>Bonus talent:</strong> Pick Up the Trail</p><p>Reclaimers and Outpost scouts who map the Vast, where the network fails, ammunition is whatever you carried, and the sun is the only charger.</p><p><strong>Carries:</strong> A rifle, a reloading kit and a fold-out solar mat.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CrYDQBsUAERggEdx",
+  "sort": 3600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Ballistic Training",
+        "items": [
+         "l0QrOnvgMTUMJPI7"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Solar Rig",
+        "items": [
+         "Rj26RCI0FdAp4W8S"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Recon",
+        "items": [
+         "g5Cf4GMQUS5DnDNP"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Pick Up the Trail",
+        "items": [
+         "bQS2x2kBFoiagH1z"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "vkVPvGURdmIdVP8J",
+  "_key": "!items!vkVPvGURdmIdVP8J",
+  "name": "Caravan Guard",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Ballistic Training, Armor Training · <strong>Sphere:</strong> Volley · <strong>Variable:</strong> Wrangler with the Rider package, or Pilot with the Terrestrial package</p><p>Guards who ride with the caravans between the Outposts and the Citadel, on beasts or treadhaulers, and put rounds downrange when raiders come.</p><p><strong>Carries:</strong> An automatic rifle, medium armor and a mount or a treadhauler.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CrYDQBsUAERggEdx",
+  "sort": 3700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Ballistic Training",
+        "items": [
+         "l0QrOnvgMTUMJPI7"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Armor Training",
+        "items": [
+         "TQYLlqCFN0kBKAIK"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Volley",
+        "items": [
+         "wf80NGEitJicTc86"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Variable",
+      "options": [
+       {
+        "label": "Wrangler (Rider)",
+        "items": [
+         "3y9GDFLn7nueXKtE",
+         "kJXlJg90xoqNHgsy"
+        ]
+       },
+       {
+        "label": "Pilot (Terrestrial)",
+        "items": [
+         "IX2ozMGIY0S9aq3O",
+         "ugybZvDx7fPUsQGY"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "sLPIuX5C6lIVnklD",
+  "_key": "!items!sLPIuX5C6lIVnklD",
+  "name": "Drifter",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Ballistic Training, Quickdraw · <strong>Sphere:</strong> Akimbo · <strong>Bonus talent:</strong> Gun Kata</p><p>Gunslingers who drift between the Outposts and Vilon's bars with a Rondo-Class Revolver on each hip.</p><p><strong>Carries:</strong> Two Rondo-Class Revolvers.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CrYDQBsUAERggEdx",
+  "sort": 3800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Ballistic Training",
+        "items": [
+         "l0QrOnvgMTUMJPI7"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Quickdraw",
+        "items": [
+         "9aSFmbMt92PPBWos"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Akimbo",
+        "items": [
+         "PquRw9MlocGZidln"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Gun Kata",
+        "items": [
+         "aq13BNKsKOp9CYZY"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "u3Y6Gww9mydxFyFq",
+  "_key": "!items!u3Y6Gww9mydxFyFq",
+  "name": "Raider",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Chain Training, Hubris · <strong>Sphere:</strong> Rampage · <strong>Bonus talent:</strong> Charge In (adrenaline)</p><p>The Vast's most savage raiders fight like this, and some of them come in from the cold to become Reclaimers. Rampage started with them, and with the Beastkin.</p><p><strong>Carries:</strong> A Massacre Blade.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CrYDQBsUAERggEdx",
+  "sort": 3900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Chain Training",
+        "items": [
+         "isTEyqXwTQKkh1s5"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Hubris",
+        "items": [
+         "j2bOz1a1lUR2HNwK"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Rampage",
+        "items": [
+         "9e9BSgvDiTX5zxFV"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Charge In",
+        "items": [
+         "p58bzMTptvHlNXvt"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "lCGSLaBxFE4epSL6",
+  "_key": "!folders!lCGSLaBxFE4epSL6",
+  "name": "Martial: Peoples",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 700000,
+  "color": "#ff8f3f",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "Idri1dunQZwmzhFL",
+  "_key": "!items!Idri1dunQZwmzhFL",
+  "name": "Wild Heritage",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Bolt Training, Light Kit · <strong>Sphere:</strong> Rampage · <strong>Bonus talent:</strong> Let It Out (adrenaline)</p><p>Beastkin fighters who trust the instincts their heritage gave them: claws, teeth, and the fury that started Rampage.</p><p><strong>Carries:</strong> A heavy repeater, and their own claws.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "Beastkin.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "lCGSLaBxFE4epSL6",
+  "sort": 4100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Bolt Training",
+        "items": [
+         "edzeoVBOQQus8u65"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Light Kit",
+        "items": [
+         "IzsFGNSlxWQSdU3Q"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Rampage",
+        "items": [
+         "9e9BSgvDiTX5zxFV"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Let It Out",
+        "items": [
+         "HO9jDtpZtW7kpXIy"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "X3jzfvXEsV1CaGxT",
+  "_key": "!items!X3jzfvXEsV1CaGxT",
+  "name": "Firmware Drills",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> Hardlight Training, Air Gap · <strong>Sphere:</strong> Command , with the Command Interface package · <strong>Bonus talent:</strong> Focus Fire (order)</p><p>DEVILs can learn the basics from drill files, installed and then practiced until they are habit. Many end up coordinating: reading a fight like a data stream and marking targets on every lens in the squad.</p><p><strong>Carries:</strong> An auto hardlight longarm and hardened firmware.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "DEVIL.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "lCGSLaBxFE4epSL6",
+  "sort": 4200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "Hardlight Training",
+        "items": [
+         "WtzcXH45cpbAtOu6"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Air Gap",
+        "items": [
+         "VIakqIitZclfFfgi"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Command (Command Interface)",
+        "items": [
+         "29hVaBqqAEACZ1LO",
+         "gflRnnmGonrsS1Ks"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Focus Fire",
+        "items": [
+         "D1LlZCVqNoPHUWRZ"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "Gp8pBYMAsF7tVk0s",
+  "_key": "!items!Gp8pBYMAsF7tVk0s",
+  "name": "Weave Blade",
+  "type": "feat",
+  "img": "icons/svg/combat.svg",
+  "system": {
+   "description": "<p><strong>Loadout:</strong> SIN Training, Light Kit · <strong>Sphere:</strong> Akimbo · <strong>Bonus talent:</strong> Split Form</p><p>SIN Weavers who fight with the network in hand: a SIN Weapon that reforms mid-swing, or splits in two.</p><p><strong>Carries:</strong> A SIN Weapon.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Martial",
+   "prerequisites": "A SIN Weaving magic tradition.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "lCGSLaBxFE4epSL6",
+  "sort": 4300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "martial": true,
+    "grants": [
+     {
+      "label": "Loadout",
+      "options": [
+       {
+        "label": "Loadout",
+        "items": [
+         "VcRxCTD4S59k8XAm"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Loadout talent (from Kit)",
+      "options": [
+       {
+        "label": "SIN Training",
+        "items": [
+         "O9dCRO11C247Hn7p"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Second Loadout talent",
+      "options": [
+       {
+        "label": "Light Kit",
+        "items": [
+         "IzsFGNSlxWQSdU3Q"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Sphere",
+      "options": [
+       {
+        "label": "Akimbo",
+        "items": [
+         "PquRw9MlocGZidln"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bonus talent",
+      "options": [
+       {
+        "label": "Split Form",
+        "items": [
+         "SvOd4yyaAIHn6SEM"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "WYAlIpGUJ3pmTqNI",
+  "_key": "!folders!WYAlIpGUJ3pmTqNI",
+  "name": "Weaving drawbacks",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 800000,
+  "color": "#45d0b3",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "tEglVCvGUhdfUyE7",
+  "_key": "!items!tEglVCvGUhdfUyE7",
+  "name": "Network Dependent",
+  "type": "feat",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p>Weaving acts through the network around you, so the network's condition limits what you can do.</p><table><thead><tr><th>Network</th><th>Where</th><th>Effect on your sphere abilities</th></tr></thead> <tbody><tr><td>Saturated</td><td>Citadel Nu-Seattle; Outpost Colonies with maintained networks</td><td>No penalty</td></tr> <tr><td>Corroded</td><td>Most of the Vast</td><td>Range drops one step (Long → Medium → Close → Touch). Nothing reaches beyond Medium.</td></tr> <tr><td>Dead</td><td>Inert SIN-Code (the Great Glass Cordillera); shielded vaults; areas wiped by Weaving</td><td>Only personal or touch range works. Your own SINs still answer you; the world's do not.</td></tr></tbody></table><p><strong>Weaving works at range.</strong> Most Weaving sphere abilities start at close range or better, not touch. Range talents push them further; Network Dependent pulls them back wherever the network is damaged.</p><p><strong>Network nodes.</strong> Weavers can push back. A @UUID[Compendium.silicon-and-solstice.magic-talents.Item.jYvlSYu7UYZmecef]{Link} node makes the network inside its area one step better (Dead counts as Corroded, Corroded as Saturated), or two steps with Deep Node. Network Dependent checks the network where the caster stands.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Weaving · Defining drawback",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "WYAlIpGUJ3pmTqNI",
+  "sort": 4500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "q35YjlJrxzRaFZ1l",
+  "_key": "!items!q35YjlJrxzRaFZ1l",
+  "name": "Focus Casting",
+  "type": "feat",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p><em>A weave rig: gauntlet, visor or deck</em></p><p>Need the focus wielded or equipped, or make a concentration check. A lost focus takes 8 hours to rebond.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Weaving · Drawback",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "WYAlIpGUJ3pmTqNI",
+  "sort": 4600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "z4XDaHO4EarvxPA6",
+  "_key": "!items!z4XDaHO4EarvxPA6",
+  "name": "Center of Power",
+  "type": "feat",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p><em>A visible neural port or spinal implant</em></p><p>A confirmed crit on you costs 1d4 spell points and dazes you 1 round. Incompatible with Focus Casting.</p><p><strong>Center of Power and crits:</strong> a confirmed crit already Disrupts; against a Center of Power caster it also costs 1d4 spell points and dazes them.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Weaving · Drawback",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "WYAlIpGUJ3pmTqNI",
+  "sort": 4700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "5tqcGzzr3UZwaAXJ",
+  "_key": "!items!5tqcGzzr3UZwaAXJ",
+  "name": "Exposed Matrix",
+  "type": "feat",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p><em>Running programs glow as lattices on your skin</em></p><p>Each active effect forms a matrix with hit points equal to caster level; sundering it ends the effect.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Weaving · Drawback",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "WYAlIpGUJ3pmTqNI",
+  "sort": 4800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "jAUvNU7dGGTBzSxn",
+  "_key": "!items!jAUvNU7dGGTBzSxn",
+  "name": "Consciousness Linked",
+  "type": "feat",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p><em>Programs terminate when the operator goes down</em></p><p>Your effects end if you sleep, fall unconscious or lose coherent thought.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Weaving · Drawback",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "WYAlIpGUJ3pmTqNI",
+  "sort": 4900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "zbyh26c2bDTFuWzR",
+  "_key": "!items!zbyh26c2bDTFuWzR",
+  "name": "Rigorous Concentration",
+  "type": "feat",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p><em>Complex, fragile code</em></p><p>Concentration DCs +10 (or increase casting time one step).</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Weaving · Drawback",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "WYAlIpGUJ3pmTqNI",
+  "sort": 5000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "gv4GoIRSjGFyHUtq",
+  "_key": "!items!gv4GoIRSjGFyHUtq",
+  "name": "Magical Signs",
+  "type": "feat",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p><em>Nanite haze, flickering data-glyphs</em></p><p>Casting breaks stealth; observers within 60 ft. identify your sphere, talents and tradition.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Weaving · Drawback",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "WYAlIpGUJ3pmTqNI",
+  "sort": 5100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "7694IIp0VnrPhiww",
+  "_key": "!items!7694IIp0VnrPhiww",
+  "name": "Somatic Casting",
+  "type": "feat",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p><em>Gestural input</em></p><p>Need a free hand; armor heavier than light risks spell failure.</p><p><strong>Spell failure:</strong> Somatic Casting's \"arcane spell failure\" applies to both magic types.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Weaving · Drawback",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "WYAlIpGUJ3pmTqNI",
+  "sort": 5200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "0dooxoBCh8639Pxo",
+  "_key": "!items!0dooxoBCh8639Pxo",
+  "name": "Verbal Casting",
+  "type": "feat",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p><em>Voice commands</em></p><p>Need a clear voice; casting is audible and impossible in magical silence.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Weaving · Drawback",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "WYAlIpGUJ3pmTqNI",
+  "sort": 5300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "D0IdPBsKSzasA1jD",
+  "_key": "!items!D0IdPBsKSzasA1jD",
+  "name": "Emotional Casting",
+  "type": "feat",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p><em>The swarm answers feeling, not logic</em></p><p>Cannot cast while under a non-harmless emotion effect.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Weaving · Drawback",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "WYAlIpGUJ3pmTqNI",
+  "sort": 5400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "dwE1LVQZAwe0uFOO",
+  "_key": "!folders!dwE1LVQZAwe0uFOO",
+  "name": "Radiation drawbacks",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 900000,
+  "color": "#b9d84a",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "KHlqHB4MSV5F3Mhe",
+  "_key": "!items!KHlqHB4MSV5F3Mhe",
+  "name": "Radiation Sickness",
+  "type": "feat",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p>Each time you spend spell points, make a Fortitude save or become <strong>sickened</strong>; if already sickened, you become <strong>nauseated</strong>.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Radiation · Defining drawback",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "dwE1LVQZAwe0uFOO",
+  "sort": 5600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "R48yYY7t3FproYOP",
+  "_key": "!items!R48yYY7t3FproYOP",
+  "name": "Witchmarked",
+  "type": "feat",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p><em>Gray pallor, a faint glow beneath the skin</em></p><p>Observers can make a Knowledge check to learn your caster level and spheres. Incompatible with Magical Signs.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Radiation · Drawback",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "dwE1LVQZAwe0uFOO",
+  "sort": 5700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "7UKPaTm1vTxkOsx9",
+  "_key": "!items!7UKPaTm1vTxkOsx9",
+  "name": "Magical Signs",
+  "type": "feat",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p><em>Geiger crackle, a blue Cherenkov flash</em></p><p>Casting breaks stealth; observers within 60 ft. identify your sphere, talents and tradition.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Radiation · Drawback",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "dwE1LVQZAwe0uFOO",
+  "sort": 5800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "KrhLHVSaxFWsydV2",
+  "_key": "!items!KrhLHVSaxFWsydV2",
+  "name": "Draining Casting",
+  "type": "feat",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p><em>Your own cells burn</em></p><p>Each spell point costs you (see conversions). Required for Fortified Casting.</p><p><strong>Draining Casting:</strong> instead of nonlethal damage, each spell point spent lowers your <strong>maximum BP (or VP)</strong> by 1, +1 per 5 caster levels, until you rest. With no BP or VP left to lower, you take 1 WP per spell point instead.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Radiation · Drawback",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "dwE1LVQZAwe0uFOO",
+  "sort": 5900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "uyKPdgafs2j476QG",
+  "_key": "!items!uyKPdgafs2j476QG",
+  "name": "Material Casting",
+  "type": "feat",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p><em>Isotope capsules</em></p><p>You consume materials when casting.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Radiation · Drawback",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "dwE1LVQZAwe0uFOO",
+  "sort": 6000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "LYvClotR7PFh6xIl",
+  "_key": "!items!LYvClotR7PFh6xIl",
+  "name": "Focus Casting",
+  "type": "feat",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p><em>A shielded emitter</em></p><p>Need the focus wielded or equipped, or make a concentration check.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Radiation · Drawback",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "dwE1LVQZAwe0uFOO",
+  "sort": 6100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "fLqjmSVzXo6RjSsN",
+  "_key": "!items!fLqjmSVzXo6RjSsN",
+  "name": "Center of Power",
+  "type": "feat",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p><em>An implanted micro-reactor</em></p><p>A confirmed crit on you costs 1d4 spell points and dazes you 1 round.</p><p><strong>Center of Power and crits:</strong> a confirmed crit already Disrupts; against a Center of Power caster it also costs 1d4 spell points and dazes them.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Radiation · Drawback",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "dwE1LVQZAwe0uFOO",
+  "sort": 6200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "V2OJrYYG4om39GVo",
+  "_key": "!items!V2OJrYYG4om39GVo",
+  "name": "Wild Magic",
+  "type": "feat",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p><em>Unstable reactions</em></p><p>10% chance of a wild magic event on each ability, rolled on the <em>rod of wonder</em> table.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Radiation · Drawback",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "dwE1LVQZAwe0uFOO",
+  "sort": 6300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "nFDKxAoFY3Z823E4",
+  "_key": "!items!nFDKxAoFY3Z823E4",
+  "name": "Emotional Casting",
+  "type": "feat",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p><em>Adrenaline and fear</em></p><p>Cannot cast while under a non-harmless emotion effect.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Radiation · Drawback",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "dwE1LVQZAwe0uFOO",
+  "sort": 6400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "QmEU97eNhxVi2TfL",
+  "_key": "!items!QmEU97eNhxVi2TfL",
+  "name": "Somatic Casting",
+  "type": "feat",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+   "description": "<p><em>Precise shaping with the hands</em></p><p>Need a free hand; armor heavier than light risks spell failure.</p><p><strong>Spell failure:</strong> Somatic Casting's \"arcane spell failure\" applies to both magic types.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Radiation · Drawback",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "dwE1LVQZAwe0uFOO",
+  "sort": 6500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "8sSh0thdS635Kc7D",
+  "_key": "!folders!8sSh0thdS635Kc7D",
+  "name": "Weaving boons",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 1000000,
+  "color": "#45d0b3",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "KtpamxVzJjv4vVV6",
+  "_key": "!items!KtpamxVzJjv4vVV6",
+  "name": "Easy Focus",
+  "type": "feat",
+  "img": "icons/svg/aura.svg",
+  "system": {
+   "description": "<p><em>Multithreading</em></p><p>Maintaining concentration takes a move action.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Weaving · Boon",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "8sSh0thdS635Kc7D",
+  "sort": 6700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "Zt7B9zVdHQGJW6rV",
+  "_key": "!items!Zt7B9zVdHQGJW6rV",
+  "name": "Overcharge",
+  "type": "feat",
+  "img": "icons/svg/aura.svg",
+  "system": {
+   "description": "<p><em>Overclocking</em></p><p>+2 caster level on one ability, then fatigued (→ exhausted → unconscious 1d4 rounds). Fatigue-immune creatures cannot use it. DEVILs are not fatigue-immune.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Weaving · Boon",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "8sSh0thdS635Kc7D",
+  "sort": 6800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "ONA67bn5220eGI1d",
+  "_key": "!items!ONA67bn5220eGI1d",
+  "name": "Draw Magic",
+  "type": "feat",
+  "img": "icons/svg/aura.svg",
+  "system": {
+   "description": "<p><em>Network effect</em></p><p>+1 caster level with 3+ creatures under your effects within 30 ft.; +2 with 6+.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Weaving · Boon",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "8sSh0thdS635Kc7D",
+  "sort": 6900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "nOwHmWHSAa7gXTqC",
+  "_key": "!items!nOwHmWHSAa7gXTqC",
+  "name": "Metamagic Expert",
+  "type": "feat",
+  "img": "icons/svg/aura.svg",
+  "system": {
+   "description": "<p><em>Optimized code</em></p><p>+1 caster level when using a metamagic feat.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Weaving · Boon",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "8sSh0thdS635Kc7D",
+  "sort": 7000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "ZsEhr9ZxsnzM3fL9",
+  "_key": "!folders!ZsEhr9ZxsnzM3fL9",
+  "name": "Radiation boons",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 1100000,
+  "color": "#b9d84a",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "KF69aq6mgOD9EgMc",
+  "_key": "!items!KF69aq6mgOD9EgMc",
+  "name": "Fortified Casting",
+  "type": "feat",
+  "img": "icons/svg/aura.svg",
+  "system": {
+   "description": "<p><em>The body is the reactor</em></p><p>Use Constitution as CAM if higher. Requires Draining Casting.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Radiation · Boon",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "ZsEhr9ZxsnzM3fL9",
+  "sort": 7200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "i76g9TqDcf5gMtp7",
+  "_key": "!items!i76g9TqDcf5gMtp7",
+  "name": "Deathful Magic",
+  "type": "feat",
+  "img": "icons/svg/aura.svg",
+  "system": {
+   "description": "<p><em>Closer to death, closer to critical</em></p><p>+1 caster level while wounded; +2 deeper in (see conversions).</p><p><strong>Deathful Magic:</strong> \"half your hit points\" becomes <strong>at or below your wound threshold</strong> (+1 caster level); \"one-quarter\" becomes <strong>at or below half your wound threshold</strong> (+2). BP does not count.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Radiation · Boon",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "ZsEhr9ZxsnzM3fL9",
+  "sort": 7300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "CXKsPYwKPVU5fdJj",
+  "_key": "!items!CXKsPYwKPVU5fdJj",
+  "name": "Overwhelming Power",
+  "type": "feat",
+  "img": "icons/svg/aura.svg",
+  "system": {
+   "description": "<p><em>Accumulated dose</em></p><p>Creatures under one of your effects take −1 on saves against your other abilities; −2 if under three or more.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Radiation · Boon",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "ZsEhr9ZxsnzM3fL9",
+  "sort": 7400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "u4l7MLJSMKBMgLjD",
+  "_key": "!items!u4l7MLJSMKBMgLjD",
+  "name": "Overcharge",
+  "type": "feat",
+  "img": "icons/svg/aura.svg",
+  "system": {
+   "description": "<p><em>Going supercritical</em></p><p>+2 caster level on one ability, then fatigued (→ exhausted → unconscious 1d4 rounds).</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Radiation · Boon",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "ZsEhr9ZxsnzM3fL9",
+  "sort": 7500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "8un0EF7R0C5l3Wmo",
+  "_key": "!items!8un0EF7R0C5l3Wmo",
+  "name": "Wild Surge",
+  "type": "feat",
+  "img": "icons/svg/aura.svg",
+  "system": {
+   "description": "<p><em>Uncontrolled chain reaction</em></p><p>Free action: +2 caster level on your next effect, but your wild magic chance doubles.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Radiation · Boon",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "ZsEhr9ZxsnzM3fL9",
+  "sort": 7600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "tgGaF9NP5tkQCuYY",
+  "_key": "!items!tgGaF9NP5tkQCuYY",
+  "name": "Empowered Abilities",
+  "type": "feat",
+  "img": "icons/svg/aura.svg",
+  "system": {
+   "description": "<p><em>Critical mass</em></p><p>+1 caster level at half your spell points or less; +2 at 0.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "tradition",
+   "tags": "Radiation · Boon",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "ZsEhr9ZxsnzM3fL9",
+  "sort": 7700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ }
+]

@@ -40,7 +40,7 @@
         <tr data-item-id="{{id}}" draggable="true">
           <td class="img"><img src="{{img}}" alt=""></td>
           <td class="name"><a data-action="itemEdit">{{name}}</a>
-            <div class="sub">{{snsLookup @root.config.hypertechCategories system.category}}{{#if system.effect}} · {{system.effect}}{{/if}}{{#if system.woven}} · [Woven]{{/if}}</div></td>
+            <div class="sub">{{snsLookup @root.config.hypertechCategories system.category}}{{#if system.effect}} · {{system.effect}}{{/if}}{{#if system.woven}} · [Woven]{{/if}}{{#if system.irradiated}} · [Irradiated]{{/if}}</div></td>
           <td>{{snsLookup @root.config.slots system.slot}}</td>
           <td>{{#if system.casterLevel}}{{system.casterLevel}}{{else}}—{{/if}}</td>
           <td class="charges">{{#if system.charges.max}}<input type="number" data-item-field="system.charges.value" value="{{system.charges.value}}" min="0"> / {{system.charges.max}}{{else}}—{{/if}}</td>
@@ -70,7 +70,7 @@
         {{#each cybernetics}}
         <tr data-item-id="{{id}}" draggable="true">
           <td class="img"><img src="{{img}}" alt=""></td>
-          <td class="name"><a data-action="itemEdit">{{name}}</a>{{#if system.effect}}<div class="sub">{{system.effect}}</div>{{/if}}</td>
+          <td class="name"><a data-action="itemEdit">{{name}}</a><div class="sub">{{system.effect}}{{#if system.woven}} [Woven]{{/if}}{{#if system.irradiated}} [Irradiated]{{/if}}</div></td>
           <td>{{snsLookup @root.config.cyberGrades system.grade}}</td>
           <td>{{snsLookup @root.config.slots system.slot}}</td>
           <td><input type="checkbox" data-item-field="system.installed" {{checked system.installed}}></td>

@@ -2,7 +2,7 @@
   <img src="{{img}}" alt="">
   <a class="name" data-action="itemEdit">{{name}}</a>
   <span class="tags">
-    {{#if (eq system.role "sphere")}}<span class="tag role">sphere</span>{{/if}}
+    {{#if (eq system.role "sphere")}}<span class="tag role">sphere</span>{{#if system.free}}<span class="tag free" title="Granted free: doesn't count against your talents">free</span>{{/if}}{{/if}}
     {{#if (eq system.role "base")}}<span class="tag free" title="Comes with the sphere">base</span>{{/if}}
     {{#if (eq system.role "package")}}<span class="tag free" title="Comes with the sphere, or a talent that grants another">package</span>{{/if}}
     {{#if (eq system.role "drawback")}}{{#unless (eq system.kind "origin")}}<span class="tag drawback" title="Grants a bonus talent in this sphere">drawback</span>{{/unless}}{{/if}}

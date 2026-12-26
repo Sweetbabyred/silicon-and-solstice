@@ -187,7 +187,8 @@ export class SnSCharacterSheet extends HandlebarsApplicationMixin(ActorSheetV2) 
       },
       choices: {
         abilities: SNS.abilities,
-        mental: SNS.mentalAbilities,
+        mental: system.magic.ability === "con" || system.magic.boons.includes("Fortified") ? { ...SNS.mentalAbilities, con: "Constitution (Fortified)" } : SNS.mentalAbilities,
+        leftover: SNS.leftoverDrawbacks,
         practitioner: { "": "From class", ...SNS.mentalAbilities, str: "Strength", dex: "Dexterity", con: "Constitution" },
         magicTypes: SNS.magicTypes,
         network: SNS.networkStates,

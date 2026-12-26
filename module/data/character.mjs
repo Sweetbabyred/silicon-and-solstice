@@ -84,7 +84,8 @@ export class CharacterData extends foundry.abstract.TypeDataModel {
         fallout: int(1, { min: 1, max: 7 }),
         sickness: str("none"),
         drawbacks: str(),
-        boons: str()
+        boons: str(),
+        leftover: int(0, { min: 0, max: 5 })
       }),
 
       martial: new SchemaField({
@@ -274,7 +275,8 @@ export class CharacterData extends foundry.abstract.TypeDataModel {
     m.msd = 11 + m.cl;
     m.dc = 10 + Math.floor(m.cl / 2) + m.abilityMod;
     m.concentration = m.cl + m.abilityMod;
-    m.sp.max = Math.max(0, (castingLevels > 0 ? castingLevels + m.abilityMod : 0) + m.sp.bonus);
+    m.sp.tradition = castingLevels > 0 ? SNS.drawbackPoints[m.leftover](castingLevels) : 0;
+    m.sp.max = Math.max(0, (castingLevels > 0 ? castingLevels + m.abilityMod : 0) + m.sp.tradition + m.sp.bonus);
     // A sphere costs a talent and brings its base abilities; each drawback grants one back.
     const talents = kind => items.filter(i => i.type === "talent" && i.system.kind === kind);
     const paid = kind => talents(kind).filter(i => !i.system.free && ["sphere", "talent"].includes(i.system.role)).length;

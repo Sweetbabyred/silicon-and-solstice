@@ -31,7 +31,14 @@ Open the **Compendium Packs** tab in the sidebar and look in the **Silicon & Sol
 
 After adding a class, press **Rest** once to fill BP and spell points.
 
-To change an entry, edit the files in `tools/content/`, run `python3 tools/generate.py`, and commit the result. Talents come from the wiki: `python3 -I tools/import_wiki.py path/to/index.html` refreshes `tools/content/talents.json` first (it skips GM notes). The release Action compiles and checks the compendiums.
+- **Casting & Martial Traditions:** drop a **casting tradition** and it fills in the Casting panel: magic type, casting ability, drawbacks, boons and bonus spell points. Drop a **martial tradition** and it asks for any choices, then adds its spheres and talents for free. Replacing or removing one takes back what it gave. Single drawbacks and boons are there too, for homemade traditions.
+- **Feats:** by page and section, with prerequisites. Item creation feats are under Hypertech.
+- **Hypertech** and **Cybernetics:** items sold at several strengths ask which one you want, then name and price it. Daily uses refill when you press **Rest**. Finished Tuned Arms and Armor are there as ready-to-use weapons and armor.
+- **Gear, Kits & Vehicles:** everything you can carry or drive, with prices and weights. When the rules give a price range, the entry uses the lowest.
+
+Open Game Content notices and the full license are in `OGL-NOTICE.md`.
+
+To change an entry, edit the files in `tools/content/`, run `python3 tools/generate.py`, and commit the result. Talents and everything after them come from the wiki: `python3 -I tools/import_wiki.py path/to/index.html` refreshes `talents.json` and `items.json` first (it skips GM notes and Exo-Frames). The release Action compiles and checks the compendiums.
 
 ## Building a Reclaimer
 
@@ -56,7 +63,7 @@ Tip: build each class, race, weapon and talent once in the **Items** sidebar, th
 - **Casting**: caster level by High/Mid/Low progression, Hot Zone bonus, MSB, MSD, save DC, concentration, spell points, magic talent budget.
 - **Martial**: practitioner modifier and DC, combat talent budget (Expert/Adept/Proficient), martial focus.
 - **Augmented**: major cybernetics past your Cha modifier (Numen always; DEVILs never).
-- **Carrying load** (Pathfinder table) and Credits.
+- **Carrying load** (by Strength score) and Credits.
 
 ## Buttons
 
@@ -72,7 +79,8 @@ Tip: build each class, race, weapon and talent once in the **Items** sidebar, th
 ## Not yet (planned)
 
 - NPC, DAEMON and vehicle sheets.
-- Compendiums for casting and martial traditions, feats, other gear, Hypertech, cybernetics and class features.
+- Compendiums for class features and archetypes, by Rank.
+- Exo-Frames, once they are ready for players.
 - Skill-specific armor check penalties, and class spheres that use full Rank as caster level.
 - Hypertech and feat bonuses applied automatically (type them into the Bonus/Misc fields for now).
 

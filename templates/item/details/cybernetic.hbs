@@ -3,7 +3,8 @@
   <div class="form-row"><label>Slot</label><select name="system.slot">{{selectOptions config.slots selected=system.slot}}</select></div>
   <div class="form-row"><label>Installed</label><input type="checkbox" name="system.installed" {{checked system.installed}}></div>
   <div class="form-row"><label>[Woven]</label><input type="checkbox" name="system.woven" {{checked system.woven}}></div>
+  <div class="form-row"><label>[Irradiated]</label><input type="checkbox" name="system.irradiated" {{checked system.irradiated}}></div>
   <div class="form-row wide"><label>Effect summary</label><input type="text" name="system.effect" value="{{system.effect}}"></div>
   <div class="form-row"><label>Cost (ℂ𝕣)</label><input type="number" name="system.cost" value="{{system.cost}}" min="0"></div>
 </div>
-<p class="hint">Major cybernetics count toward the Augmented Threshold (your Cha modifier, minimum 0). Trinkets and minor implants never do.</p>
+<p class="hint">Major cybernetics count toward the Augmented Threshold (your Cha modifier, minimum 0). Trinkets, minor implants and talent chips never do.</p>

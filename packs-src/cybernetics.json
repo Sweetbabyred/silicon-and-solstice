@@ -1,0 +1,1899 @@
+[
+ {
+  "_id": "vK87trv4tXPkWhlr",
+  "_key": "!folders!vK87trv4tXPkWhlr",
+  "name": "Trinkets",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 100000,
+  "color": "#f2b043",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "ZX36eIbfOTwCxEhh",
+  "_key": "!items!ZX36eIbfOTwCxEhh",
+  "name": "Barrier Switch",
+  "type": "cybernetic",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> None (over the heart) · <strong>CL:</strong> 1st · <strong>Price:</strong> Issued with a Reclaimer license</p><p>The subdermal switch above a Reclaimer's heart, wired into the Barrier Network the Citadel implants in every Reclaimer. Holding it down for five or six seconds is how you reboot by hand. It cannot be bought, and it never counts toward the Augmented Threshold.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "trinket",
+   "slot": "none",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 0,
+   "effect": "None (over the heart)"
+  },
+  "effects": [],
+  "folder": "vK87trv4tXPkWhlr",
+  "sort": 100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "ZpYk3i1awAn9wXHu",
+  "_key": "!items!ZpYk3i1awAn9wXHu",
+  "name": "Transit Tag",
+  "type": "cybernetic",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> None (wrist) · <strong>CL:</strong> 1st · <strong>Price:</strong> 1,000 ℂ𝕣; free with a Reclaimer license</p><p>A chip the size of a grain of rice under the skin of the wrist. It pays MonoRail and lift fares as you walk through the gate, and it logs every Layer you enter. Reclaimers ride free; the Civil Dominion reads the log whenever it likes.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "trinket",
+   "slot": "none",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 1000,
+   "effect": "None (wrist)"
+  },
+  "effects": [],
+  "folder": "vK87trv4tXPkWhlr",
+  "sort": 200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "aWn1v4Uvp4Xirrs1",
+  "_key": "!items!aWn1v4Uvp4Xirrs1",
+  "name": "Dominion Seal",
+  "type": "cybernetic",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> None (wrist) · <strong>CL:</strong> 1st · <strong>Price:</strong> Issued to Civil Dominion staff only</p><p>The implant every Civil Dominion employee carries. It opens the doors and records their clearance allows, and an ID scan shows it before anything else. Carrying one you were not issued is a felony, and Araboth's doors log every attempt.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "trinket",
+   "slot": "none",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 0,
+   "effect": "None (wrist)"
+  },
+  "effects": [],
+  "folder": "vK87trv4tXPkWhlr",
+  "sort": 300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "q0YGxftL5sEl1PIp",
+  "_key": "!items!q0YGxftL5sEl1PIp",
+  "name": "Lumen Ink",
+  "type": "cybernetic",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> None (skin) · <strong>CL:</strong> 1st · <strong>Price:</strong> 500 ℂ𝕣 a palm-sized piece; 2,500 ℂ𝕣 a full sleeve</p><p>SIN ink that glows and moves under the skin. As a move action, you change its pattern or dim it; at full glow, it sheds light like a candle. Shehaqim's dueling circuit made it the fashion, and fighters wear their records down their forearms.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "trinket",
+   "slot": "none",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 500,
+   "effect": "None (skin)"
+  },
+  "effects": [],
+  "folder": "vK87trv4tXPkWhlr",
+  "sort": 400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "fDqGNaVsZoQFBRRs",
+  "_key": "!items!fDqGNaVsZoQFBRRs",
+  "name": "Glowveins",
+  "type": "cybernetic",
+  "img": "icons/svg/radiation.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> None (skin) · <strong>CL:</strong> 1st · <strong>Price:</strong> 1,000 ℂ𝕣</p><p>A bioluminescent dye grown into the blood vessels of the hands, the throat or the face, in any color. It glows brighter when your pulse rises, which is the point. The fashion started in Raki'a's lake districts and has never quite left.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "trinket",
+   "slot": "none",
+   "installed": true,
+   "woven": false,
+   "irradiated": true,
+   "cost": 1000,
+   "effect": "None (skin)"
+  },
+  "effects": [],
+  "folder": "vK87trv4tXPkWhlr",
+  "sort": 500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "GwKpZtgRH0RB5ote",
+  "_key": "!items!GwKpZtgRH0RB5ote",
+  "name": "Skylight Freckles",
+  "type": "cybernetic",
+  "img": "icons/svg/radiation.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> None (skin) · <strong>CL:</strong> 1st · <strong>Price:</strong> 750 ℂ𝕣</p><p>Photosynthetic freckles across the shoulders and face. A few minutes under Raki'a's skylights does them the work of an afternoon in the sun. Shehaqim's clinics recommend them to everyone who works a Machon night shift, which is most of Machon.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "trinket",
+   "slot": "none",
+   "installed": true,
+   "woven": false,
+   "irradiated": true,
+   "cost": 750,
+   "effect": "None (skin)"
+  },
+  "effects": [],
+  "folder": "vK87trv4tXPkWhlr",
+  "sort": 600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "6YiOkC99OGhFRaBa",
+  "_key": "!items!6YiOkC99OGhFRaBa",
+  "name": "Dermal Credstick",
+  "type": "cybernetic",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> None (wrist) · <strong>CL:</strong> 1st · <strong>Price:</strong> 2,000 ℂ𝕣</p><p>A credstick under the skin of the forearm. It holds Credits offline, as any credstick does, and nobody can lift it without a knife. Depositing or withdrawing still needs a network. Vast traders and Outpost Colony residents swear by them.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "trinket",
+   "slot": "none",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 2000,
+   "effect": "None (wrist)"
+  },
+  "effects": [],
+  "folder": "vK87trv4tXPkWhlr",
+  "sort": 700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "2ZekxItDFfThZeyi",
+  "_key": "!items!2ZekxItDFfThZeyi",
+  "name": "Lifeline Monitor",
+  "type": "cybernetic",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> None (sternum) · <strong>CL:</strong> 1st · <strong>Price:</strong> 5,000 ℂ𝕣</p><p>A coin-sized monitor over the sternum that reports your vitals to a Shehaqim hospital. When your WP falls to half or less, it sends your location to the hospital and to up to five people you choose, wherever the network reaches. Most Reclaimer crews link theirs to one another.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "trinket",
+   "slot": "none",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 5000,
+   "effect": "None (sternum)"
+  },
+  "effects": [],
+  "folder": "vK87trv4tXPkWhlr",
+  "sort": 800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "SGDjVWyflKtG7hLO",
+  "_key": "!items!SGDjVWyflKtG7hLO",
+  "name": "Signal Tooth",
+  "type": "cybernetic",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> None (molar) · <strong>CL:</strong> 1st · <strong>Price:</strong> 3,000 ℂ𝕣</p><p>An antenna in a back molar. You always know whether the network where you stand is Saturated, Corroded or Dead, and in a Corroded or Dead zone, the direction to the nearest stronger signal within 1 mile. Everyone who works the Vast has one.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "trinket",
+   "slot": "none",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 3000,
+   "effect": "None (molar)"
+  },
+  "effects": [],
+  "folder": "vK87trv4tXPkWhlr",
+  "sort": 900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "ONxz54kI8DqxYpnD",
+  "_key": "!items!ONxz54kI8DqxYpnD",
+  "name": "Contract Recorder",
+  "type": "cybernetic",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> None (behind the ear) · <strong>CL:</strong> 1st · <strong>Price:</strong> 5,000 ℂ𝕣</p><p>It keeps the last 24 hours of what you saw and heard, through your Ocular Interface Implant, in an encrypted buffer that the Civil Dominion accepts as evidence in a contract dispute. Fixers ask to see the footage. The smart ones pay extra for there not to be any.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "trinket",
+   "slot": "none",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 5000,
+   "effect": "None (behind the ear)"
+  },
+  "effects": [],
+  "folder": "vK87trv4tXPkWhlr",
+  "sort": 1000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "ol4CYWaaZDWRB90T",
+  "_key": "!items!ol4CYWaaZDWRB90T",
+  "name": "Gang Inlay",
+  "type": "cybernetic",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> None (face) · <strong>CL:</strong> 1st · <strong>Price:</strong> 1,500 ℂ𝕣</p><p>Chrome inlaid along the cheekbones or the skull in a crew's pattern. Zabul's backstreets read them like colors. You gain a +2 circumstance bonus on Diplomacy and Intimidate checks with the crew whose pattern you wear, and a −2 penalty with its rivals.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "trinket",
+   "slot": "none",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 1500,
+   "effect": "None (face)"
+  },
+  "effects": [],
+  "folder": "vK87trv4tXPkWhlr",
+  "sort": 1100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "tVta5BRvOyyPouX1",
+  "_key": "!folders!tVta5BRvOyyPouX1",
+  "name": "Minor Implants",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 200000,
+  "color": "#f2b043",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "PproxIpfDy4j5Wnq",
+  "_key": "!items!PproxIpfDy4j5Wnq",
+  "name": "Ocular Interface Implant",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Eyes · <strong>CL:</strong> 1st · <strong>Price:</strong> Issued at registration; 10,000 ℂ𝕣 to replace</p><p>The implant almost every registered citizen carries. It reaches your Credits, carries your ID for scanners and runs your messages on a lens overlay. Most stay off until needed: switching one on or off is a swift action, two taps at the corner of the eye socket, and going dark is legal.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "minor",
+   "slot": "eyes",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 10000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "tVta5BRvOyyPouX1",
+  "sort": 1300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "xAJ7GFekGXCVJzA2",
+  "_key": "!items!xAJ7GFekGXCVJzA2",
+  "name": "Subdermal Commlink",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Head · <strong>CL:</strong> 1st · <strong>Price:</strong> 10,000 ℂ𝕣</p><p>A commlink under the skin behind the ear. You can make calls and send messages on the network hands-free, and keep a private channel open with up to ten others, wherever the network reaches.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "minor",
+   "slot": "head",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 10000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "tVta5BRvOyyPouX1",
+  "sort": 1400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "rOdTP7HBRlG1iGRl",
+  "_key": "!items!rOdTP7HBRlG1iGRl",
+  "name": "Circadian Gland",
+  "type": "cybernetic",
+  "img": "icons/svg/radiation.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Headband · <strong>CL:</strong> 1st · <strong>Price:</strong> 10,000 ℂ𝕣</p><p>A grown gland beside the pineal that keeps the body on surface time in a city with no sun. You gain the benefits of a full night's rest from 6 hours of sleep, and you always know the time on the surface.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "minor",
+   "slot": "headband",
+   "installed": true,
+   "woven": false,
+   "irradiated": true,
+   "cost": 10000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "tVta5BRvOyyPouX1",
+  "sort": 1500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "pYOyxiYzwsaM7Zog",
+  "_key": "!items!pYOyxiYzwsaM7Zog",
+  "name": "Lingua Cochlea",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Head · <strong>CL:</strong> 1st · <strong>Price:</strong> 20,000 ℂ𝕣</p><p>A translator coiled in the inner ear. Choose three languages, such as Nu-Seattlese, Cordillero and SINspeak; you understand them when they are spoken, with subtitles on your lens a heartbeat behind. You cannot speak them, and it needs a network.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "minor",
+   "slot": "head",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 20000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "tVta5BRvOyyPouX1",
+  "sort": 1600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "f1bK3psyUqN0QqOQ",
+  "_key": "!items!f1bK3psyUqN0QqOQ",
+  "name": "Vox Synth",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Neck · <strong>CL:</strong> 1st · <strong>Price:</strong> 10,000 ℂ𝕣</p><p>A synthesizer in the voice box. You can speak at the volume of a public address system, replay any sound you heard in the last hour, and gain a +2 circumstance bonus on Bluff and Disguise checks to imitate a voice you have recorded.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "minor",
+   "slot": "neck",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 10000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "tVta5BRvOyyPouX1",
+  "sort": 1700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "p7JMuMBAV15AaWED",
+  "_key": "!items!p7JMuMBAV15AaWED",
+  "name": "Tool Fingers",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Ring · <strong>CL:</strong> 1st · <strong>Price:</strong> 40,000 ℂ𝕣</p><p>Fingertips that unfold into picks, drivers and probes. They count as masterwork tools for Disable Device and Craft (mechanical), and no one can take them from you.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "minor",
+   "slot": "ring",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 40000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "tVta5BRvOyyPouX1",
+  "sort": 1800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "E6Tum8tw0tKQa8y3",
+  "_key": "!items!E6Tum8tw0tKQa8y3",
+  "name": "Welder's Lenses",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Eyes · <strong>CL:</strong> 1st · <strong>Price:</strong> 20,000 ℂ𝕣</p><p>Replacement lenses with a flash-dimming film, standard issue in Machon's foundries. You are never dazzled by bright light, though you can still be blinded, and you gain a +1 competence bonus on Craft (mechanical) checks. They do everything an Ocular Interface Implant does.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "minor",
+   "slot": "eyes",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 20000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "tVta5BRvOyyPouX1",
+  "sort": 1900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "NdbdafVAhmc59Px6",
+  "_key": "!items!NdbdafVAhmc59Px6",
+  "name": "Data Jack",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Wrists · <strong>CL:</strong> 1st · <strong>Price:</strong> 20,000 ℂ𝕣</p><p>A hardline port in the inside of the wrist. You can plug into any terminal without a lens or a cable, and you gain a +1 competence bonus on Computer Use checks. Zabul's data clerks get theirs on their first day.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "minor",
+   "slot": "wrists",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 20000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "tVta5BRvOyyPouX1",
+  "sort": 2000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "RqBG2uNPVNy1NFb7",
+  "_key": "!items!RqBG2uNPVNy1NFb7",
+  "name": "Freight Anchors",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Shoulders · <strong>CL:</strong> 1st · <strong>Price:</strong> 40,000 ℂ𝕣</p><p>Hardpoints along the shoulder blades that lock onto a load harness or an exo-frame's spine. You carry loads as if your Strength were 4 higher, and you can get into or out of an exo-frame in half the time. Machon's freight docks will not hire anyone without them.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "minor",
+   "slot": "shoulders",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 40000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "tVta5BRvOyyPouX1",
+  "sort": 2100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "ZjuD5LwxY87g7Mpe",
+  "_key": "!items!ZjuD5LwxY87g7Mpe",
+  "name": "Triage Fingertips",
+  "type": "cybernetic",
+  "img": "icons/svg/radiation.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Hands · <strong>CL:</strong> 1st · <strong>Price:</strong> 20,000 ℂ𝕣</p><p>Grown sensors in the pads of the fingers. You gain a +1 competence bonus on Heal checks, and by touch, as a move action, you can tell whether a creature is poisoned, diseased or irradiated. Every nurse in Shehaqim has them.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "minor",
+   "slot": "hands",
+   "installed": true,
+   "woven": false,
+   "irradiated": true,
+   "cost": 20000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "tVta5BRvOyyPouX1",
+  "sort": 2200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "m68B67ND4I6ktMI5",
+  "_key": "!items!m68B67ND4I6ktMI5",
+  "name": "Geiger Tongue",
+  "type": "cybernetic",
+  "img": "icons/svg/radiation.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Head · <strong>CL:</strong> 1st · <strong>Price:</strong> 15,000 ℂ𝕣</p><p>Taste buds grown to taste radiation. You always know how hot the place you stand is, as a Geiger counter would tell you, and you gain a +2 competence bonus on Thaumatology checks to identify [Irradiated] items. Every inmate of the Polonium Mines has one: the sentence comes with surgery.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "minor",
+   "slot": "head",
+   "installed": true,
+   "woven": false,
+   "irradiated": true,
+   "cost": 15000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "tVta5BRvOyyPouX1",
+  "sort": 2300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "KdZ42TWfM3MOm3TX",
+  "_key": "!items!KdZ42TWfM3MOm3TX",
+  "name": "Spire Gyro",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Head · <strong>CL:</strong> 1st · <strong>Price:</strong> 20,000 ℂ𝕣</p><p>A gyroscope in the inner ear. You gain a +2 competence bonus on Acrobatics checks to keep your balance and on Climb checks, and you are never sickened by heights or spinning. Zabul's window crews work the two-mile spires with nothing else.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "minor",
+   "slot": "head",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 20000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "tVta5BRvOyyPouX1",
+  "sort": 2400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "cRWypxsc9wf9jHE4",
+  "_key": "!items!cRWypxsc9wf9jHE4",
+  "name": "Diver's Bladder",
+  "type": "cybernetic",
+  "img": "icons/svg/radiation.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Chest · <strong>CL:</strong> 1st · <strong>Price:</strong> 5,000 ℂ𝕣</p><p>A grown air bladder beside the lungs. You can hold your breath twice as long as normal. Raki'a's filtration divers spend their careers in the Great Subterranean Lake with one.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "minor",
+   "slot": "chest",
+   "installed": true,
+   "woven": false,
+   "irradiated": true,
+   "cost": 5000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "tVta5BRvOyyPouX1",
+  "sort": 2500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "nae3Da1Pb9GOYpuv",
+  "_key": "!items!nae3Da1Pb9GOYpuv",
+  "name": "Soil Palate",
+  "type": "cybernetic",
+  "img": "icons/svg/radiation.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Head · <strong>CL:</strong> 1st · <strong>Price:</strong> 10,000 ℂ𝕣</p><p>A grown palate that tastes soil chemistry. You gain a +1 competence bonus on Profession (farmer) checks and on Survival checks to find food. Ma'on's growers chew a pinch of dirt before they plant, and they are right more often than the sensors.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "minor",
+   "slot": "head",
+   "installed": true,
+   "woven": false,
+   "irradiated": true,
+   "cost": 10000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "tVta5BRvOyyPouX1",
+  "sort": 2600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "3UUTT27k0Or4JRmN",
+  "_key": "!items!3UUTT27k0Or4JRmN",
+  "name": "Jungle Scent Gland",
+  "type": "cybernetic",
+  "img": "icons/svg/radiation.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Neck · <strong>CL:</strong> 1st · <strong>Price:</strong> 40,000 ℂ𝕣</p><p>A gland at the throat that gives off the musk of the Grand Ma'on Jungle. You gain a +2 competence bonus on Handle Animal checks, and on Stealth checks against animals that hunt by scent. Ma'on's tour guides wear one, and so do its poachers.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "minor",
+   "slot": "neck",
+   "installed": true,
+   "woven": false,
+   "irradiated": true,
+   "cost": 40000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "tVta5BRvOyyPouX1",
+  "sort": 2700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "6ZteNnWKhRb2uir7",
+  "_key": "!items!6ZteNnWKhRb2uir7",
+  "name": "Smuggler's Pocket",
+  "type": "cybernetic",
+  "img": "icons/svg/radiation.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Belt · <strong>CL:</strong> 3rd · <strong>Price:</strong> 60,000 ℂ𝕣</p><p>A sealed pocket grown into the abdominal wall, big enough for a credstick or a small knife. You gain a +10 bonus on Sleight of Hand checks to hide an item in it, and scanners read it as tissue.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "minor",
+   "slot": "belt",
+   "installed": true,
+   "woven": false,
+   "irradiated": true,
+   "cost": 60000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "tVta5BRvOyyPouX1",
+  "sort": 2800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "w14XTKdpAQSMlIqf",
+  "_key": "!items!w14XTKdpAQSMlIqf",
+  "name": "Hackjob Interface",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Eyes · <strong>CL:</strong> 1st · <strong>Price:</strong> 2,500 ℂ𝕣, Rare</p><p>A salvaged Ocular Interface Implant flashed with a new ID, usually harvested from someone who did not survive it. Unregistered citizens use them to reach their Credits. It works as an Ocular Interface Implant, and an ID scanner accepts it unless someone looks deeper: a DC 20 Computer Use check shows it is hacked. Owning one is a felony; harvesting one is worse.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "minor",
+   "slot": "eyes",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 2500,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "tVta5BRvOyyPouX1",
+  "sort": 2900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "EkutbummPV9VACSV",
+  "_key": "!items!EkutbummPV9VACSV",
+  "name": "Facebreaker Nodes",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Head · <strong>CL:</strong> 1st · <strong>Price:</strong> 20,000 ℂ𝕣</p><p>Subdermal nodes that shift the landmarks of your face just enough to break recognition software. You gain a +5 competence bonus on Disguise checks against cameras, scanners and DAEMON sensors, though not against people. Unregistered citizens, fixers and cover identities all lean on them.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "minor",
+   "slot": "head",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 20000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "tVta5BRvOyyPouX1",
+  "sort": 3000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "GtX5VRYfg7L1L1at",
+  "_key": "!items!GtX5VRYfg7L1L1at",
+  "name": "Spit Gland",
+  "type": "cybernetic",
+  "img": "icons/svg/radiation.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Neck · <strong>CL:</strong> 1st · <strong>Price:</strong> 15,000 ℂ𝕣, Rare</p><p>A gland behind the tongue that holds one dose of a poison or drug. Loading it takes a minute. You are immune to the dose you carry, and you can deliver it with a bite or a kiss, or spit it as a ranged touch attack with a range of 10 ft. Toxins fall under Weapons Law.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "minor",
+   "slot": "neck",
+   "installed": true,
+   "woven": false,
+   "irradiated": true,
+   "cost": 15000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "tVta5BRvOyyPouX1",
+  "sort": 3100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "5UtCFVNY2ZSKQlEb",
+  "_key": "!items!5UtCFVNY2ZSKQlEb",
+  "name": "Calm Gland",
+  "type": "cybernetic",
+  "img": "icons/svg/radiation.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Neck · <strong>CL:</strong> 1st · <strong>Price:</strong> 15,000 ℂ𝕣</p><p>A gland that drips a measured calm into the blood on a thought. Once per day, when you become shaken, you can end the condition as an immediate action. Shehaqim duelists use them; so do people who bargain with Reclaimers.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "minor",
+   "slot": "neck",
+   "installed": true,
+   "woven": false,
+   "irradiated": true,
+   "cost": 15000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "tVta5BRvOyyPouX1",
+  "sort": 3200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "0yIVj1pWHbHwml81",
+  "_key": "!folders!0yIVj1pWHbHwml81",
+  "name": "Major Cybernetics",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 300000,
+  "color": "#f2b043",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "UaaHKOim7HySjozZ",
+  "_key": "!items!UaaHKOim7HySjozZ",
+  "name": "Prosthetic Limb",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Hands (arm) or Feet (leg) · <strong>CL:</strong> 1st · <strong>Price:</strong> 20,000 ℂ𝕣 a limb</p><p>A plain synthetic arm or leg that works exactly as the one it replaces, with no bonus. The Civil Dominion's industrial injury fund pays for most of Machon's. It is still a major cybernetic: plenty of foundry workers found out they were Augmented the day Intrusion found them.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "hands",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 20000,
+   "effect": "Hands (arm) or Feet (leg)"
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 3400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "7ZO1XWPhbNlK6hz2",
+  "_key": "!items!7ZO1XWPhbNlK6hz2",
+  "name": "Myomer Arms",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Hands · <strong>CL:</strong> 8th · <strong>Price:</strong> +2: 800,000 · +4: 3,200,000 · +6: 7,200,000 ℂ𝕣</p><p>Synthetic arms, one or both, built on fiber muscle. You gain a +2, +4 or +6 enhancement bonus to Strength. Your hands work as hands, and you can wear gloves over them.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "hands",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 800000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 3500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "tiers": [
+     {
+      "label": "+2",
+      "cost": 800000
+     },
+     {
+      "label": "+4",
+      "cost": 3200000
+     },
+     {
+      "label": "+6",
+      "cost": 7200000
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "BiCLaYrrRBP7Y8BZ",
+  "_key": "!items!BiCLaYrrRBP7Y8BZ",
+  "name": "Runner Legs",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Feet · <strong>CL:</strong> 5th · <strong>Price:</strong> 1,100,000 ℂ𝕣</p><p>Replacement legs with spring tendons. You gain a +10 ft. enhancement bonus to your land speed and a +10 competence bonus on Acrobatics checks to jump.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "feet",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 1100000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 3600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "e7JiEfra1tVjBcox",
+  "_key": "!items!e7JiEfra1tVjBcox",
+  "name": "Third Arm",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Shoulders · <strong>CL:</strong> 5th · <strong>Price:</strong> 600,000 ℂ𝕣</p><p>A slim jointed arm mounted on the spine, common on Machon's assembly lines and in Shehaqim's operating theaters. It can hold or use an item, and you can draw or stow an item with it as a move action. It does not give you extra attacks or actions; with Akimbo's Extra Hand, it can hold a third weapon.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "shoulders",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 600000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 3700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "VEX4IWwNflY2F0hN",
+  "_key": "!items!VEX4IWwNflY2F0hN",
+  "name": "Scrubber Lungs",
+  "type": "cybernetic",
+  "img": "icons/svg/radiation.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Chest · <strong>CL:</strong> 5th · <strong>Price:</strong> 400,000 ℂ𝕣</p><p>Grown lungs with a filter membrane. You gain a +4 bonus on saves against inhaled toxins and gas, and you can hold your breath four times as long as normal.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "chest",
+   "installed": true,
+   "woven": false,
+   "irradiated": true,
+   "cost": 400000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 3800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "VmHAAZMkxXC25f6h",
+  "_key": "!items!VmHAAZMkxXC25f6h",
+  "name": "Grown Heart",
+  "type": "cybernetic",
+  "img": "icons/svg/radiation.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Chest · <strong>CL:</strong> 8th · <strong>Price:</strong> +2: 800,000 · +4: 3,200,000 · +6: 7,200,000 ℂ𝕣</p><p>A heart grown in a Shehaqim vat, larger and slower than the one you were born with. You gain a +2, +4 or +6 enhancement bonus to Constitution.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "chest",
+   "installed": true,
+   "woven": false,
+   "irradiated": true,
+   "cost": 800000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 3900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "tiers": [
+     {
+      "label": "+2",
+      "cost": 800000
+     },
+     {
+      "label": "+4",
+      "cost": 3200000
+     },
+     {
+      "label": "+6",
+      "cost": 7200000
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "T7Yy9a3BDojhiFWD",
+  "_key": "!items!T7Yy9a3BDojhiFWD",
+  "name": "Toxin Liver",
+  "type": "cybernetic",
+  "img": "icons/svg/radiation.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Belt · <strong>CL:</strong> 5th · <strong>Price:</strong> +2: 400,000 · +4: 1,600,000 ℂ𝕣</p><p>A grown liver that breaks down what Machon's chemical plants put in the air. You gain a +2 or +4 bonus on saves against poison and drugs.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "belt",
+   "installed": true,
+   "woven": false,
+   "irradiated": true,
+   "cost": 400000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 4000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "tiers": [
+     {
+      "label": "+2",
+      "cost": 400000
+     },
+     {
+      "label": "+4",
+      "cost": 1600000
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "61zO1fXzEMNvB2cB",
+  "_key": "!items!61zO1fXzEMNvB2cB",
+  "name": "Lead Marrow",
+  "type": "cybernetic",
+  "img": "icons/svg/radiation.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Body · <strong>CL:</strong> 5th · <strong>Price:</strong> +2: 400,000 · +4: 1,600,000 ℂ𝕣</p><p>Bone marrow seeded with shielding cells. You gain a +2 or +4 bonus on saves against Radiation Sickness. Radiation casters who live with the sickness every day call it the best money they ever spent.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "body",
+   "installed": true,
+   "woven": false,
+   "irradiated": true,
+   "cost": 400000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 4100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "tiers": [
+     {
+      "label": "+2",
+      "cost": 400000
+     },
+     {
+      "label": "+4",
+      "cost": 1600000
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "Q2Q83y19BVzLNf8V",
+  "_key": "!items!Q2Q83y19BVzLNf8V",
+  "name": "Cybereyes",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Eyes · <strong>CL:</strong> 5th · <strong>Price:</strong> 2,400,000 ℂ𝕣</p><p>Replacement eyes. You gain darkvision 60 ft., and they do everything your Ocular Interface Implant did, which they replace.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "eyes",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 2400000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 4200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "tSGC72OXw4LlYWro",
+  "_key": "!items!tSGC72OXw4LlYWro",
+  "name": "Reflex Wiring",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Shoulders · <strong>CL:</strong> 8th · <strong>Price:</strong> +2: 800,000 · +4: 3,200,000 · +6: 7,200,000 ℂ𝕣</p><p>A sheath of signal fiber along the spine that fires your muscles before your nerves can. You gain a +2, +4 or +6 enhancement bonus to Dexterity.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "shoulders",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 800000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 4300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "tiers": [
+     {
+      "label": "+2",
+      "cost": 800000
+     },
+     {
+      "label": "+4",
+      "cost": 3200000
+     },
+     {
+      "label": "+6",
+      "cost": 7200000
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "4HPPOMKrQ5USyOT7",
+  "_key": "!items!4HPPOMKrQ5USyOT7",
+  "name": "Cortex Lace",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Headband · <strong>CL:</strong> 8th · <strong>Price:</strong> +2: 800,000 · +4: 3,200,000 · +6: 7,200,000 ℂ𝕣</p><p>A mesh of SIN fiber laid over the cortex. You gain a +2, +4 or +6 enhancement bonus to Intelligence. It fills the headband slot, so it cannot share it with a neural port.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "headband",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 800000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 4400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "tiers": [
+     {
+      "label": "+2",
+      "cost": 800000
+     },
+     {
+      "label": "+4",
+      "cost": 3200000
+     },
+     {
+      "label": "+6",
+      "cost": 7200000
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "rQFFNI6QChP50gGv",
+  "_key": "!items!rQFFNI6QChP50gGv",
+  "name": "Amygdala Graft",
+  "type": "cybernetic",
+  "img": "icons/svg/radiation.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Headband · <strong>CL:</strong> 8th · <strong>Price:</strong> +2: 800,000 · +4: 3,200,000 · +6: 7,200,000 ℂ𝕣</p><p>Grown tissue that sharpens the brain's reading of the world and the people in it. You gain a +2, +4 or +6 enhancement bonus to Wisdom.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "headband",
+   "installed": true,
+   "woven": false,
+   "irradiated": true,
+   "cost": 800000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 4500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "tiers": [
+     {
+      "label": "+2",
+      "cost": 800000
+     },
+     {
+      "label": "+4",
+      "cost": 3200000
+     },
+     {
+      "label": "+6",
+      "cost": 7200000
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "9M4yRipCAm3dUCQh",
+  "_key": "!items!9M4yRipCAm3dUCQh",
+  "name": "Pheromone Glands",
+  "type": "cybernetic",
+  "img": "icons/svg/radiation.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Neck · <strong>CL:</strong> 8th · <strong>Price:</strong> +2: 800,000 · +4: 3,200,000 · +6: 7,200,000 ℂ𝕣</p><p>Glands along the throat that give off a scent people trust without knowing why. You gain a +2, +4 or +6 enhancement bonus to Charisma, which raises your Augmented Threshold, though the glands count toward it.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "neck",
+   "installed": true,
+   "woven": false,
+   "irradiated": true,
+   "cost": 800000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 4600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "tiers": [
+     {
+      "label": "+2",
+      "cost": 800000
+     },
+     {
+      "label": "+4",
+      "cost": 3200000
+     },
+     {
+      "label": "+6",
+      "cost": 7200000
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "XfAqMB51oIcuDmvh",
+  "_key": "!items!XfAqMB51oIcuDmvh",
+  "name": "Subdermal Plating",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Body · <strong>CL:</strong> 5th · <strong>Price:</strong> +1: 400,000 · +2: 1,600,000 · +3: 3,600,000 · +4: 6,400,000 · +5: 10,000,000 ℂ𝕣</p><p>Thin plates under the skin, over the joints and organs. Your natural armor bonus gains a +1 to +5 enhancement bonus.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "body",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 400000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 4700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "tiers": [
+     {
+      "label": "+1",
+      "cost": 400000
+     },
+     {
+      "label": "+2",
+      "cost": 1600000
+     },
+     {
+      "label": "+3",
+      "cost": 3600000
+     },
+     {
+      "label": "+4",
+      "cost": 6400000
+     },
+     {
+      "label": "+5",
+      "cost": 10000000
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "po2hYpFPhV0GnvpZ",
+  "_key": "!items!po2hYpFPhV0GnvpZ",
+  "name": "Barrier Capacitor",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Chest · <strong>CL:</strong> 5th · <strong>Price:</strong> +5 BP: 300,000 · +10 BP: 1,200,000 ℂ𝕣</p><p>A capacitor beside the heart that stores spare charge for your Barrier. Your maximum BP increases by 5 or 10. The Defense Force fits them in its veterans.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "chest",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 300000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 4800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "tiers": [
+     {
+      "label": "+5 BP",
+      "cost": 300000
+     },
+     {
+      "label": "+10 BP",
+      "cost": 1200000
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "fY4axG3uGhe1GDqd",
+  "_key": "!items!fY4axG3uGhe1GDqd",
+  "name": "Ground Mesh",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Body · <strong>CL:</strong> 5th · <strong>Price:</strong> Electricity 5: 800,000 · 10: 2,400,000 ℂ𝕣</p><p>A conductive mesh under the skin that carries current around the body instead of through it. You gain electricity resistance 5 or 10.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "body",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 800000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 4900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "silicon-and-solstice": {
+    "tiers": [
+     {
+      "label": "5",
+      "cost": 800000
+     },
+     {
+      "label": "10",
+      "cost": 2400000
+     }
+    ]
+   }
+  },
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "Z4V39PzIGCLlUuwT",
+  "_key": "!items!Z4V39PzIGCLlUuwT",
+  "name": "Forearm Blade",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Wrists · <strong>CL:</strong> 3rd · <strong>Price:</strong> 50,000 ℂ𝕣</p><p>A Modern light melee weapon folded into your forearm: 1d6 slashing (Medium), 19–20/×2. Extending or retracting it is a swift action. It cannot be disarmed, it can be tuned as any weapon can, and you gain a +10 bonus on Sleight of Hand checks to hide it. It is a weapon in the eyes of the law.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "wrists",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 50000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 5000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "mStdWq8tBva3ZReF",
+  "_key": "!items!mStdWq8tBva3ZReF",
+  "name": "Sleeve Gun",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Wrists · <strong>CL:</strong> 3rd · <strong>Price:</strong> 60,000 ℂ𝕣</p><p>A shuriken pistol built into the forearm, firing from the heel of the hand: 1d6 slashing and piercing (Medium), 18–20/×2, range 60 ft., capacity 10, Modern, Deadly. Reloading it takes a full-round action. It cannot be disarmed, it can be tuned, and you gain a +10 bonus on Sleight of Hand checks to hide it.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "wrists",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 60000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 5100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "61J617r3OVLrBw8e",
+  "_key": "!items!61J617r3OVLrBw8e",
+  "name": "Shock Palms",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Hands · <strong>CL:</strong> 3rd · <strong>Price:</strong> 25,000 ℂ𝕣</p><p>Contacts in the palms, wired to a cell in the forearm. They work as a stun baton you cannot drop: 2d4 electricity (Medium), ×2, capacity 10, 1 charge per attack, Modern, Energy, Nonlethal. Vilon's bar bouncers and P.D. riot officers carry them.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "hands",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 25000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 5200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "6GEZ9jLtdOmW36lx",
+  "_key": "!items!6GEZ9jLtdOmW36lx",
+  "name": "Spur Claws",
+  "type": "cybernetic",
+  "img": "icons/svg/radiation.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Hands · <strong>CL:</strong> 3rd · <strong>Price:</strong> 30,000 ℂ𝕣</p><p>Grown bone claws that slide out from between the knuckles. You gain two claw attacks, primary natural weapons that deal 1d4 slashing damage (Medium). Extending or retracting them is a free action.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "hands",
+   "installed": true,
+   "woven": false,
+   "irradiated": true,
+   "cost": 30000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 5300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "jHcB2NsTeK1vUpNJ",
+  "_key": "!items!jHcB2NsTeK1vUpNJ",
+  "name": "Street Fangs",
+  "type": "cybernetic",
+  "img": "icons/svg/radiation.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Head · <strong>CL:</strong> 1st · <strong>Price:</strong> 15,000 ℂ𝕣</p><p>Grown fangs and a reinforced jaw, a Zabul backstreet fashion that started as a joke. You gain a bite attack, a secondary natural weapon that deals 1d4 piercing damage (Medium). It is a built-in weapon, so it counts toward your Augmented Threshold, which most wearers find out too late.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "head",
+   "installed": true,
+   "woven": false,
+   "irradiated": true,
+   "cost": 15000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 5400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "AQs3ClwgVgBSJQS9",
+  "_key": "!items!AQs3ClwgVgBSJQS9",
+  "name": "Neural Port",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Headband · <strong>CL:</strong> 3rd · <strong>Price:</strong> 200,000 ℂ𝕣</p><p>A socket at the base of the skull, wired into the brain. It holds one talent chip, swapped as a full-round action, and it gives you a +2 circumstance bonus on Computer Use checks over a hardline. Wired casters have one as part of their tradition.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "headband",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 200000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 5500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "u8RNztQpK4wqgGEd",
+  "_key": "!items!u8RNztQpK4wqgGEd",
+  "name": "Micro-Reactor",
+  "type": "cybernetic",
+  "img": "icons/svg/radiation.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Chest · <strong>CL:</strong> 5th · <strong>Price:</strong> Fitted with the Gray tradition</p><p>The implanted reactor under a Gray's ribs, the source of their Radiation magic and their Center of Power. Its rules are the Gray tradition's, on Magic Traditions. A clinic will fit one in anyone, but without the training it does nothing but run hot.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "major",
+   "slot": "chest",
+   "installed": true,
+   "woven": false,
+   "irradiated": true,
+   "cost": 0,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "0yIVj1pWHbHwml81",
+  "sort": 5600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "1FqR79skPNskAwUV",
+  "_key": "!folders!1FqR79skPNskAwUV",
+  "name": "Talent Chips",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 400000,
+  "color": "#f2b043",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "rVZF3PqgUAkqHHMD",
+  "_key": "!items!rVZF3PqgUAkqHHMD",
+  "name": "Talent Chip",
+  "type": "cybernetic",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p><strong>Slot:</strong> Neural port · <strong>CL:</strong> 3rd · <strong>Price:</strong> 200,000 ℂ𝕣; 800,000 ℂ𝕣 for an advanced talent</p><p>A chip that holds one Weaving talent. While it sits in your neural port, you can use that talent as if you knew it, as long as you know its sphere and meet its prerequisites. A talent chip is not a cybernetic itself, so its price is not doubled.</p>",
+   "source": "Silicon & Solstice rules",
+   "grade": "chip",
+   "slot": "none",
+   "installed": true,
+   "woven": true,
+   "irradiated": false,
+   "cost": 200000,
+   "effect": ""
+  },
+  "effects": [],
+  "folder": "1FqR79skPNskAwUV",
+  "sort": 5800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ }
+]

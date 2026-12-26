@@ -1,0 +1,5879 @@
+[
+ {
+  "_id": "a31MYRSRmSRNjRQZ",
+  "_key": "!folders!a31MYRSRmSRNjRQZ",
+  "name": "Combat: Core Combat Feats",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 100000,
+  "color": "#ff8f3f",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "15R2WrhZbfRtCB3u",
+  "_key": "!items!15R2WrhZbfRtCB3u",
+  "name": "Improved Initiative",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You get a +4 bonus on initiative checks.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "a31MYRSRmSRNjRQZ",
+  "sort": 100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "4lhxbKaS3XGqRCrB",
+  "_key": "!items!4lhxbKaS3XGqRCrB",
+  "name": "Power Attack",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You can choose to take a −1 penalty on all melee attack rolls and combat maneuver checks to gain a +2 bonus on all melee damage rolls. This bonus increases by half (+50%) when you attack with a two-handed weapon, a one-handed weapon in two hands, or a primary natural weapon that adds 1-1/2 times your Strength modifier on damage rolls, and it is halved (−50%) for an off-hand weapon or a secondary natural weapon.</p><p>When your base attack bonus reaches +4, and every 4 points thereafter, the penalty increases by −1 and the bonus on damage rolls increases by +2. You must choose to use this feat before making an attack roll, and its effects last until your next turn.</p><p>The bonus damage does not apply to attacks against touch AC, which includes every energy weapon, or to effects that deal no damage.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Str 13, base attack bonus +1.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "a31MYRSRmSRNjRQZ",
+  "sort": 200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "7blTAxIUGBlnaJz1",
+  "_key": "!items!7blTAxIUGBlnaJz1",
+  "name": "Deadly Aim",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You can choose to take a −1 penalty on all ranged attack rolls to gain a +2 bonus on all ranged damage rolls. When your base attack bonus reaches +4, and every 4 points thereafter, the penalty increases by −1 and the bonus on damage rolls increases by +2. You must choose to use this feat before making an attack roll, and its effects last until your next turn.</p><p>The bonus damage does not apply to attacks against touch AC, which includes every energy weapon, or to effects that deal no damage.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Dex 13, base attack bonus +1.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "a31MYRSRmSRNjRQZ",
+  "sort": 300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "WLAQeUocZepUGhjp",
+  "_key": "!items!WLAQeUocZepUGhjp",
+  "name": "Combat Expertise",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You can choose to take a −1 penalty on melee attack rolls and combat maneuver checks to gain a +1 dodge bonus to your Armor Class. When your base attack bonus reaches +4, and every 4 points thereafter, the penalty increases by −1 and the dodge bonus increases by +1. You can choose to use this feat only when you make an attack or a full attack with a melee weapon, and its effects last until your next turn.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Int 13.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "a31MYRSRmSRNjRQZ",
+  "sort": 400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "s3ox9SO4fHzvTZBN",
+  "_key": "!items!s3ox9SO4fHzvTZBN",
+  "name": "Weapon Finesse",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>With a light weapon, a weapon with the Finesse property, or a natural weapon made for a creature of your size, you can use your Dexterity modifier instead of your Strength modifier on attack rolls. If you carry a shield, its armor check penalty applies to your attack rolls.</p><p>Riposte's Bladework counts as this feat.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "a31MYRSRmSRNjRQZ",
+  "sort": 500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "L9GXC2Y4d3dGA0JQ",
+  "_key": "!items!L9GXC2Y4d3dGA0JQ",
+  "name": "Combat Reflexes",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You can make a number of additional attacks of opportunity each round equal to your Dexterity bonus. With this feat, you can also make attacks of opportunity while flat-footed.</p><p><strong>Normal:</strong> You can make one attack of opportunity per round, and none while flat-footed.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "a31MYRSRmSRNjRQZ",
+  "sort": 600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "nNibgubGZLeHi55y",
+  "_key": "!items!nNibgubGZLeHi55y",
+  "name": "Dodge",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a +1 dodge bonus to your AC. A condition that makes you lose your Dexterity bonus to AC also makes you lose this bonus.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Dex 13.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "a31MYRSRmSRNjRQZ",
+  "sort": 700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "Rm54gRIZ2jGjoAbw",
+  "_key": "!items!Rm54gRIZ2jGjoAbw",
+  "name": "Spring Attack",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>As a full-round action, you can move up to your speed and make a single melee attack without provoking any attacks of opportunity from the target of your attack. You can move both before and after the attack, but your total movement cannot exceed your speed. Moving this way does not provoke attacks of opportunity from the creature you attack, though it can provoke them from other creatures. You cannot use this feat in heavy armor.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Dex 13, Dodge, base attack bonus +4.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "a31MYRSRmSRNjRQZ",
+  "sort": 800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "xHs1IfQOJ81F27N3",
+  "_key": "!items!xHs1IfQOJ81F27N3",
+  "name": "Step Up",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Whenever an adjacent foe takes a 5-ft. step away from you, you can take a 5-ft. step as an immediate action, as long as you end adjacent to that foe. If you do, you cannot take a 5-ft. step during your next turn, and if you move during your next turn, subtract 5 ft. from your total movement.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Base attack bonus +1.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "a31MYRSRmSRNjRQZ",
+  "sort": 900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "k3XhulTyvkMi0ld0",
+  "_key": "!items!k3XhulTyvkMi0ld0",
+  "name": "Bodyguard",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When an adjacent ally is attacked, you can use an attack of opportunity to take the aid another action to improve your ally's AC. You cannot use it to improve your ally's attack roll.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Combat Reflexes.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "a31MYRSRmSRNjRQZ",
+  "sort": 1000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "8QtCMcqTGL15kXzx",
+  "_key": "!items!8QtCMcqTGL15kXzx",
+  "name": "Blind-Fight",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>In melee, each time you miss because of concealment, you can reroll your miss chance once to see if you actually hit. An invisible or cloaked attacker gains no advantage on melee attacks against you: you do not lose your Dexterity bonus to AC, and it does not get the usual +2 bonus. Darkness and poor visibility reduce your speed only to three-quarters, not half.</p><p>This works against Spectrum's holograms, cloaking and blackout fog, and against any other concealment, whatever makes it.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "a31MYRSRmSRNjRQZ",
+  "sort": 1100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "2gDAYxZzrIejagOC",
+  "_key": "!items!2gDAYxZzrIejagOC",
+  "name": "Quick Draw",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You can draw a weapon as a free action instead of as a move action, and draw a hidden weapon as a move action. You can throw thrown weapons at your full normal rate of attacks. Loadout's Swap changes weapons and cells; this feat only draws them.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Base attack bonus +1.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "a31MYRSRmSRNjRQZ",
+  "sort": 1200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "Ckg5dFMgxLJc3711",
+  "_key": "!items!Ckg5dFMgxLJc3711",
+  "name": "Intimidating Prowess",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Add your Strength modifier to Intimidate checks in addition to your Charisma modifier.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "a31MYRSRmSRNjRQZ",
+  "sort": 1300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "8sWgUjwHnRzXaF9u",
+  "_key": "!items!8sWgUjwHnRzXaF9u",
+  "name": "Improved Unarmed Strike",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You are considered armed even when you are unarmed: you do not provoke attacks of opportunity when you attack unarmed, and your unarmed strikes can deal lethal or nonlethal damage, as you choose. Hand-to-Hand's base abilities count as this feat.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "a31MYRSRmSRNjRQZ",
+  "sort": 1400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "NWSBhinAXJmhq01P",
+  "_key": "!items!NWSBhinAXJmhq01P",
+  "name": "Shield Focus",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Increase the AC bonus granted by any shield you are using by 1. This includes aegises and hardlight shields.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Shield Proficiency, base attack bonus +1.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "a31MYRSRmSRNjRQZ",
+  "sort": 1500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "o1hWYEODQQLByVcp",
+  "_key": "!items!o1hWYEODQQLByVcp",
+  "name": "Mounted Combat",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Once per round, when your mount, or an open vehicle you are piloting, is hit in combat, you can make a Ride check, or a check with the vehicle's package skill, to negate the hit. The hit is negated if your result is greater than the attack roll.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Ride 1 rank.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "a31MYRSRmSRNjRQZ",
+  "sort": 1600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "qc9DaShMmnqcoXzH",
+  "_key": "!items!qc9DaShMmnqcoXzH",
+  "name": "Ride-By Attack",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you charge on a mount, you can move and attack as with a standard charge and then move again, continuing the straight line of the charge. Your total movement cannot exceed double your mount's speed. You and your mount do not provoke attacks of opportunity from the creature you attack. Pilot's Drive-By does the same in a vehicle.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Ride 1 rank, Mounted Combat.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "a31MYRSRmSRNjRQZ",
+  "sort": 1700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "I5TiRy88dDfwZuam",
+  "_key": "!items!I5TiRy88dDfwZuam",
+  "name": "Disruptive",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>The DC of concentration checks to use a sphere ability defensively increases by 4 for enemies within your threatened area. This increase applies only while you are aware of the enemy and able to make attacks of opportunity.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Base attack bonus +6.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "a31MYRSRmSRNjRQZ",
+  "sort": 1800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "ZzPuhHazTWAx0RVP",
+  "_key": "!items!ZzPuhHazTWAx0RVP",
+  "name": "Spellbreaker",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>An enemy in your threatened area who fails a concentration check to use a sphere ability defensively provokes an attack of opportunity from you.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Disruptive, base attack bonus +10.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "a31MYRSRmSRNjRQZ",
+  "sort": 1900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "2vKVdaymOGgWAbeG",
+  "_key": "!folders!2vKVdaymOGgWAbeG",
+  "name": "Combat: Weapon Mastery",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 200000,
+  "color": "#ff8f3f",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "ZlAzI57QlHufVYl8",
+  "_key": "!items!ZlAzI57QlHufVYl8",
+  "name": "Weapon Focus",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Choose one weapon family: Crude, Mono, Chain, Power, Kinetic, Hardlight, Ballistic, Bio, SIN or Heavy. Unarmed strikes, grapples and Ruin blasts each count as a family of their own. You gain a +1 bonus on all attack rolls with weapons of that family.</p><p>You can take this feat more than once. Each time, it applies to a new family.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Proficiency with a weapon of the chosen family, base attack bonus +1.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2vKVdaymOGgWAbeG",
+  "sort": 2100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "ks6Cfc3yeB5wbu96",
+  "_key": "!items!ks6Cfc3yeB5wbu96",
+  "name": "Greater Weapon Focus",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Choose a weapon family you have Weapon Focus with. You gain a +1 bonus on attack rolls with weapons of that family, which stacks with Weapon Focus. You can take this feat more than once, for a new family each time.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Weapon Focus with the chosen family, base attack bonus +8.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2vKVdaymOGgWAbeG",
+  "sort": 2200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "KRYxPgL34r6JARPm",
+  "_key": "!items!KRYxPgL34r6JARPm",
+  "name": "Weapon Specialization",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Choose a weapon family you have Weapon Focus with. You gain a +2 bonus on damage rolls with weapons of that family. This is not Strength, so it applies to energy weapons too. You can take this feat more than once, for a new family each time.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Weapon Focus with the chosen family, base attack bonus +4.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2vKVdaymOGgWAbeG",
+  "sort": 2300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "Yj6YRkb3F5GK8THg",
+  "_key": "!items!Yj6YRkb3F5GK8THg",
+  "name": "Greater Weapon Specialization",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Choose a weapon family you have Weapon Specialization with. You gain a +2 bonus on damage rolls with weapons of that family, which stacks with Weapon Specialization. You can take this feat more than once, for a new family each time.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Greater Weapon Focus and Weapon Specialization with the chosen family, base attack bonus +12.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2vKVdaymOGgWAbeG",
+  "sort": 2400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "tnUJRfSubTG0NKFl",
+  "_key": "!items!tnUJRfSubTG0NKFl",
+  "name": "Improved Critical",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Choose one weapon from a family you have Weapon Focus with, such as the power sword from Power weapons. When you use it, its threat range doubles. This does not stack with any other effect that expands a threat range. A critical hit still deals its extra WP and makes the target's Barrier Disrupted, as Health, Barrier and Armor describes.</p><p>You can take this feat more than once, for a new weapon each time.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Proficiency with the chosen weapon, Weapon Focus with its family, base attack bonus +8.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2vKVdaymOGgWAbeG",
+  "sort": 2500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "qlRcwVg0GXa2wMPQ",
+  "_key": "!items!qlRcwVg0GXa2wMPQ",
+  "name": "Critical Focus",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a +4 circumstance bonus on attack rolls to confirm critical hits.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Base attack bonus +9.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2vKVdaymOGgWAbeG",
+  "sort": 2600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "mBoJWjSyRDRL3nrz",
+  "_key": "!items!mBoJWjSyRDRL3nrz",
+  "name": "Cleave",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>As a standard action, you can make a single attack at your full base attack bonus against a foe within reach. If you hit, you deal damage normally and can make an additional attack, at your full base attack bonus, against a foe that is adjacent to the first and also within reach. You can make only one additional attack per round with this feat. When you use it, you take a −2 penalty to AC until your next turn.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Str 13, Power Attack, base attack bonus +1.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2vKVdaymOGgWAbeG",
+  "sort": 2700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "MrBlEI5EjIIqk2N0",
+  "_key": "!items!MrBlEI5EjIIqk2N0",
+  "name": "Great Cleave",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>As Cleave, but after each hit you can make another attack against a foe adjacent to the previous one and within reach, as long as you keep hitting. You can attack each foe only once per use of this feat. You take a −2 penalty to AC until your next turn.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Str 13, Cleave, Power Attack, base attack bonus +4.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2vKVdaymOGgWAbeG",
+  "sort": 2800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "KddOLFL0y6IbQC53",
+  "_key": "!items!KddOLFL0y6IbQC53",
+  "name": "Vital Strike",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you use the attack action, you can make one attack at your highest base attack bonus that deals additional damage. Roll the weapon's damage dice twice and add the results together before adding bonuses from Strength, weapon abilities, precision damage and other damage bonuses. These extra dice are not multiplied on a critical hit.</p><p>It works with an Unwieldy weapon's single attack, but not with a burst or any other attack that targets more than one creature.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Base attack bonus +6.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2vKVdaymOGgWAbeG",
+  "sort": 2900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "FDK538k2n8S6qjiS",
+  "_key": "!items!FDK538k2n8S6qjiS",
+  "name": "Improved Vital Strike",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you use Vital Strike, roll the weapon's damage dice three times and add them together.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Vital Strike, base attack bonus +11.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2vKVdaymOGgWAbeG",
+  "sort": 3000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "DsFhzgLlBnsQxs8q",
+  "_key": "!items!DsFhzgLlBnsQxs8q",
+  "name": "Greater Vital Strike",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you use Vital Strike, roll the weapon's damage dice four times and add them together.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Improved Vital Strike, Vital Strike, base attack bonus +16.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2vKVdaymOGgWAbeG",
+  "sort": 3100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "d4LbMk8jpfdsXBky",
+  "_key": "!items!d4LbMk8jpfdsXBky",
+  "name": "Two-Weapon Fighting",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Your penalties on attack rolls for fighting with two weapons are reduced: the penalty for your primary hand lessens by 2, and the one for your off hand by 6. Akimbo counts as this feat and grants its benefit.</p><p><strong>Normal:</strong> Fighting with two weapons in a full attack gives a −6 penalty with the primary hand and −10 with the off hand. A light off-hand weapon lessens each by 2.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Dex 15.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2vKVdaymOGgWAbeG",
+  "sort": 3200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "uCDaDJUQJg0egP4n",
+  "_key": "!items!uCDaDJUQJg0egP4n",
+  "name": "Improved Two-Weapon Fighting",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>In addition to the single extra attack you get with an off-hand weapon, you get a second attack with it, at a −5 penalty.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Dex 17, Two-Weapon Fighting, base attack bonus +6.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2vKVdaymOGgWAbeG",
+  "sort": 3300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "44FZKGpZRfxClFt7",
+  "_key": "!items!44FZKGpZRfxClFt7",
+  "name": "Greater Two-Weapon Fighting",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You get a third attack with your off-hand weapon, at a −10 penalty.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Dex 19, Improved Two-Weapon Fighting, Two-Weapon Fighting, base attack bonus +11.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2vKVdaymOGgWAbeG",
+  "sort": 3400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "GWt1PbdYrIR5YeAJ",
+  "_key": "!items!GWt1PbdYrIR5YeAJ",
+  "name": "Two-Weapon Defense",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When wielding a double weapon or two weapons, not counting natural weapons or unarmed strikes, you gain a +1 shield bonus to your AC. When you are fighting defensively or using the total defense action, this bonus increases to +2.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Dex 15, Two-Weapon Fighting.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2vKVdaymOGgWAbeG",
+  "sort": 3500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "n9EbODBUsVyORbYO",
+  "_key": "!folders!n9EbODBUsVyORbYO",
+  "name": "Combat: Ranged and Firearms",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 300000,
+  "color": "#ff8f3f",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "3X5LsToqe6lugUs6",
+  "_key": "!items!3X5LsToqe6lugUs6",
+  "name": "Point-Blank Shot",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You get a +1 bonus on attack and damage rolls with ranged weapons at ranges of up to 30 ft. Volley's Trigger Discipline counts as this feat.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "n9EbODBUsVyORbYO",
+  "sort": 3700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "HxNveQzRCtuHtlb5",
+  "_key": "!items!HxNveQzRCtuHtlb5",
+  "name": "Precise Shot",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You can shoot or throw ranged weapons at an opponent engaged in melee without taking the standard −4 penalty on your attack roll.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Point-Blank Shot.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "n9EbODBUsVyORbYO",
+  "sort": 3800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "QpJqiIvhyy6NwBV4",
+  "_key": "!items!QpJqiIvhyy6NwBV4",
+  "name": "Rapid Shot",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When making a full attack with a ranged weapon, you can fire one additional time this round at your highest bonus. All of your attack rolls take a −2 penalty when using Rapid Shot.</p><p>It stacks with a Semi-automatic weapon's extra shot, and so do their penalties. With an Automatic weapon, the extra attack can be a burst, if you have the ammunition.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Dex 13, Point-Blank Shot.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "n9EbODBUsVyORbYO",
+  "sort": 3900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "Q2Fp0gp0BHMRXynf",
+  "_key": "!items!Q2Fp0gp0BHMRXynf",
+  "name": "Far Shot",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You take only a −1 penalty per full range increment between you and your target when using a ranged weapon. <strong>Normal:</strong> −2 per full range increment.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Point-Blank Shot.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "n9EbODBUsVyORbYO",
+  "sort": 4000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "TJ0QWNM0MEbv9343",
+  "_key": "!items!TJ0QWNM0MEbv9343",
+  "name": "Shot on the Run",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>As a full-round action, you can move up to your speed and make a single ranged attack at any point during your movement. You do not provoke attacks of opportunity from the target of that attack.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Dex 13, Dodge, Point-Blank Shot, base attack bonus +4.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "n9EbODBUsVyORbYO",
+  "sort": 4100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "54XvtRhDml1OlsQW",
+  "_key": "!items!54XvtRhDml1OlsQW",
+  "name": "Snap Shot",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>While wielding a ranged weapon from a family you have Weapon Focus with, you threaten squares within 5 ft. of you and can make attacks of opportunity with it. You do not provoke attacks of opportunity when making a ranged attack as an attack of opportunity. An Unwieldy weapon cannot make attacks of opportunity.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Dex 13, Point-Blank Shot, Rapid Shot, Weapon Focus, base attack bonus +6.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "n9EbODBUsVyORbYO",
+  "sort": 4200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "Xl4VpSu7hRRJrPQb",
+  "_key": "!items!Xl4VpSu7hRRJrPQb",
+  "name": "Rapid Reload",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Choose one ranged weapon. Reloading it takes less time: a full-round reload becomes a move action, and a move-action reload becomes a free action. Reloading it does not provoke attacks of opportunity.</p><p>You can take this feat more than once, for a new weapon each time. Swapping in a fresh cell is Loadout's Swap, not a reload.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Proficiency with the chosen weapon.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "n9EbODBUsVyORbYO",
+  "sort": 4300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "x3iB9w8BQvXrhaUd",
+  "_key": "!folders!x3iB9w8BQvXrhaUd",
+  "name": "Combat: Combat Maneuvers",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 400000,
+  "color": "#ff8f3f",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "HH096LYJwg15fi9A",
+  "_key": "!items!HH096LYJwg15fi9A",
+  "name": "Improved Bull Rush",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You do not provoke an attack of opportunity when you attempt to bull rush a foe. You gain a +2 bonus on checks to bull rush a foe, and a +2 bonus to your CMD when an opponent tries to bull rush you.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Str 13, Power Attack, base attack bonus +1.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "x3iB9w8BQvXrhaUd",
+  "sort": 4500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "E9Rlsjtc9IrXnw3e",
+  "_key": "!items!E9Rlsjtc9IrXnw3e",
+  "name": "Improved Dirty Trick",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You do not provoke an attack of opportunity when you attempt to perform a dirty trick on a foe. You gain a +2 bonus on checks to perform a dirty trick on a foe, and a +2 bonus to your CMD when an opponent tries to perform one on you.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Int 13, Combat Expertise.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "x3iB9w8BQvXrhaUd",
+  "sort": 4600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "6EwLWJJ1pRJLxicd",
+  "_key": "!items!6EwLWJJ1pRJLxicd",
+  "name": "Improved Disarm",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You do not provoke an attack of opportunity when you attempt to disarm a foe. You gain a +2 bonus on checks to disarm a foe, and a +2 bonus to your CMD when an opponent tries to disarm you.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Int 13, Combat Expertise.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "x3iB9w8BQvXrhaUd",
+  "sort": 4700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "fmgLcbJfFk6sxvkz",
+  "_key": "!items!fmgLcbJfFk6sxvkz",
+  "name": "Improved Drag",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You do not provoke an attack of opportunity when you attempt to drag a foe. You gain a +2 bonus on checks to drag a foe, and a +2 bonus to your CMD when an opponent tries to drag you.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Str 13, Power Attack, base attack bonus +1.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "x3iB9w8BQvXrhaUd",
+  "sort": 4800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "jKN8J3Ii0ogVBF0A",
+  "_key": "!items!jKN8J3Ii0ogVBF0A",
+  "name": "Improved Feint",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You can make a Bluff check to feint in combat as a move action instead of a standard action.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Int 13, Combat Expertise.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "x3iB9w8BQvXrhaUd",
+  "sort": 4900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "gxonFZwPoinXPGiy",
+  "_key": "!items!gxonFZwPoinXPGiy",
+  "name": "Improved Grapple",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You do not provoke an attack of opportunity when you attempt to grapple a foe. You gain a +2 bonus on checks to grapple a foe, and a +2 bonus to your CMD when an opponent tries to grapple you.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Dex 13, Improved Unarmed Strike.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "x3iB9w8BQvXrhaUd",
+  "sort": 5000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "AFzpwj3Z61ryYsu4",
+  "_key": "!items!AFzpwj3Z61ryYsu4",
+  "name": "Improved Overrun",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You do not provoke an attack of opportunity when you attempt to overrun a foe. You gain a +2 bonus on checks to overrun a foe, and a +2 bonus to your CMD when an opponent tries to overrun you. Targets of your overrun cannot choose to avoid you.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Str 13, Power Attack, base attack bonus +1.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "x3iB9w8BQvXrhaUd",
+  "sort": 5100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "EDkjDg2Oghnves0k",
+  "_key": "!items!EDkjDg2Oghnves0k",
+  "name": "Improved Reposition",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You do not provoke an attack of opportunity when you attempt to reposition a foe. You gain a +2 bonus on checks to reposition a foe, and a +2 bonus to your CMD when an opponent tries to reposition you.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Int 13, Combat Expertise.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "x3iB9w8BQvXrhaUd",
+  "sort": 5200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "SMhfnzEA5m2f7r3s",
+  "_key": "!items!SMhfnzEA5m2f7r3s",
+  "name": "Improved Steal",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You do not provoke an attack of opportunity when you attempt to steal from a foe. You gain a +2 bonus on checks to steal from a foe, and a +2 bonus to your CMD when an opponent tries to steal from you.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Int 13, Combat Expertise.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "x3iB9w8BQvXrhaUd",
+  "sort": 5300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "STVUdfIHRkGSgw27",
+  "_key": "!items!STVUdfIHRkGSgw27",
+  "name": "Improved Sunder",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You do not provoke an attack of opportunity when you attempt to sunder a foe's gear. You gain a +2 bonus on checks to sunder a foe's gear, and a +2 bonus to your CMD when an opponent tries to sunder your gear.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Str 13, Power Attack, base attack bonus +1.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "x3iB9w8BQvXrhaUd",
+  "sort": 5400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "A6XswZ9lHckfAbaJ",
+  "_key": "!items!A6XswZ9lHckfAbaJ",
+  "name": "Improved Trip",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You do not provoke an attack of opportunity when you attempt to trip a foe. You gain a +2 bonus on checks to trip a foe, and a +2 bonus to your CMD when an opponent tries to trip you.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Int 13, Combat Expertise.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "x3iB9w8BQvXrhaUd",
+  "sort": 5500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "3338WUmsdxGoZMqy",
+  "_key": "!items!3338WUmsdxGoZMqy",
+  "name": "Greater Bull Rush",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a +2 bonus on checks to bull rush a foe, which stacks with Improved Bull Rush. Whenever you bull rush an opponent, its movement provokes attacks of opportunity from all of your allies, but not from you.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Improved Bull Rush, Power Attack, Str 13, base attack bonus +6.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "x3iB9w8BQvXrhaUd",
+  "sort": 5600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "pib1DLT6bHyGbmXw",
+  "_key": "!items!pib1DLT6bHyGbmXw",
+  "name": "Greater Dirty Trick",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a +2 bonus on checks to perform a dirty trick on a foe, which stacks with Improved Dirty Trick. The penalty from your dirty trick lasts 1d4 rounds, +1 round for every 5 by which your check exceeds the target's CMD, and removing it takes the target a standard action.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Improved Dirty Trick, Combat Expertise, Int 13, base attack bonus +6.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "x3iB9w8BQvXrhaUd",
+  "sort": 5700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "jer4UECs05lMJBZj",
+  "_key": "!items!jer4UECs05lMJBZj",
+  "name": "Greater Disarm",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a +2 bonus on checks to disarm a foe, which stacks with Improved Disarm. When you disarm an opponent, its weapon lands 15 ft. away in a random direction.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Improved Disarm, Combat Expertise, Int 13, base attack bonus +6.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "x3iB9w8BQvXrhaUd",
+  "sort": 5800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "eGAJcDd0La0vyvYr",
+  "_key": "!items!eGAJcDd0La0vyvYr",
+  "name": "Greater Drag",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a +2 bonus on checks to drag a foe, which stacks with Improved Drag. Whenever you drag a foe, its movement provokes attacks of opportunity from all of your allies, but not from you.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Improved Drag, Power Attack, Str 13, base attack bonus +6.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "x3iB9w8BQvXrhaUd",
+  "sort": 5900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "knb4gYz350oI0qs5",
+  "_key": "!items!knb4gYz350oI0qs5",
+  "name": "Greater Feint",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you feint and your opponent loses its Dexterity bonus to AC, it loses that bonus until the start of your next turn, in addition to losing it against your next attack.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Improved Feint, Combat Expertise, Int 13, base attack bonus +6.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "x3iB9w8BQvXrhaUd",
+  "sort": 6000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "wESqQ7OBa6DgcYqn",
+  "_key": "!items!wESqQ7OBa6DgcYqn",
+  "name": "Greater Grapple",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a +2 bonus on checks to grapple a foe, which stacks with Improved Grapple. Once you have grappled a creature, maintaining the grapple is a move action, so you can make two grapple checks a round, one for each move action.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Improved Grapple, Improved Unarmed Strike, Dex 13, base attack bonus +6.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "x3iB9w8BQvXrhaUd",
+  "sort": 6100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "h16hXNs6fCLpyrJI",
+  "_key": "!items!h16hXNs6fCLpyrJI",
+  "name": "Greater Overrun",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a +2 bonus on checks to overrun a foe, which stacks with Improved Overrun. Whenever you overrun an opponent and knock it prone, it provokes attacks of opportunity from all of your allies, but not from you.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Improved Overrun, Power Attack, Str 13, base attack bonus +6.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "x3iB9w8BQvXrhaUd",
+  "sort": 6200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "1HWX3NwvrmaBPeGx",
+  "_key": "!items!1HWX3NwvrmaBPeGx",
+  "name": "Greater Reposition",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a +2 bonus on checks to reposition a foe, which stacks with Improved Reposition. Whenever you reposition a foe, its movement provokes attacks of opportunity from all of your allies, but not from you.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Improved Reposition, Combat Expertise, Int 13, base attack bonus +6.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "x3iB9w8BQvXrhaUd",
+  "sort": 6300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "ZAuLRW4LUS8X8lG7",
+  "_key": "!items!ZAuLRW4LUS8X8lG7",
+  "name": "Greater Steal",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a +2 bonus on checks to steal from a foe, which stacks with Improved Steal. When you steal an item, its owner does not notice it is gone until the end of combat or until it tries to use the item.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Improved Steal, Combat Expertise, Int 13, base attack bonus +6.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "x3iB9w8BQvXrhaUd",
+  "sort": 6400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "aN5CwmT7zoGmNe03",
+  "_key": "!items!aN5CwmT7zoGmNe03",
+  "name": "Greater Sunder",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a +2 bonus on checks to sunder a foe's gear, which stacks with Improved Sunder. When you sunder an item and break or destroy it, any damage beyond what that took is dealt to its wielder, to its BP first.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Improved Sunder, Power Attack, Str 13, base attack bonus +6.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "x3iB9w8BQvXrhaUd",
+  "sort": 6500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "hkIuee1L52XO9yt0",
+  "_key": "!items!hkIuee1L52XO9yt0",
+  "name": "Greater Trip",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a +2 bonus on checks to trip a foe, which stacks with Improved Trip. Whenever you trip an opponent, it provokes attacks of opportunity.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Improved Trip, Combat Expertise, Int 13, base attack bonus +6.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "x3iB9w8BQvXrhaUd",
+  "sort": 6600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "wu3nhbvSn3RHThOf",
+  "_key": "!folders!wu3nhbvSn3RHThOf",
+  "name": "Combat: Combat Talents",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 500000,
+  "color": "#ff8f3f",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "alQ5ZKkcrT0ORr6l",
+  "_key": "!items!alQ5ZKkcrT0ORr6l",
+  "name": "Extra Combat Talent",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a combat talent: a new combat sphere, or a talent from a combat sphere you have. You can take this feat more than once.</p><p>If no class gives you a practitioner modifier, choose Intelligence, Wisdom or Charisma the first time you take this feat. That score sets your practitioner modifier from then on.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "wu3nhbvSn3RHThOf",
+  "sort": 6800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "KRXBqLwNRrfgKY7w",
+  "_key": "!items!KRXBqLwNRrfgKY7w",
+  "name": "Great Focus",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You can maintain a second martial focus. You gain and expend each one separately, but you still regain martial focus only once per round.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Two or more combat spheres, base attack bonus +6.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "wu3nhbvSn3RHThOf",
+  "sort": 6900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "2Xe5OAFsQk6YtTXj",
+  "_key": "!folders!2Xe5OAFsQk6YtTXj",
+  "name": "Combat: Teamwork Feats",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 600000,
+  "color": "#ff8f3f",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "zOzWc7VwZijfzhoO",
+  "_key": "!items!zOzWc7VwZijfzhoO",
+  "name": "Outflank",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you and an ally who has this feat flank the same creature, your flanking bonus on attack rolls increases to +4. Whenever you score a critical hit against the flanked creature, it provokes an attack of opportunity from your ally.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat, Teamwork",
+   "prerequisites": "Base attack bonus +4.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2Xe5OAFsQk6YtTXj",
+  "sort": 7100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "xb9miu6klxPnIzzV",
+  "_key": "!items!xb9miu6klxPnIzzV",
+  "name": "Precise Strike",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Whenever you and an ally who has this feat flank the same creature, you deal an extra 1d6 precision damage with each melee attack that hits. This damage is not multiplied on a critical hit.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat, Teamwork",
+   "prerequisites": "Dex 13, base attack bonus +1.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2Xe5OAFsQk6YtTXj",
+  "sort": 7200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "M245W3xq2oAzs8n5",
+  "_key": "!items!M245W3xq2oAzs8n5",
+  "name": "Back to Back",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Whenever you are adjacent to an ally who has this feat, you gain a +2 circumstance bonus to AC against attacks by flanking creatures.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat, Teamwork",
+   "prerequisites": "Perception 3 ranks.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2Xe5OAFsQk6YtTXj",
+  "sort": 7300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "T0prP8ynXz0FmzKU",
+  "_key": "!items!T0prP8ynXz0FmzKU",
+  "name": "Coordinated Defense",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Whenever you are adjacent to an ally who has this feat, you gain a +2 competence bonus to your CMD, or +4 against a creature larger than both of you.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat, Teamwork",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2Xe5OAFsQk6YtTXj",
+  "sort": 7400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "cd8IEZogbcqVuVzy",
+  "_key": "!items!cd8IEZogbcqVuVzy",
+  "name": "Paired Opportunists",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Whenever you are adjacent to an ally who has this feat, you gain a +4 circumstance bonus on attacks of opportunity against creatures you both threaten. An enemy that provokes an attack of opportunity from your ally also provokes one from you, if you threaten it, even if the triggering action would not normally provoke from you.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat, Teamwork",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2Xe5OAFsQk6YtTXj",
+  "sort": 7500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "8OF5VbsJVrHKQjiQ",
+  "_key": "!items!8OF5VbsJVrHKQjiQ",
+  "name": "Shake It Off",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Whenever you are adjacent to one or more allies who have this feat, you gain a +1 bonus on saving throws for each of them, to a maximum of +4.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat, Teamwork",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2Xe5OAFsQk6YtTXj",
+  "sort": 7600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "SRf039rmqEoZVaKE",
+  "_key": "!items!SRf039rmqEoZVaKE",
+  "name": "Target of Opportunity",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When an ally who has this feat hits a creature within 30 ft. of you with a ranged attack, you can make a single ranged attack against it as an immediate action, with a +2 circumstance bonus.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat, Teamwork",
+   "prerequisites": "Point-Blank Shot, base attack bonus +6.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2Xe5OAFsQk6YtTXj",
+  "sort": 7700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "Ph0eXUxe6J1rtC1v",
+  "_key": "!items!Ph0eXUxe6J1rtC1v",
+  "name": "Shielded Caster",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Whenever you are adjacent to an ally who has this feat, you gain a +4 competence bonus on concentration checks. The bonus increases by 1 if that ally carries a buckler or light shield, such as an Armguard or Small Aegis, or by 2 if it carries a heavy or tower shield, such as a Large or Riot Aegis.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat, Teamwork",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2Xe5OAFsQk6YtTXj",
+  "sort": 7800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "HCS21odgCaGtsTux",
+  "_key": "!folders!HCS21odgCaGtsTux",
+  "name": "Combat: Proficiency",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 700000,
+  "color": "#ff8f3f",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "0DJYACUxZYWN29FB",
+  "_key": "!items!0DJYACUxZYWN29FB",
+  "name": "Simple Weapon Proficiency",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You are proficient with all simple weapons. <strong>Normal:</strong> You take a −4 penalty on attack rolls with weapons you are not proficient with.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "HCS21odgCaGtsTux",
+  "sort": 8000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "xr40jaw5GYOJFOtl",
+  "_key": "!items!xr40jaw5GYOJFOtl",
+  "name": "Martial Weapon Proficiency",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Choose one martial weapon. You are proficient with it. You can take this feat more than once, for a new weapon each time. Loadout's (discipline) talents grant a whole weapon family at once.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "HCS21odgCaGtsTux",
+  "sort": 8100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "7Gcmt29ZsiL7JAw8",
+  "_key": "!items!7Gcmt29ZsiL7JAw8",
+  "name": "Exotic Weapon Proficiency",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Choose one exotic weapon. You are proficient with it. You can take this feat more than once, for a new weapon each time. Heavy weapons are not exotic weapons: their proficiency comes only from Loadout's Heavy Training or a class that grants it.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Base attack bonus +1.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "HCS21odgCaGtsTux",
+  "sort": 8200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "ZVLMUrHsD9uB5oMk",
+  "_key": "!items!ZVLMUrHsD9uB5oMk",
+  "name": "Armor Proficiency, Light",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You are proficient with light armor. <strong>Normal:</strong> A character wearing armor they are not proficient with takes its armor check penalty on attack rolls and on all Strength- and Dexterity-based skill checks.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "HCS21odgCaGtsTux",
+  "sort": 8300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "7PWDavCjS06WQFIa",
+  "_key": "!items!7PWDavCjS06WQFIa",
+  "name": "Armor Proficiency, Medium",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You are proficient with medium armor.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Armor Proficiency, Light.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "HCS21odgCaGtsTux",
+  "sort": 8400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "XBqQATXFtxGJ1oN7",
+  "_key": "!items!XBqQATXFtxGJ1oN7",
+  "name": "Armor Proficiency, Heavy",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You are proficient with heavy armor, which exo-frames also need.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Armor Proficiency, Light, Armor Proficiency, Medium.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "HCS21odgCaGtsTux",
+  "sort": 8500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "oeXbah5dQd8IsX2y",
+  "_key": "!items!oeXbah5dQd8IsX2y",
+  "name": "Shield Proficiency",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You are proficient with every shield except tower shields, such as the Riot Aegis. That includes aegises and hardlight shields. <strong>Normal:</strong> A shield you are not proficient with applies its armor check penalty to your attack rolls and to all skill checks that involve moving.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "HCS21odgCaGtsTux",
+  "sort": 8600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "Rr0Wv4fEPlUgV3WX",
+  "_key": "!items!Rr0Wv4fEPlUgV3WX",
+  "name": "Tower Shield Proficiency",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You are proficient with tower shields, such as the Riot Aegis.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Combat",
+   "prerequisites": "Shield Proficiency.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "HCS21odgCaGtsTux",
+  "sort": 8700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "QuzBcy1blNDupZ2o",
+  "_key": "!folders!QuzBcy1blNDupZ2o",
+  "name": "General: Saves and Toughness",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 800000,
+  "color": "#f2b043",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "U4Zo0NnWapsnFZGb",
+  "_key": "!items!U4Zo0NnWapsnFZGb",
+  "name": "Great Fortitude",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You get a +2 bonus on all Fortitude saving throws.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "QuzBcy1blNDupZ2o",
+  "sort": 8900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "YKftkjKJeq31x4RQ",
+  "_key": "!items!YKftkjKJeq31x4RQ",
+  "name": "Improved Great Fortitude",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Once per day, you can reroll a Fortitude save. You must decide to do so before the results are revealed, and you must take the second roll, even if it is worse.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "Great Fortitude.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "QuzBcy1blNDupZ2o",
+  "sort": 9000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "SHov4NdLbO552sqp",
+  "_key": "!items!SHov4NdLbO552sqp",
+  "name": "Iron Will",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You get a +2 bonus on all Will saving throws.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "QuzBcy1blNDupZ2o",
+  "sort": 9100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "bn68g5J6yLdYUnaJ",
+  "_key": "!items!bn68g5J6yLdYUnaJ",
+  "name": "Improved Iron Will",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Once per day, you can reroll a Will save. You must decide to do so before the results are revealed, and you must take the second roll, even if it is worse.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "Iron Will.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "QuzBcy1blNDupZ2o",
+  "sort": 9200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "qcDgWyNIlmcHefzE",
+  "_key": "!items!qcDgWyNIlmcHefzE",
+  "name": "Lightning Reflexes",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You get a +2 bonus on all Reflex saving throws.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "QuzBcy1blNDupZ2o",
+  "sort": 9300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "BxQZ1TnOA1qPxv1h",
+  "_key": "!items!BxQZ1TnOA1qPxv1h",
+  "name": "Improved Lightning Reflexes",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Once per day, you can reroll a Reflex save. You must decide to do so before the results are revealed, and you must take the second roll, even if it is worse.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "Lightning Reflexes.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "QuzBcy1blNDupZ2o",
+  "sort": 9400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "5nSS5uF1dZ2C4LFo",
+  "_key": "!items!5nSS5uF1dZ2C4LFo",
+  "name": "Toughness",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain 3 BP, +1 BP for every Hit Die beyond 3, and 1 WP per Hit Die. As you gain Hit Dice, you gain these again. A creature without a Barrier gains the BP as VP instead, or only the WP if it has neither.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "QuzBcy1blNDupZ2o",
+  "sort": 9500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "CowQP2ECagpM9j6V",
+  "_key": "!items!CowQP2ECagpM9j6V",
+  "name": "Endurance",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a +4 bonus on: Swim checks to resist nonlethal damage from exhaustion; Constitution checks to keep running, to avoid nonlethal damage from a forced march, and to hold your breath; Constitution checks to avoid nonlethal damage from starvation or thirst; Fortitude saves to avoid nonlethal damage from hot or cold environments; and Fortitude saves against suffocation.</p><p>You can sleep in light or medium armor without becoming fatigued.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "QuzBcy1blNDupZ2o",
+  "sort": 9600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "BP9UoyQIk9AK0oAp",
+  "_key": "!items!BP9UoyQIk9AK0oAp",
+  "name": "Diehard",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>While you are wounded, you no longer make the Constitution check to stay conscious when you take a standard or move action. You are still staggered, and you still lose 1 WP each time you take such an action.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "Endurance.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "QuzBcy1blNDupZ2o",
+  "sort": 9700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "GhB1RrVkxggWnCfk",
+  "_key": "!items!GhB1RrVkxggWnCfk",
+  "name": "Run",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When running, you move five times your normal speed in medium, light or no armor and with no more than a medium load, or four times your speed in heavy armor or with a heavy load. If you make a jump after a running start, you gain a +4 bonus on your Acrobatics check. While running, you keep your Dexterity bonus to AC.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "QuzBcy1blNDupZ2o",
+  "sort": 9800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "CKBJI6UQKS4wswhK",
+  "_key": "!folders!CKBJI6UQKS4wswhK",
+  "name": "General: Skill Feats",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 900000,
+  "color": "#f2b043",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "7dCEuvCUDApDRwN2",
+  "_key": "!items!7dCEuvCUDApDRwN2",
+  "name": "Skill Focus",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Choose a skill. You get a +3 bonus on all checks with it. If you have 10 or more ranks in it, the bonus increases to +6. You can take this feat more than once, for a new skill each time.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CKBJI6UQKS4wswhK",
+  "sort": 10000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "RyWl9ExL6DMMXeQq",
+  "_key": "!items!RyWl9ExL6DMMXeQq",
+  "name": "Acrobatic",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You get a +2 bonus on all Acrobatics and Fly checks. If you have 10 or more ranks in one of these skills, the bonus increases to +4 for that skill.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CKBJI6UQKS4wswhK",
+  "sort": 10100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "YQnK9sIaxL6gwE8c",
+  "_key": "!items!YQnK9sIaxL6gwE8c",
+  "name": "Alertness",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You get a +2 bonus on all Perception and Sense Motive checks. If you have 10 or more ranks in one of these skills, the bonus increases to +4 for that skill.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CKBJI6UQKS4wswhK",
+  "sort": 10200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "QwFeGWDdKvf3h0YF",
+  "_key": "!items!QwFeGWDdKvf3h0YF",
+  "name": "Animal Affinity",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You get a +2 bonus on all Handle Animal and Ride checks. If you have 10 or more ranks in one of these skills, the bonus increases to +4 for that skill.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CKBJI6UQKS4wswhK",
+  "sort": 10300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "hyGxMc2BpFzkx4c2",
+  "_key": "!items!hyGxMc2BpFzkx4c2",
+  "name": "Athletic",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You get a +2 bonus on all Climb and Swim checks. If you have 10 or more ranks in one of these skills, the bonus increases to +4 for that skill.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CKBJI6UQKS4wswhK",
+  "sort": 10400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "8AoLmwhjbMVs8nUu",
+  "_key": "!items!8AoLmwhjbMVs8nUu",
+  "name": "Deceitful",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You get a +2 bonus on all Bluff and Disguise checks. If you have 10 or more ranks in one of these skills, the bonus increases to +4 for that skill.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CKBJI6UQKS4wswhK",
+  "sort": 10500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "mAZRbTRruRaDZbY1",
+  "_key": "!items!mAZRbTRruRaDZbY1",
+  "name": "Deft Hands",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You get a +2 bonus on all Disable Device and Sleight of Hand checks. If you have 10 or more ranks in one of these skills, the bonus increases to +4 for that skill.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CKBJI6UQKS4wswhK",
+  "sort": 10600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "nkjEoMgsLi5ZqT4d",
+  "_key": "!items!nkjEoMgsLi5ZqT4d",
+  "name": "Magical Aptitude",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You get a +2 bonus on all Thaumatology and Utilize Hypertech checks. If you have 10 or more ranks in one of these skills, the bonus increases to +4 for that skill.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CKBJI6UQKS4wswhK",
+  "sort": 10700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "2I3wpIb4vJBM1xNs",
+  "_key": "!items!2I3wpIb4vJBM1xNs",
+  "name": "Netrunner",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You get a +2 bonus on all Computer Use and Knowledge (engineering) checks. If you have 10 or more ranks in one of these skills, the bonus increases to +4 for that skill.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CKBJI6UQKS4wswhK",
+  "sort": 10800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "2poXCKFQ91xkc1Jd",
+  "_key": "!items!2poXCKFQ91xkc1Jd",
+  "name": "Persuasive",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You get a +2 bonus on all Diplomacy and Intimidate checks. If you have 10 or more ranks in one of these skills, the bonus increases to +4 for that skill.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CKBJI6UQKS4wswhK",
+  "sort": 10900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "68d92WYxZ4I0wh32",
+  "_key": "!items!68d92WYxZ4I0wh32",
+  "name": "Self-Sufficient",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You get a +2 bonus on all Heal and Survival checks. If you have 10 or more ranks in one of these skills, the bonus increases to +4 for that skill.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CKBJI6UQKS4wswhK",
+  "sort": 11000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "q4g3DmFPMoPhtRbE",
+  "_key": "!items!q4g3DmFPMoPhtRbE",
+  "name": "Stealthy",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You get a +2 bonus on all Escape Artist and Stealth checks. If you have 10 or more ranks in one of these skills, the bonus increases to +4 for that skill.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CKBJI6UQKS4wswhK",
+  "sort": 11100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "XoceVP80xGV5HCxN",
+  "_key": "!items!XoceVP80xGV5HCxN",
+  "name": "Nimble Moves",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Whenever you move, you can move through 5 ft. of difficult terrain each round as if it were normal terrain. This lets you take a 5-ft. step into difficult terrain. Rubble, debris and the Vast's broken ground all count.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "Dex 13.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CKBJI6UQKS4wswhK",
+  "sort": 11200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "JqOZe4fk9OP2cr7N",
+  "_key": "!items!JqOZe4fk9OP2cr7N",
+  "name": "Acrobatic Steps",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Whenever you move, you can move through up to 15 ft. of difficult terrain each round as if it were normal terrain. This stacks with Nimble Moves, for 20 ft. in all.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "Dex 15, Nimble Moves.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CKBJI6UQKS4wswhK",
+  "sort": 11300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "OgmSrvz1pM3cFwlf",
+  "_key": "!folders!OgmSrvz1pM3cFwlf",
+  "name": "General: The Barrier, Implants and Radiation",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 1000000,
+  "color": "#f2b043",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "hnpjdO36MfdhRmom",
+  "_key": "!items!hnpjdO36MfdhRmom",
+  "name": "Practiced Reboot",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You have held the switch so many times you can do it with your eyes on the fight. Your Reboot does not provoke attacks of opportunity. It still takes a full-round action and still causes Barrier Strain.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "A Barrier.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "OgmSrvz1pM3cFwlf",
+  "sort": 11500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "IKcu6Cxl5mjhZxkQ",
+  "_key": "!items!IKcu6Cxl5mjhZxkQ",
+  "name": "Implant Tolerance",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Your body takes implants cleanly. You can carry two more major cybernetics than your Charisma modifier before you gain the (Augmented) subtype.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "Con 13.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "OgmSrvz1pM3cFwlf",
+  "sort": 11600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "Bv2em1Q9bJDYD1FA",
+  "_key": "!items!Bv2em1Q9bJDYD1FA",
+  "name": "Rad-Hardened",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a +4 bonus on Fortitude saves against Fallout and other radiation hazards, against Gamma's penetrating dose, and against Radiation Sickness that another creature causes. It does not help against your own Radiation Sickness when you cast, and it does not stack with the Rad Tolerance trait.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "General",
+   "prerequisites": "Con 13.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "OgmSrvz1pM3cFwlf",
+  "sort": 11700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "HxNDjeZOzsC1lp2l",
+  "_key": "!folders!HxNDjeZOzsC1lp2l",
+  "name": "Casting: Gaining Magic",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 1100000,
+  "color": "#f474c9",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "Veah7zsXhV17lZk0",
+  "_key": "!items!Veah7zsXhV17lZk0",
+  "name": "Basic Magical Training",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Choose a magic type and one sphere of that type, or a Shared sphere. You gain that sphere's base abilities, your caster level with it is 1, and you have 1 spell point. Your casting ability modifier is your highest mental ability modifier.</p><p>You need a way in, which the GM approves: a rig or an interface for Weaving, a mutation or an enhancement for Radiation. You take your magic type's defining drawback, Network Dependent or Radiation Sickness, for your abilities.</p><p>If you later gain a casting tradition, this feat becomes Extra Magic Talent.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "No casting tradition.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "HxNDjeZOzsC1lp2l",
+  "sort": 11900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "LwoUVbW2ixS2Qk9l",
+  "_key": "!items!LwoUVbW2ixS2Qk9l",
+  "name": "Advanced Magical Training",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Your Ranks in classes without casting count as a low caster's for your caster level: half of them (minimum 1). If you have no casting class, your spell points equal your casting ability modifier (minimum 1). With the GM's permission, you can take a casting tradition of your magic type.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "Basic Magical Training, or a casting tradition.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "HxNDjeZOzsC1lp2l",
+  "sort": 12000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "eldjFxEMhArgmU77",
+  "_key": "!items!eldjFxEMhArgmU77",
+  "name": "Extra Magic Talent",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain a magic talent: a new sphere of your magic type or a Shared sphere, or a talent from a sphere you have. You can take this feat more than once.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "Basic Magical Training, or a casting tradition.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "HxNDjeZOzsC1lp2l",
+  "sort": 12100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "vX1sjKBVHwRQ2PL6",
+  "_key": "!items!vX1sjKBVHwRQ2PL6",
+  "name": "Extra Spell Points",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You gain 2 spell points. You can take this feat more than once.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "Spell points.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "HxNDjeZOzsC1lp2l",
+  "sort": 12200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "IjEoQlx4LAcV5j2W",
+  "_key": "!items!IjEoQlx4LAcV5j2W",
+  "name": "Cantrips",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You can produce small effects of your magic type as a standard action, at close range, lasting no more than 1 hour. A Weaver can flick a spark for 1d3 electricity damage as a ranged touch attack, tidy or tint a cubic foot of material, nudge an object of 1 lb. or less 10 ft. a round, or open or close an unlocked door or container. A Radiation Mage can scorch for 1d3 fire damage as a ranged touch attack, warm or chill 1 lb. of material, or make an object glow as a candle. The GM decides what else counts.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "Basic Magical Training, or a casting tradition.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "HxNDjeZOzsC1lp2l",
+  "sort": 12300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "8gyRegIxGB4APcGL",
+  "_key": "!items!8gyRegIxGB4APcGL",
+  "name": "Crossover Sphere",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Choose one sphere of the other magic type, such as Regenesis for a SIN Weaver or Scan for a Radiation Mage. This feat does not grant the sphere: it unlocks it, so you can spend a magic talent to gain it, and more to gain its talents.</p><p>Its abilities stay their own magic type: they follow that type's rules for healing, targets, countering and zones. When you use them, you are subject to that type's defining drawback as well as your own: Network Dependent for a Weaving sphere, Radiation Sickness for a Radiation sphere.</p><p>You can take this feat more than once, for a new sphere each time.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "A casting tradition, 1 rank in Knowledge (weaving) or Knowledge (radiation), for the other magic type.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "HxNDjeZOzsC1lp2l",
+  "sort": 12400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "sbqMMwjyAEwMRfHP",
+  "_key": "!folders!sbqMMwjyAEwMRfHP",
+  "name": "Casting: Casting Under Fire",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 1200000,
+  "color": "#f474c9",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "gtIqEJaZn0BETKsM",
+  "_key": "!items!gtIqEJaZn0BETKsM",
+  "name": "Combat Casting",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You get a +4 bonus on concentration checks to use a sphere ability defensively or while grappled.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "sbqMMwjyAEwMRfHP",
+  "sort": 12600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "8DxKbAvRyihBfwux",
+  "_key": "!items!8DxKbAvRyihBfwux",
+  "name": "Armored Casting",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You add the armor bonus of armor you are proficient with, not counting enhancement bonuses or natural armor, to concentration checks to use a sphere ability defensively or while grappled.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "Armor Proficiency, Light.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "sbqMMwjyAEwMRfHP",
+  "sort": 12700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "FojZCfzBauluuclt",
+  "_key": "!items!FojZCfzBauluuclt",
+  "name": "Sphere Focus",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Choose a sphere you have. The save DCs of its abilities increase by 1. You can take this feat more than once, for a new sphere each time.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "A casting tradition.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "sbqMMwjyAEwMRfHP",
+  "sort": 12800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "DkcCT6Q6TEBlW2WO",
+  "_key": "!items!DkcCT6Q6TEBlW2WO",
+  "name": "Spell Penetration",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You get a +2 bonus on caster level checks to overcome a creature's spell resistance with your sphere abilities.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "A casting tradition.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "sbqMMwjyAEwMRfHP",
+  "sort": 12900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "2qauyVsDMM0N7EJy",
+  "_key": "!items!2qauyVsDMM0N7EJy",
+  "name": "Greater Spell Penetration",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You get a further +2 bonus on caster level checks to overcome a creature's spell resistance with your sphere abilities. It stacks with Spell Penetration.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "Spell Penetration.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "sbqMMwjyAEwMRfHP",
+  "sort": 13000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "wsWmGUHxgOiZal6q",
+  "_key": "!items!wsWmGUHxgOiZal6q",
+  "name": "Mystic Assault",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you make a full attack, you can spend 1 spell point to replace your first attack with a sphere ability that takes a standard action and an attack roll, paying its normal costs.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "A casting tradition, base attack bonus +6.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "sbqMMwjyAEwMRfHP",
+  "sort": 13100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "gbrM5HpxwX39uPi9",
+  "_key": "!items!gbrM5HpxwX39uPi9",
+  "name": "Improved Mystic Assault",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You no longer spend a spell point to use Mystic Assault.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "Mystic Assault.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "sbqMMwjyAEwMRfHP",
+  "sort": 13200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "lb4Zh9qhwQNgtluf",
+  "_key": "!items!lb4Zh9qhwQNgtluf",
+  "name": "Circle Casting",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You can help another caster with this feat who shares your magic type. As a standard action each round, while within 30 ft. of them, you raise their caster level and let them spend your spell points. One helper gives +1 caster level, three give +2, six give +3, ten give +4 and fifteen give +5, the maximum.</p><p>Weavers call it running in parallel; Radiation Mages, going critical together.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "A casting tradition, caster level 10th.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "sbqMMwjyAEwMRfHP",
+  "sort": 13300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "fKo60Oj0pN6YeyDf",
+  "_key": "!folders!fKo60Oj0pN6YeyDf",
+  "name": "Casting: Champion Feats: Weapon and Spell",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 1300000,
+  "color": "#f474c9",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "4MudWvtBCd1QctwF",
+  "_key": "!items!4MudWvtBCd1QctwF",
+  "name": "Spell Attack",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you use a [strike] talent, its weapon attack counts as an attack action. It is still a standard action, but it works with Vital Strike and with combat talents that change an attack action or trigger on one, such as Riposte's Rupture.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Champion, Combat",
+   "prerequisites": "A casting tradition, a [strike] talent.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "fKo60Oj0pN6YeyDf",
+  "sort": 13500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "nnkedI55DPwJTUno",
+  "_key": "!items!nnkedI55DPwJTUno",
+  "name": "Spell Maneuver",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you use a [strike] talent, you can attempt a combat maneuver in place of its weapon attack, such as a trip, a disarm or a bull rush. If the maneuver succeeds, the target is also affected as if the weapon attack had hit, though it takes no weapon damage.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Champion, Combat",
+   "prerequisites": "A casting tradition, a [strike] talent.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "fKo60Oj0pN6YeyDf",
+  "sort": 13600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "Cr7UeWKlAJSDg7Gl",
+  "_key": "!items!Cr7UeWKlAJSDg7Gl",
+  "name": "Sweeping Payload",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you use Spell Attack with a melee weapon and take Mow Through's penalty, you can spend 1 more spell point, or take a full-round action in place of the standard action. If you do, the [strike] talent's effect applies to every creature you hit with that attack and with Mow Through's extra attacks, up to 2 + 1 per 2 caster levels. You pay its other costs only once.</p><p>If the effect needs concentration, concentrating on all of its targets counts as concentrating on one effect.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Champion, Combat",
+   "prerequisites": "Spell Attack, Rampage sphere (Mow Through), a [strike] talent.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "fKo60Oj0pN6YeyDf",
+  "sort": 13700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "tBkako8C3OYsjxjp",
+  "_key": "!items!tBkako8C3OYsjxjp",
+  "name": "Off-Hand Casting",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>While you have martial focus, when you use Dual Attack, you can replace your off-hand attack with a sphere ability that takes a standard action and needs an attack roll, such as a [strike] talent or a Ruin blast. Its caster level, not counting enhancement bonuses, cannot be higher than your base attack bonus. It provokes attacks of opportunity as normal.</p><p>If the ability is delivered with a weapon attack, make it with your off-hand weapon, at Dual Attack's penalties. If both attacks hit the same creature, you have double-tapped it.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Champion",
+   "prerequisites": "A casting tradition, Akimbo sphere.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "fKo60Oj0pN6YeyDf",
+  "sort": 13800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "55kYoNEEIOT3iwSj",
+  "_key": "!items!55kYoNEEIOT3iwSj",
+  "name": "Spell Slugger",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When a counter punch you readied is triggered, you can use a sphere ability that takes a standard action in its place. It resolves before the action that triggered it, and it cannot carry a (counter) talent. You can do this once per round.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Champion",
+   "prerequisites": "A casting tradition, Hand-to-Hand sphere (Counter package).",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "fKo60Oj0pN6YeyDf",
+  "sort": 13900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "wE0AsrXdqBTvE4Ff",
+  "_key": "!items!wE0AsrXdqBTvE4Ff",
+  "name": "Disciplined Casting",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>While you have martial focus, delivering a sphere ability through an unarmed strike or an unarmed melee touch attack does not provoke attacks of opportunity.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Champion, Combat",
+   "prerequisites": "A casting tradition, Hand-to-Hand sphere.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "fKo60Oj0pN6YeyDf",
+  "sort": 14000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "kGCK0xHpJ7fSr0oU",
+  "_key": "!items!kGCK0xHpJ7fSr0oU",
+  "name": "Grappling Caster",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>While you control a grapple, you do not need a concentration check to use a sphere ability, and using one does not provoke an attack of opportunity from the creature you are grappling.</p><p>While you are grappled and do not control the grapple, you can use your CMB in place of your caster level on concentration checks.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Champion, Combat",
+   "prerequisites": "A casting tradition, Improved Grapple.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "fKo60Oj0pN6YeyDf",
+  "sort": 14100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "fQKXLZVx9E1WizN4",
+  "_key": "!items!fQKXLZVx9E1WizN4",
+  "name": "Mobile Caster",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you use Hit and Run, you can use a sphere ability that takes a standard action in place of its attack. You can move both before and after the ability, but you must move at least 10 ft. before it, and your total movement cannot exceed your speed. The ability's target does not get attacks of opportunity from your movement.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Champion",
+   "prerequisites": "A casting tradition, Freerun sphere (Hit and Run).",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "fKo60Oj0pN6YeyDf",
+  "sort": 14200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "INvhbONqancAnf5m",
+  "_key": "!items!INvhbONqancAnf5m",
+  "name": "Mystic Focus",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you use a sphere ability that takes a standard action, you can spend 1 spell point as a swift action to regain martial focus.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Champion",
+   "prerequisites": "A casting tradition, the ability to gain martial focus.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "fKo60Oj0pN6YeyDf",
+  "sort": 14300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "Ptc0edXrHUPryOzW",
+  "_key": "!items!Ptc0edXrHUPryOzW",
+  "name": "Life Taker",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you drop a creature with a weapon attack (you kill it, knock it unconscious or leave it wounded), your caster level increases by 2 for 1 round. The creature's CR must be at least half your caster level.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Champion",
+   "prerequisites": "A casting tradition.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "fKo60Oj0pN6YeyDf",
+  "sort": 14400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "q119uUf9qtTKn6Zt",
+  "_key": "!items!q119uUf9qtTKn6Zt",
+  "name": "Aegis Casting",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You add the shield bonus to AC of a shield you are wielding and are proficient with, such as an aegis, not counting enhancement bonuses, to concentration checks to use a sphere ability defensively. You count as having Combat Casting for prerequisites.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Champion",
+   "prerequisites": "A casting tradition, proficiency with a shield.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "fKo60Oj0pN6YeyDf",
+  "sort": 14500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "E841JPqMiTMoSDqh",
+  "_key": "!folders!E841JPqMiTMoSDqh",
+  "name": "Casting: Champion Feats: Sphere Pairings",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 1400000,
+  "color": "#f474c9",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "8hN4qET8Vz1rX5bC",
+  "_key": "!items!8hN4qET8Vz1rX5bC",
+  "name": "Bloodmonger",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>A creature that has had your Rupture within the last minute takes a −1 penalty on saves against your sphere abilities.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Champion",
+   "prerequisites": "A casting tradition, Riposte sphere (Rupturing Strike package).",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "E841JPqMiTMoSDqh",
+  "sort": 14700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "KOHn73G7cYcB7AoX",
+  "_key": "!items!KOHn73G7cYcB7AoX",
+  "name": "Buffeting Blast",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>A creature that you hit with a Ruin blast, or that fails its save against one, is battered until the end of your next turn.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Champion",
+   "prerequisites": "Ruin sphere, the ability to gain martial focus.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "E841JPqMiTMoSDqh",
+  "sort": 14800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "kBLlqMQE90adJUTv",
+  "_key": "!items!kBLlqMQE90adJUTv",
+  "name": "Lattice Aegis",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>While you wear one of your Lattice shells, you can shape a lattice aegis on an empty hand as a move action. It counts as a Small Aegis you are proficient with, or a Large Aegis from caster level 10th, for Bulwark and for shield bashes. It has an enhancement bonus on attack and damage rolls equal to the shell's deflection bonus.</p><p>Using that hand for anything else dismisses the aegis until your next turn. It has hardness 5 + your caster level and 10 + twice your caster level hit points. If it is broken, it fails for 1d4 rounds; if it is destroyed, it fails for 1 hour.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Champion",
+   "prerequisites": "Bulwark sphere, Lattice sphere.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "E841JPqMiTMoSDqh",
+  "sort": 14900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "D64t9YuD23fgYbED",
+  "_key": "!items!D64t9YuD23fgYbED",
+  "name": "Opening Salvo",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When a sphere ability of yours deals damage to a creature, or a hostile creature fails its save against one that takes a standard action or longer, it counts as an attack for Coordinated Attack. If it dealt damage, it counts as a hit.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Champion",
+   "prerequisites": "A casting tradition, Wrangler sphere (Coordinated Attack).",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "E841JPqMiTMoSDqh",
+  "sort": 15000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "ZiwRKCtUfAUkBKT2",
+  "_key": "!items!ZiwRKCtUfAUkBKT2",
+  "name": "Deployment Orders",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you bring out a companion as a standard action, with Compile DAEMON or Progeny Creature, you can issue an order as part of the same action, as long as the companion is among the allies it affects.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Champion",
+   "prerequisites": "Command sphere, Daemonology or Progeny sphere.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "E841JPqMiTMoSDqh",
+  "sort": 15100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "flR8Ziu44g5JfX96",
+  "_key": "!items!flR8Ziu44g5JfX96",
+  "name": "Spell Charge",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you set a charge, you can load it with a sphere ability that targets a creature or has an area. Setting it takes the longer of the two actions. You choose whether the charge also blasts.</p><p>When the charge goes off, the ability targets the creature that set it off, or the creature nearest the charge if none did. An area ability centers on the charge. You spend the ability's spell points and make all of its choices when you set the charge. The points are lost if the charge goes inert, and you cannot concentrate on the ability.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Champion",
+   "prerequisites": "A casting tradition, Demolitions sphere.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "E841JPqMiTMoSDqh",
+  "sort": 15200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "htt3JR6E9poHNAI2",
+  "_key": "!items!htt3JR6E9poHNAI2",
+  "name": "Heavy-Handed Force",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Once per round, as a move action, you can Drive a creature within your swarm's range with the swarm, without moving yourself. Make a ranged touch attack, using your casting ability modifier in place of Dexterity on the attack roll and in place of Strength on the damage roll.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Champion, Combat",
+   "prerequisites": "Juggernaut sphere, Swarm sphere.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "E841JPqMiTMoSDqh",
+  "sort": 15300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "6w9KqjK5WGSiOa3Y",
+  "_key": "!items!6w9KqjK5WGSiOa3Y",
+  "name": "Kinetic Disarmer",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you disarm a creature, you can spend 1 spell point as an immediate action to catch the dropped item in your swarm, as if you had used Swarm on it.</p><p>While you have martial focus, when a creature disarms you and the item lands within your swarm's range, you can spend an immediate action to pull it back into your hand.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Champion, Combat",
+   "prerequisites": "Riposte sphere, Swarm sphere.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "E841JPqMiTMoSDqh",
+  "sort": 15400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "7ymJE5mgNGlMo7dq",
+  "_key": "!folders!7ymJE5mgNGlMo7dq",
+  "name": "Casting: Countering Magic",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 1500000,
+  "color": "#f474c9",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "CxdmYUKVLfskbadc",
+  "_key": "!items!CxdmYUKVLfskbadc",
+  "name": "Counterspell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>As a standard action, you can spend 1 spell point to dispel a sphere effect on a creature, object or place within medium range. You can target an effect you have identified; otherwise you target the one with the highest caster level. Alternatively, you can ready an action to counter another creature's sphere ability as it is used.</p><p>Make a magic skill check against the effect's or the caster's magic skill defense. On a success, the effect ends. A Hypertech item is suppressed for 1d4 rounds instead. Relics are unaffected.</p><p>Against the other magic type, the cross-magic penalty and backlash from Magic Traditions apply.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "A casting tradition, magic skill bonus +5.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "7ymJE5mgNGlMo7dq",
+  "sort": 15600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "5tguKfMJwD48CC6E",
+  "_key": "!items!5tguKfMJwD48CC6E",
+  "name": "Improved Counterspell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you use Counterspell, you can spend 1 more spell point to target one more effect on the target per 5 caster levels, or to target every effect in a 20-ft. burst, with one magic skill check against each. Objects in the area are affected; Hypertech items are not. A DAEMON or Progeny creature that a sphere ability created is dismissed if your check beats its creator's magic skill defense.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "Counterspell, magic skill bonus +10.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "7ymJE5mgNGlMo7dq",
+  "sort": 15700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "ovRBkhAh8oZ5Yz6M",
+  "_key": "!items!ovRBkhAh8oZ5Yz6M",
+  "name": "Greater Counterspell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you use Counterspell, you can spend 2 more spell points to target every sphere effect in a 40-ft. burst, Hypertech items included, which are suppressed for 1 minute per caster level. Or you can spend 2 more spell points to target one Hypertech item with a +5 bonus on the check: on a success, the item is destroyed. Relics are never destroyed this way.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "Improved Counterspell, magic skill bonus +15.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "7ymJE5mgNGlMo7dq",
+  "sort": 15800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "6UB4iOufBD6hlMi2",
+  "_key": "!items!6UB4iOufBD6hlMi2",
+  "name": "Counterspell Mastery",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You can spend 1 more spell point to use Counterspell as an immediate action, against an ability as it is used. You also gain a +2 bonus on magic skill checks with Counterspell.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "Counterspell, magic skill bonus +7.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "7ymJE5mgNGlMo7dq",
+  "sort": 15900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "4zFsXIIwUHxRaqPi",
+  "_key": "!items!4zFsXIIwUHxRaqPi",
+  "name": "Counterspelling Strike",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you hit a creature with a weapon attack, you can spend 1 spell point as an immediate action to use Counterspell against one effect on it.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "Counterspell.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "7ymJE5mgNGlMo7dq",
+  "sort": 16000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "mr4mozY5uYaUmsmK",
+  "_key": "!items!mr4mozY5uYaUmsmK",
+  "name": "Harmonic Counter",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You do not take the cross-magic penalty when you counter, dispel or suppress an effect of the other magic type, with Counterspell feats or with a sphere ability. The other caster still suffers backlash.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "Counterspell.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "7ymJE5mgNGlMo7dq",
+  "sort": 16100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "m7F7seqlxA9xFt8u",
+  "_key": "!items!m7F7seqlxA9xFt8u",
+  "name": "Spellthief",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you counter an effect that targets a creature or an object, you can reassign its targets instead of ending it, within its usual limits. If it needs concentration, you take that over, and its caster cannot end it early.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "Counterspell.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "7ymJE5mgNGlMo7dq",
+  "sort": 16200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "2WUI6Fn51dDHo19v",
+  "_key": "!folders!2WUI6Fn51dDHo19v",
+  "name": "Casting: Weaving Feats",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 1600000,
+  "color": "#f474c9",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "GzmRpzJwBiUePjRZ",
+  "_key": "!items!GzmRpzJwBiUePjRZ",
+  "name": "Signal Boost",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you use a sphere ability, you can spend 1 more spell point to treat the network as one step better for it: Dead counts as Corroded, and Corroded as Saturated. It stacks with a Link node.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Weaving",
+   "prerequisites": "Network Dependent.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2WUI6Fn51dDHo19v",
+  "sort": 16400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "4j81UyYRBy3XgmQX",
+  "_key": "!items!4j81UyYRBy3XgmQX",
+  "name": "Offline Cache",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You carry enough code in your own SINs to work without the world's. In a Dead zone, your abilities with close range still work, at close range, instead of only personal and touch ones.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Weaving",
+   "prerequisites": "Network Dependent, caster level 5th.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "2WUI6Fn51dDHo19v",
+  "sort": 16500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "v2tIkx9PAMGQ1MGB",
+  "_key": "!folders!v2tIkx9PAMGQ1MGB",
+  "name": "Casting: Radiation Feats",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 1700000,
+  "color": "#f474c9",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "W6Z5uVjv4anUZeJw",
+  "_key": "!items!W6Z5uVjv4anUZeJw",
+  "name": "Controlled Exposure",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You have learned to take your own dose. You gain a +4 bonus on Fortitude saves against Radiation Sickness when you spend spell points.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Radiation",
+   "prerequisites": "Radiation Sickness.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "v2tIkx9PAMGQ1MGB",
+  "sort": 16700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "8F8sfzajgXyaPsfy",
+  "_key": "!items!8F8sfzajgXyaPsfy",
+  "name": "Hot Zone Attunement",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Your Hot Zone bonus to caster level starts sooner: +1 in Fallout of severity 2 or higher, and +2 at severity 5 or higher.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting, Radiation",
+   "prerequisites": "Radiation Sickness.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "v2tIkx9PAMGQ1MGB",
+  "sort": 16800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "F2dNmlZXgpxoSXp4",
+  "_key": "!folders!F2dNmlZXgpxoSXp4",
+  "name": "Casting: Multiple Traditions",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 1800000,
+  "color": "#f474c9",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "vG4IZM0cQECfHFla",
+  "_key": "!items!vG4IZM0cQECfHFla",
+  "name": "Crossover Casting",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Choose two spheres or magic talents you have through one of your traditions. You can use them with your other tradition as well, with its caster level, spell points, drawbacks and boons. An ability keeps its own magic type, and that type's defining drawback, whichever tradition you use it with.</p><p>You can take this feat more than once, choosing two new spheres or talents each time.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "Two casting traditions, one of each magic type.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "F2dNmlZXgpxoSXp4",
+  "sort": 17000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "fzDWkDWUgvwSgL8t",
+  "_key": "!items!fzDWkDWUgvwSgL8t",
+  "name": "Flexible Energies",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You can spend spell points from one tradition on the abilities of another. Each time you do, spend 1 more spell point.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "Two casting traditions, caster level 1st.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "F2dNmlZXgpxoSXp4",
+  "sort": 17100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "9tw61JH6KkgdeLj5",
+  "_key": "!items!9tw61JH6KkgdeLj5",
+  "name": "Fluid Energies",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You no longer spend the extra spell point for Flexible Energies.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Casting",
+   "prerequisites": "Flexible Energies.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "F2dNmlZXgpxoSXp4",
+  "sort": 17200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "CTqINMbx9fJVOhBY",
+  "_key": "!folders!CTqINMbx9fJVOhBY",
+  "name": "Metamagic: Shaping Feats",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 1900000,
+  "color": "#f474c9",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "ZOwDku9liw4QQVXO",
+  "_key": "!items!ZOwDku9liw4QQVXO",
+  "name": "Empower Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>All variable numeric effects of an empowered ability increase by half: damage, healing, number of targets and the like. Saving throws and opposed rolls are not affected, nor are abilities without random variables.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +2 SP",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CTqINMbx9fJVOhBY",
+  "sort": 17400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "mc9guJ31Nk4jlUjs",
+  "_key": "!items!mc9guJ31Nk4jlUjs",
+  "name": "Maximize Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>All variable numeric effects of the ability are maximized. Saving throws and opposed rolls are not affected, nor are abilities without random variables. An empowered and maximized ability gains the maximum result plus half the normally rolled result.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +3 SP",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CTqINMbx9fJVOhBY",
+  "sort": 17500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "3mPqXIuDnJLfPrw0",
+  "_key": "!items!3mPqXIuDnJLfPrw0",
+  "name": "Extend Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>The ability lasts twice as long as normal. An ability with a duration of concentration, instantaneous or permanent is not affected.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +1 SP",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CTqINMbx9fJVOhBY",
+  "sort": 17600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "p89DKK0DMiB1WZ8h",
+  "_key": "!items!p89DKK0DMiB1WZ8h",
+  "name": "Quicken Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Instead of adding a step, Quicken Spell makes the ability's casting time two steps shorter, to a minimum of a swift action. You cannot apply it more than once to the same ability, and you can use only one quickened ability per round.</p><p>Other metamagic feats on the same ability still add their steps.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +4 SP",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CTqINMbx9fJVOhBY",
+  "sort": 17700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "UDNJhwHj5RbH5lmR",
+  "_key": "!items!UDNJhwHj5RbH5lmR",
+  "name": "Reach Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>The ability's range increases by one category: touch to close, close to medium, medium to long. You can apply this feat more than once to the same ability, paying each time. It is a Weaver's answer to a Corroded network, which shortens range one step.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +2 SP",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CTqINMbx9fJVOhBY",
+  "sort": 17800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "SzibIkHeywyORBFY",
+  "_key": "!items!SzibIkHeywyORBFY",
+  "name": "Enlarging Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>An ability with close, medium or long range has its range doubled.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +1 SP",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CTqINMbx9fJVOhBY",
+  "sort": 17900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "W71aywAoGh2EU3vC",
+  "_key": "!items!W71aywAoGh2EU3vC",
+  "name": "Widen Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>An ability with a burst, emanation or spread has its area doubled in every dimension. Lines, cones and other shapes are not affected.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +3 SP",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CTqINMbx9fJVOhBY",
+  "sort": 18000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "ofsWk82trPxtBv5X",
+  "_key": "!items!ofsWk82trPxtBv5X",
+  "name": "Selective Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you use an ability with an instantaneous area effect, choose a number of creatures in the area up to your casting ability modifier. They are not affected.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +1 SP",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CTqINMbx9fJVOhBY",
+  "sort": 18100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "ril5dLauY59iph4P",
+  "_key": "!items!ril5dLauY59iph4P",
+  "name": "Focusing Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you use an ability that affects more than one creature, choose one of them. Its save DC against the ability increases by 2.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +1 SP",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CTqINMbx9fJVOhBY",
+  "sort": 18200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "Kk6IH4f4mr97dgwb",
+  "_key": "!items!Kk6IH4f4mr97dgwb",
+  "name": "Persistent Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Whenever a creature succeeds on a saving throw against the ability, it must make the save again. If it fails the second save, it suffers the full effect, as if it had failed the first.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +2 SP",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CTqINMbx9fJVOhBY",
+  "sort": 18300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "s0nzjSJTBjieJulT",
+  "_key": "!items!s0nzjSJTBjieJulT",
+  "name": "Tenacious Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>The ability's magic skill defense against countering and dispelling increases by 2. If it is dispelled anyway, it keeps working for 1d4 rounds. It is the Auditor's least favorite feat.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +1 SP",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CTqINMbx9fJVOhBY",
+  "sort": 18400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "tQ8LPomVlOq4L3aa",
+  "_key": "!items!tQ8LPomVlOq4L3aa",
+  "name": "Bouncing Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When an ability that targets one creature has no effect on it, because the creature saved against an ability that a save negates or because it is immune, you can redirect the ability as a swift action to another creature within its range that it could affect.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +1 SP",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CTqINMbx9fJVOhBY",
+  "sort": 18500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "EJneoeqjecFDMlIs",
+  "_key": "!items!EJneoeqjecFDMlIs",
+  "name": "Delayed Magic",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When you use the ability, choose a delay of 1 to 5 rounds. It takes effect at the start of your turn after that delay, from the point of origin and on the targets you chose, which can no longer be changed.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +1 SP",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CTqINMbx9fJVOhBY",
+  "sort": 18600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "sbVNicuds402Lhk5",
+  "_key": "!items!sbVNicuds402Lhk5",
+  "name": "Lingering Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>An ability with an instantaneous area effect lingers until the start of your next turn. Creatures caught in it when you used it are not affected again, but any creature that enters the area or ends its turn there suffers its effect. If it has a visible form, such as fire or a nanite cloud, it gives concealment.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +1 SP",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CTqINMbx9fJVOhBY",
+  "sort": 18700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "X4swxQI2P1a5Jvkd",
+  "_key": "!items!X4swxQI2P1a5Jvkd",
+  "name": "Silent Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You can use the ability without speaking, so Verbal Casting does not apply to it.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +1 SP",
+   "prerequisites": "Verbal Casting.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CTqINMbx9fJVOhBY",
+  "sort": 18800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "k9QAXLZOGVTKvX8t",
+  "_key": "!items!k9QAXLZOGVTKvX8t",
+  "name": "Still Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You can use the ability without gestures, so Somatic Casting does not apply to it, and it has no spell failure.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +1 SP",
+   "prerequisites": "Somatic Casting.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CTqINMbx9fJVOhBY",
+  "sort": 18900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "CahwuB1RdFZC8RPq",
+  "_key": "!items!CahwuB1RdFZC8RPq",
+  "name": "Merciful Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>The ability deals nonlethal damage instead of lethal damage, of the same type. Nonlethal damage strikes only BP and VP, so it can put someone down without killing them. The P.D.'s casters use little else.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +0 SP",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "CTqINMbx9fJVOhBY",
+  "sort": 19000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "oRTWZvTt4NiXhfMz",
+  "_key": "!folders!oRTWZvTt4NiXhfMz",
+  "name": "Metamagic: Rider Feats",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 2000000,
+  "color": "#f474c9",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "XZOVVYLFZGZCHyQD",
+  "_key": "!items!XZOVVYLFZGZCHyQD",
+  "name": "Burning Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Each creature that takes fire or acid damage from the ability, Thermal and Corrosion included, takes damage of the same type equal to your caster level at the start of your next turn.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +2 SP",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "oRTWZvTt4NiXhfMz",
+  "sort": 19200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "Y1bT5PC1MxOKwj26",
+  "_key": "!items!Y1bT5PC1MxOKwj26",
+  "name": "Dazing Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Each creature that takes damage from the ability is dazed for rounds equal to half your caster level (minimum 1). If the ability allows a save, a successful save also negates the daze; if it does not, the creature can make a Will save against your ability DC to negate it.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +3 SP",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "oRTWZvTt4NiXhfMz",
+  "sort": 19300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "XqL5AX9KuqLXuE7X",
+  "_key": "!items!XqL5AX9KuqLXuE7X",
+  "name": "Disruptive Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>For 1 round, each creature affected by the ability must make a concentration check to use a sphere ability, with a DC equal to your ability's save DC + half the caster level of the ability it is using.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +1 SP",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "oRTWZvTt4NiXhfMz",
+  "sort": 19400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "SplwsMsumw4B3r31",
+  "_key": "!items!SplwsMsumw4B3r31",
+  "name": "Fearsome Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Each creature that takes damage from the ability is shaken for rounds equal to half your caster level (minimum 1). This is a fear effect, and it never makes a creature frightened.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +2 SP",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "oRTWZvTt4NiXhfMz",
+  "sort": 19500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "DHTmjzcK0e3yMPKt",
+  "_key": "!items!DHTmjzcK0e3yMPKt",
+  "name": "Flaring Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Each creature that takes electricity or fire damage from the ability, Arc and Thermal included, or is affected by its light, must make a Fortitude save or be dazzled for rounds equal to half your caster level (minimum 1).</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +1 SP",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "oRTWZvTt4NiXhfMz",
+  "sort": 19600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "yVEsJWjHz6kDtvfD",
+  "_key": "!items!yVEsJWjHz6kDtvfD",
+  "name": "Sickening Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Each creature that takes damage from the ability is sickened for rounds equal to half your caster level (minimum 1), unless it succeeds on a Fortitude save. This is not Radiation Sickness, though Radiation Mages favor it.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +2 SP",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "oRTWZvTt4NiXhfMz",
+  "sort": 19700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "HjZXwLuBGisFI2PN",
+  "_key": "!items!HjZXwLuBGisFI2PN",
+  "name": "Toppling Spell",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>When the ability deals bludgeoning, force or Kinetic damage to a creature, or moves it, you can make a trip check against it, using your caster level + your casting ability modifier in place of your CMB. This check does not provoke attacks of opportunity.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Metamagic, +1 SP",
+   "prerequisites": "",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "oRTWZvTt4NiXhfMz",
+  "sort": 19800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "FA2DSiV8WrqnLgD0",
+  "_key": "!folders!FA2DSiV8WrqnLgD0",
+  "name": "Hypertech: Crafting Hypertech",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 2100000,
+  "color": "#45d0b3",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "psRCrsevdzTFcpmv",
+  "_key": "!items!psRCrsevdzTFcpmv",
+  "name": "Craft Consumables",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You can make Injectors and canisters, and Code Chips or Isotope Capsules for your own magic type.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Item creation feat",
+   "prerequisites": "Caster level 1st.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "FA2DSiV8WrqnLgD0",
+  "sort": 20000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "rxJRFy8Plg63QN5w",
+  "_key": "!items!rxJRFy8Plg63QN5w",
+  "name": "Craft Gear",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You can make Constant Gear and Foci.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Item creation feat",
+   "prerequisites": "Caster level 3rd.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "FA2DSiV8WrqnLgD0",
+  "sort": 20100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "0K9CK8LpqRjAdlku",
+  "_key": "!items!0K9CK8LpqRjAdlku",
+  "name": "Craft Devices",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You can make Activated Gear and Charged Devices.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Item creation feat",
+   "prerequisites": "Caster level 5th.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "FA2DSiV8WrqnLgD0",
+  "sort": 20200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "5BpNOQ21VnhxH53Z",
+  "_key": "!items!5BpNOQ21VnhxH53Z",
+  "name": "Tune Arms and Armor",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You can make Tuned Arms and Tuned Armor, and fit mods to them.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Item creation feat",
+   "prerequisites": "Caster level 5th, 3 ranks in Craft (mechanical).",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "FA2DSiV8WrqnLgD0",
+  "sort": 20300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "oVPyu04e2fu2KGKa",
+  "_key": "!items!oVPyu04e2fu2KGKa",
+  "name": "Craft Cybernetics",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>You can craft cybernetics and install them, without a clinic.</p><p><strong>Crafting.</strong> The check is Craft (mechanical) instead of Thaumatology, and your ranks in Craft (mechanical) serve as your caster level. A cybernetic that produces a sphere effect still needs that sphere: yours, a partner's, or +5 to the DC.</p><p><strong>Installing.</strong> You can install and remove cybernetics without a clinic. The surgery, its Heal checks and its risks are on Cybernetics.</p>",
+   "source": "Silicon & Solstice rules",
+   "category": "feat",
+   "tags": "Item creation feat",
+   "prerequisites": "Engineering sphere, 3 ranks in Craft (mechanical), 3 ranks in Heal.",
+   "uses": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "FA2DSiV8WrqnLgD0",
+  "sort": 20400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.5.0",
+   "coreVersion": "13"
+  }
+ }
+]

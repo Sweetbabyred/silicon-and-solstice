@@ -18,6 +18,12 @@ SNS.abilityAbbr = {
 };
 
 /** Mental scores, for casting and practitioner ability pickers. */
+/** Bonus spell points from general drawbacks not spent on boons, by levels in casting classes. */
+SNS.leftoverDrawbacks = {
+  0: "None", 1: "1: +1, +1 per 6 levels", 2: "2: +1, +1 per 3 levels", 3: "3: +1 per odd level",
+  4: "4: +1, +1 per 1.5 levels", 5: "5: +1 per level"
+};
+SNS.drawbackPoints = [() => 0, n => 1 + Math.floor(n / 6), n => 1 + Math.floor(n / 3), n => Math.ceil(n / 2), n => 1 + Math.floor(n / 1.5), n => n];
 SNS.mentalAbilities = { int: "Intelligence", wis: "Wisdom", cha: "Charisma" };
 
 SNS.saves = {
@@ -131,9 +137,9 @@ SNS.hypertechCategories = {
 SNS.slots = {
   none: "Slotless", head: "Head", headband: "Headband", eyes: "Eyes", shoulders: "Shoulders",
   neck: "Neck", chest: "Chest", body: "Body", belt: "Belt", wrists: "Wrists", hands: "Hands",
-  ring: "Ring", feet: "Feet", armor: "Armor", shield: "Shield"
+  ring: "Ring", feet: "Feet", armor: "Armor", shield: "Shield", held: "Held", orbiter: "Orbiter"
 };
-SNS.cyberGrades = { trinket: "Trinket", minor: "Minor implant", major: "Major cybernetic" };
+SNS.cyberGrades = { trinket: "Trinket", minor: "Minor implant", major: "Major cybernetic", chip: "Talent chip" };
 
 /** Pathfinder heavy load by Strength score, 1–29. */
 SNS.heavyLoad = [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 115, 130, 150, 175, 200, 230, 260, 300, 350, 400, 460, 520, 600, 700, 800, 920, 1040, 1200, 1400];

@@ -361,13 +361,16 @@ export class SnSActor extends Actor {
       "system.magic.sp.value": sys.magic.sp.max,
       "system.martial.focus": true
     });
+    const daily = this.items.filter(i => i.type === "hypertech" && i.system.daily && i.system.charges.value < i.system.charges.max);
+    if (daily.length) await this.updateEmbeddedDocuments("Item", daily.map(i => ({ _id: i.id, "system.charges.value": i.system.charges.max })));
     await ChatMessage.implementation.create({
       speaker: this.speaker,
       content: chatCard(`${this.name} ${kind === "day" ? "takes a full day of bed rest" : "rests for the night"}`, { label: "RIN // Rest cycle", tone: "sun",
         notes: [
           `BP and VP full. All burn removed${restored ? ` (+${restored} WP back)` : ""}.`,
           `+${extra} WP from rest. WP ${wpBefore} → ${wp}.`,
-          "Spell points refilled; martial focus regained."
+          "Spell points refilled; martial focus regained.",
+          ...(daily.length ? [`Daily uses back: ${daily.map(i => i.name).join(", ")}.`] : [])
         ]
       })
     });
