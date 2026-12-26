@@ -7,6 +7,7 @@
   <div class="form-row"><label>Construct (never Augmented)</label><input type="checkbox" name="system.construct" {{checked system.construct}}><span class="hint">DEVIL</span></div>
 </div>
 <h4>Ability score bonuses</h4>
+<div class="form-row"><label>Bonus to any one score</label><input type="number" name="system.abilityChoice" value="{{system.abilityChoice}}" min="0"><span class="hint">Asks which score when added to a character</span></div>
 <div class="ability-bonuses">
   {{#each abilityList}}
   <label>{{abbr}} <input type="number" name="system.abilityBonus.{{key}}" value="{{value}}"></label>

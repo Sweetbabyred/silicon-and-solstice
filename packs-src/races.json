@@ -1,0 +1,192 @@
+[
+ {
+  "_id": "J5hAkx478hfQyaWC",
+  "_key": "!items!J5hAkx478hfQyaWC",
+  "name": "Human",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+   "description": "<p>Most of the Citadel. The genetic shielding that carried humanity through the nuclear winter is still in every Human, and so is the habit of making do.</p><ul><li><strong>Ability scores:</strong> +2 to any one ability score of your choice.</li><li><strong>Languages:</strong> Nu-Seattlese, plus one more of your choice.</li></ul><h3>Potent</h3><p><strong>Citadel-Trained.</strong> You gain a bonus feat at Rank 1. You must meet its prerequisites.</p><p><strong>Adaptable.</strong> Each time you gain a Rank in your favored class, you gain both +1 BP and +1 skill rank, instead of choosing one.</p><h3>Auxiliary</h3><p><strong>Shielded Genome.</strong> You gain a +2 origin bonus on saving throws against Radiation Sickness, Fallout, and effects that would mutate your body, such as Mutation's.</p><p><strong>Survivor's Nerve.</strong> When you make a saving throw against a fear effect, you roll twice and take the better result. A fear effect that works on you lasts 1 round less, to a minimum of 1 round.</p><p><strong>Crowd-Born.</strong> While you are adjacent to at least two allies, you gain a +1 origin bonus on Reflex saves and a +1 dodge bonus to AC. Crowds do not count as difficult terrain for you.</p><h3>Utility</h3><p><strong>Citizen's Know-How.</strong> Choose two skills. You gain a +2 origin bonus on checks with them.</p><p><strong>Generalist.</strong> You gain a +2 origin bonus on checks with skills in which you have no ranks.</p>",
+   "source": "Silicon & Solstice rules",
+   "creatureType": "Humanoid (human)",
+   "size": "medium",
+   "speed": 30,
+   "abilityBonus": {
+    "str": 0,
+    "dex": 0,
+    "con": 0,
+    "int": 0,
+    "wis": 0,
+    "cha": 0
+   },
+   "abilityChoice": 2,
+   "augmented": false,
+   "construct": false,
+   "languages": "Nu-Seattlese, plus one of your choice"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "oYkp8RgUsds9YW9Y",
+  "_key": "!items!oYkp8RgUsds9YW9Y",
+  "name": "Abnormal",
+  "type": "race",
+  "img": "icons/svg/radiation.svg",
+  "system": {
+   "description": "<p>Humans with a mutation in the Radiation Resilience Gene. The fallout changed them, and it cannot touch them now.</p><ul><li><strong>Ability scores:</strong> +2 Constitution, +2 Wisdom.</li><li><strong>Type:</strong> In lore an Abnormal is a Mutated Aberration; in the rules it is a person with WP and BP, and no VP.</li><li><strong>Languages:</strong> Nu-Seattlese, plus Cordillero or one other language of your choice.</li></ul><h3>Potent</h3><p><strong>Resilience Gene.</strong> You are immune to the harmful effects of Fallout and to Radiation Sickness caused by others. Your own casting still causes Radiation Sickness, and radiation that deals damage, such as a Ruin blast, still harms you.</p><p><strong>Unbreakable.</strong> While you are wounded, you are not staggered by your wounds, and you do not need Constitution checks to stay conscious. You still lose 1 WP each time you take a standard or move action.</p><h3>Auxiliary</h3><p><strong>Visible Mutation.</strong> Choose one at Rank 1. Each Degeneration you take grants one more, to a maximum of three. You cannot choose the same one twice. Natural attack damage is for a Medium creature.</p><ul><li><strong>Claws or fangs:</strong> two claws (1d4 each, primary) or a bite (1d6, primary).</li><li><strong>Horns:</strong> a gore (1d6, primary).</li><li><strong>Stinger:</strong> a sting (1d4, primary).</li><li><strong>Pincer:</strong> a pincer (1d6, primary).</li><li><strong>Heavy tail:</strong> a tail slap (1d6, secondary).</li><li><strong>Tentacle:</strong> a tentacle (1d4, secondary), and a +2 origin bonus on combat maneuver checks to grapple.</li><li><strong>Quills:</strong> a creature that grapples you, or hits you with an unarmed strike or natural weapon, takes 1d4 piercing damage, once per round.</li><li><strong>A prehensile tongue, tail or tendril:</strong> it can hold an object, and it retrieves a stowed item as a swift action.</li><li><strong>Vestigial wings:</strong> with a DC 15 Fly check you fall safely, and with a second DC 15 check you glide 5 ft. sideways for every 20 ft. you fall.</li><li><strong>Altered eyes:</strong> darkvision 60 ft.</li><li><strong>Extra eyes:</strong> a +2 origin bonus on Perception checks, and low-light vision.</li><li><strong>Gills:</strong> you breathe water as well as air, and you gain a swim speed of 20 ft.</li><li><strong>Clinging pads:</strong> a climb speed of 20 ft.</li><li><strong>Chameleon skin:</strong> a +4 origin bonus on Stealth checks if you have not moved since the start of your last turn.</li><li><strong>Hardened hide:</strong> a +1 natural armor bonus to AC.</li></ul><p><strong>Inured to Sickness.</strong> You gain a +2 origin bonus on saving throws against poison and disease.</p><p><strong>Winter Blood.</strong> You gain resistance 5 to cold and resistance 5 to fire.</p><h3>Utility</h3><p><strong>Mutant Glow.</strong> As a move action, you make your mutation shed light like a torch. Suppressing or resuming it is a move or swift action.</p><p><strong>Vast-Hardened.</strong> You gain a +4 origin bonus on Constitution checks and Fortitude saves against fatigue, exhaustion and nonlethal damage from forced marches, starvation, thirst and extreme heat or cold.</p><h3>Degenerations</h3><p>At Rank 1, you can take up to two Degenerations. Each one grants you an additional Visible Mutation.</p><ul><li><strong>Constant Glow:</strong> your mutation never stops glowing. You always shed light like a torch and cannot suppress it, and you take a −4 penalty on Stealth checks.</li><li><strong>Disfigured Appearance:</strong> you take a −2 penalty on Bluff and Diplomacy checks.</li><li><strong>Fevered Metabolism:</strong> you need twice as much food and water as others your size, and you take a −4 penalty on checks and saves against starvation and thirst.</li><li><strong>Glass Bones:</strong> when a critical hit deals extra WP to you, it deals 1 more.</li><li><strong>Light-Sensitive:</strong> you are dazzled in bright light: the Vast's sun, the Banded Star's glare, or within the bright radius of a strong light source.</li><li><strong>Running Hot:</strong> anything that senses radiation, such as Radiance's sensing abilities or a dosimeter, notices you within 60 ft., and you cannot hide from it.</li><li><strong>Shallow Breath:</strong> you can hold your breath for half as long as normal, and you take a −2 penalty on saving throws against inhaled poisons, gases and smoke.</li><li><strong>Twisted Gait:</strong> your base speed is reduced by 5 ft.</li></ul>",
+   "source": "Silicon & Solstice rules",
+   "creatureType": "Humanoid (abnormal, human)",
+   "size": "medium",
+   "speed": 30,
+   "abilityBonus": {
+    "str": 0,
+    "dex": 0,
+    "con": 2,
+    "int": 0,
+    "wis": 2,
+    "cha": 0
+   },
+   "abilityChoice": 0,
+   "augmented": false,
+   "construct": false,
+   "languages": "Nu-Seattlese, plus Cordillero or one of your choice"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "yCEaNtEtJjshH3ng",
+  "_key": "!items!yCEaNtEtJjshH3ng",
+  "name": "Beastkin",
+  "type": "race",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+   "description": "<p>Genetically modified humans with an animal's heritage built in: claws, a nose, ears that turn toward trouble. So common now that no one thinks them exceptional.</p><ul><li><strong>Ability scores:</strong> +2 Dexterity, +2 Wisdom.</li><li><strong>Type:</strong> In lore a Beastkin is an Engineered Aberration; in the rules it is a person with WP and BP, and no VP.</li><li><strong>Languages:</strong> Nu-Seattlese, plus one more of your choice.</li></ul><h3>Potent</h3><p><strong>Claws and Fangs.</strong> Choose at Rank 1: two claws or a bite. Your claws are primary natural attacks that deal 1d6 damage each, or your bite is a primary natural attack that deals 1d8 damage, one size larger than normal.</p><p><strong>The Nose Knows.</strong> You gain the scent special quality.</p><h3>Auxiliary</h3><p><strong>Hunting Burst.</strong> Your speeds increase by 10 ft. when you charge, run or withdraw.</p><p><strong>Heritage.</strong> Choose one at Rank 1, by your animal heritage:</p><ul><li><strong>Climber</strong> (felines, primates): a climb speed of 20 ft.</li><li><strong>Swimmer</strong> (otters, seals): a swim speed of 30 ft., a +8 origin bonus on Swim checks, and you hold your breath ten times as long.</li><li><strong>Glider</strong> (bats, flying squirrels): with a DC 15 Fly check you fall safely, and with a second DC 15 check you glide 5 ft. sideways for every 20 ft. you fall.</li><li><strong>Runner</strong> (canines, hoofed heritages): your base speed increases by 5 ft.</li><li><strong>Hide</strong> (bears, pangolins): a +1 natural armor bonus to AC.</li></ul><p><strong>Eyeshine.</strong> You gain darkvision 60 ft.</p><h3>Utility</h3><p><strong>Keen Ears.</strong> You gain a +2 origin bonus on Perception checks, and low-light vision.</p><p><strong>Wild Heart.</strong> You gain a +2 origin bonus on Acrobatics and Survival checks.</p>",
+   "source": "Silicon & Solstice rules",
+   "creatureType": "Humanoid (beastkin)",
+   "size": "medium",
+   "speed": 30,
+   "abilityBonus": {
+    "str": 0,
+    "dex": 2,
+    "con": 0,
+    "int": 0,
+    "wis": 2,
+    "cha": 0
+   },
+   "abilityChoice": 0,
+   "augmented": false,
+   "construct": false,
+   "languages": "Nu-Seattlese, plus one of your choice"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "8Wsj6IDeYAOl3g8J",
+  "_key": "!items!8Wsj6IDeYAOl3g8J",
+  "name": "Numen",
+  "type": "race",
+  "img": "icons/svg/aura.svg",
+  "system": {
+   "description": "<p>A rare offshoot of humanity, born into the Citadel's oldest fortunes: SINs in the blood, advanced augments before they can walk, and a life planned before it began.</p><ul><li><strong>Ability scores:</strong> +2 Intelligence, +2 Charisma.</li><li><strong>Type:</strong> A Numen has the Augmented subtype from birth, so a Weaving effect that can target a construct can reach them through their augments. That includes Augment's Weaving augments and Intrusion.</li><li><strong>Filigree:</strong> at Rank 1, choose whether your filigree carries the network (SIN Weaving) or radiation, and choose its color.</li><li><strong>Languages:</strong> Nu-Seattlese and Archival, taught by family tutors. Most speak High Nu-Seattlese at home.</li></ul><h3>Potent</h3><p><strong>Native Signal.</strong> You gain a +2 origin bonus on saving throws against Weaving and Radiation effects.</p><p><strong>Birthright.</strong> Choose one sphere of your filigree's magic: a Weaving sphere if your filigree carries the network, a Radiation sphere if it carries radiation, or a Shared sphere for either. You gain a +2 origin bonus to your caster level with it, to a maximum of your Hit Dice.</p><p>A Numen with no casting class can take Specialized Training, a bonus feat, in place of this talent.</p><h3>Auxiliary</h3><p><strong>Mended by Either.</strong> Weaving repair, such as Patch's, can restore your WP. Radiation healing and medicine work on you as they do on any living creature.</p><p><strong>Nanite Sense.</strong> You feel the SINs around you move, giving you blindsense 10 ft. In a Corroded zone its range is 5 ft., and in a Dead zone it does not work.</p><p><strong>Grounded.</strong> You gain resistance 5 to electricity and resistance 5 to fire.</p><h3>Utility</h3><p><strong>Filigree Glow.</strong> As a move action, you make your filigree shed light like a torch, in its own color. Suppressing or resuming it is a move or swift action.</p><p><strong>Whisper Channel.</strong> You can communicate telepathically with any creature within 30 ft. that shares a language with you. In a Corroded zone the range is 15 ft., and in a Dead zone it does not work.</p>",
+   "source": "Silicon & Solstice rules",
+   "creatureType": "Humanoid (human, Augmented)",
+   "size": "medium",
+   "speed": 30,
+   "abilityBonus": {
+    "str": 0,
+    "dex": 0,
+    "con": 0,
+    "int": 2,
+    "wis": 0,
+    "cha": 2
+   },
+   "abilityChoice": 0,
+   "augmented": true,
+   "construct": false,
+   "languages": "Nu-Seattlese, Archival"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "azo1bUJb4UQ2IauF",
+  "_key": "!items!azo1bUJb4UQ2IauF",
+  "name": "DEVIL",
+  "type": "race",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+   "description": "<p>DEVIL-Pattern DAEMONs: people built around a DAEMON Core, with the same rights as anyone in the Citadel. You may even be one yourself.</p><ul><li><strong>Ability scores:</strong> +2 Strength, +2 Intelligence.</li><li><strong>Type:</strong> A DEVIL is a DAEMON, so any rule that names DAEMONs or constructs includes it, but it has none of the construct type's immunities: poison, disease, drugs, fear and mind-affecting effects work on it normally.</li><li><strong>Simulated life:</strong> a DEVIL has a Constitution score. It is simulated, but it works exactly as anyone's does: WP, wound threshold, Constitution damage and Barrier Strain.</li><li><strong>Repair:</strong> Weaving repair and Engineering restore a DEVIL's WP. Medicine and Radiation healing do not.</li><li><strong>The Core:</strong> a DEVIL destroyed with its DAEMON Core intact can be rebuilt around it with Patch's Core Recovery or Engineering's Cold Restart, and returns with 2 permanent negative levels.</li><li><strong>Languages:</strong> Nu-Seattlese and SINspeak.</li></ul><h3>Potent</h3><p><strong>Skill Package.</strong> Choose one skill. Your ranks in it equal your Hit Dice, and they rise with each Rank.</p><p>With 8 hours at a terminal, you can uninstall the package and install another, choosing a new skill. You can do this once per week.</p><p><strong>Distributed Core.</strong> Your Core's functions are spread through the frame. When you are hit by a critical hit or sneak attack, there is a 20% chance that it is negated and deals normal damage instead. A negated critical hit deals no extra WP and does not make you Disrupted.</p><h3>Auxiliary</h3><p><strong>Data Tail.</strong> Your cable tail can hold an object, and it retrieves a stowed item as a swift action. Plugging it into a terminal, vehicle or DAEMON is a move action; while plugged in, you gain a +2 origin bonus on Computer Use and Disable Device checks against what it is plugged into.</p><p><strong>Hardened Firmware.</strong> You gain a +2 origin bonus on saving throws against Intrusion programs and other effects that target a synthetic mind.</p><p><strong>Optics.</strong> You gain darkvision 60 ft.</p><h3>Utility</h3><p><strong>Capsule-Fed.</strong> An hour plugged into the Citadel's power, which comes free with every citizen's daily allotment, or one Capsule Battery in the Vast, can replace a day of food and water for you.</p><p><strong>Sleep Mode.</strong> Once per day, 2 hours in sleep mode count as 8 hours of sleep.</p>",
+   "source": "Silicon & Solstice rules",
+   "creatureType": "Construct (DEVIL)",
+   "size": "medium",
+   "speed": 30,
+   "abilityBonus": {
+    "str": 2,
+    "dex": 0,
+    "con": 0,
+    "int": 2,
+    "wis": 0,
+    "cha": 0
+   },
+   "abilityChoice": 0,
+   "augmented": false,
+   "construct": true,
+   "languages": "Nu-Seattlese, SINspeak"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ }
+]

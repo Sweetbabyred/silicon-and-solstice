@@ -147,7 +147,7 @@ export class SnSActor extends Actor {
       { value: w.damageBonus, label: "Misc" }
     ];
     const dmgStatic = dmgParts.reduce((s, p) => s + (p.value || 0), 0);
-    const threat = w.critRange < 20 ? `${w.critRange}–20/×${w.critMult}` : `×${w.critMult}`;
+    const threat = w.critMult < 2 ? "—" : w.critRange < 20 ? `${w.critRange}–20/×${w.critMult}` : `×${w.critMult}`;
     return {
       parts, attack, attackLabel: signed(attack), dmgParts, dmgStatic,
       damageLabel: `${w.damage}${dmgStatic ? ` ${dmgStatic > 0 ? "+" : "−"} ${Math.abs(dmgStatic)}` : ""}`,
@@ -174,7 +174,8 @@ export class SnSActor extends Actor {
     // Spend charges or rounds when the weapon uses them per attack or per burst.
     if (w.charges.max > 0 && w.usage > 0 && w.usagePer !== "round") {
       if (w.charges.value < w.usage) {
-        notes.push(`<b>Out of charge.</b> It works as an ordinary weapon of its shape and loses its technology properties.`);
+        const powered = ["chain", "power", "kinetic"].includes(w.family);
+        notes.push(powered ? "<b>Out of charge.</b> It works as an ordinary weapon of its shape and loses its technology properties." : "<b>Empty.</b> Reload or swap the cell.");
       } else {
         await item.update({ "system.charges.value": w.charges.value - w.usage });
         notes.push(`Spent ${w.usage} (${w.charges.value - w.usage}/${w.charges.max} left).`);
@@ -184,7 +185,7 @@ export class SnSActor extends Actor {
     const formula = buildFormula("1d20", stats.parts);
     const roll = await new Roll(formula).evaluate();
     const nat = roll.dice[0]?.total ?? 0;
-    const threat = nat >= w.critRange;
+    const threat = w.critMult > 1 && nat >= w.critRange;
     if (nat === 20) notes.push("Natural 20: automatic hit.");
     if (nat === 1) notes.push("Natural 1: automatic miss.");
     if (threat) notes.push(`<b>Critical threat!</b> Confirmation rolled below. A confirmed crit deals ×${w.critMult} damage <b>plus ${w.critMult} WP</b>, and Disrupts the target.`);

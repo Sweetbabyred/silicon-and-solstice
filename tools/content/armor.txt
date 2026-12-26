@@ -1,0 +1,39 @@
+# name | cost | bonus | maxdex | acp | spell failure | weight | capacity | special
+@ Light
+Hyakutake Pattern Proto-Synsuit | 5000 | 1 | - | 0 | 0 | 2 | - |
+Halley Pattern Synsuit | 2500 | 2 | 8 | 0 | 5 | 4 | - |
+Tempel Pattern Synsuit | 3000 | 3 | 5 | -1 | 10 | 8 | - |
+Wild Pattern Synsuit | 5000 | 4 | 3 | -2 | 15 | 12 | - |
+@ Medium
+Io Pattern Outerwear | 7500 | 4 | 4 | -2 | 15 | 15 | - |
+Europa Pattern Outerwear | 12500 | 5 | 3 | -3 | 20 | 18 | - | No ACP on Swim
+Luna Pattern Outerwear | 40000 | 6 | 3 | -4 | 25 | 20 | - | −1 ACP on Acrobatics and Climb
+Titan Pattern Outerwear | 30000 | 6 | 2 | -5 | 30 | 25 | - |
+@ Heavy
+Mercury Pattern Armorsuit | 40000 | 7 | 1 | -5 | 35 | 30 | - |
+Venus Pattern Armorsuit | 45000 | 7 | 3 | -5 | 30 | 25 | - | −2 ACP on Acrobatics
+Uranus Pattern Armorsuit | 150000 | 8 | 1 | -6 | 35 | 40 | - | −3 ACP on Swim; 30 minutes of air
+Mars Pattern Armorsuit | 120000 | 8 | 2 | -6 | 35 | 35 | - |
+Saturn Pattern Armorsuit | 150000 | 9 | 1 | -6 | 35 | 40 | - |
+Jupiter Pattern Armorsuit | 450000 | 10 | 0 | -8 | 40 | 55 | - |
+@ Shield
+Armguard | 500 | 1 | - | -1 | 5 | 3 | - | Buckler; ranged weapons
+Hardlight Bracer | 5000 | 1 | - | 0 | 0 | 0 | 10 | Hardlight; 1 charge/round; buckler; ranged weapons
+Small Aegis | 1500 | 1 | - | -1 | 5 | 4 | 10 | Aegis; quickdraw; bash 1d4
+Hardlight Glove | 8000 | 1 | - | 0 | 0 | 0 | 30 | Hardlight; 1 charge/round; Glove Edge
+Large Aegis | 2000 | 2 | - | -2 | 15 | 10 | 20 | Aegis; bash 1d6
+Hardlight Gauntlet | 10000 | 2 | - | -1 | 5 | 0 | 30 | Hardlight; 1 charge/round; Gauntlet Edge
+Riot Aegis | 4000 | 4 | 2 | -8 | 50 | 30 | 30 | Aegis; tower; −2 on attacks
+Hardlight Vambrace | 20000 | 4 | 2 | -4 | 25 | 0 | 30 | Hardlight; 1 charge/round; tower; −2 on attacks; Vambrace Edge
+@ Mod
+Energy Dispersion Field (light) | 5000 | Half the armor bonus applies to touch AC against Weaving and Radiation
+Energy Dispersion Field (medium) | 10000 | Half the armor bonus applies to touch AC against Weaving and Radiation
+Energy Dispersion Field (heavy) | 20000 | Half the armor bonus applies to touch AC against Weaving and Radiation
+Respirator | 300 | Head slot; 30 minutes of air
+Rebreather | 1800 | Head slot; 1 hour of air; +2 on saves against gas and airborne effects
+Hazmat | 2000 | Fallout counts as 2 steps lower
+Weatherproof | 300 | Wind counts as 1 step lower
+Cloaking Field | 2500 | +5 on Stealth checks
+Hydraulic Leg Rig | 5000 | Double carrying capacity and jumps; falls count as 20 ft. shorter
+Hydraulic Arm Rig | 250000 | Hands slot; wield melee weapons one size larger
+Combat Stim Rig | 1000 | Inject a loaded stim as a free action

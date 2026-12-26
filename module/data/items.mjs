@@ -49,6 +49,7 @@ export class ClassData extends BaseItemData {
       combatTalents: str("none", { choices: Object.keys(SNS.combatTalentSchedules) }),
       practitioner: str(""),
       bonusSphere: str(),
+      bpPerRank: int(0),
       classSkills: new SchemaField(Object.fromEntries(Object.keys(SNS.skills).map(k => [k, bool()])))
     };
   }
@@ -62,6 +63,7 @@ export class RaceData extends BaseItemData {
       size: str("medium", { choices: Object.keys(SNS.sizes) }),
       speed: int(30, { min: 0 }),
       abilityBonus: new SchemaField(Object.fromEntries(Object.keys(SNS.abilities).map(k => [k, int(0)]))),
+      abilityChoice: int(0, { min: 0 }),
       augmented: bool(false),
       construct: bool(false),
       languages: str()

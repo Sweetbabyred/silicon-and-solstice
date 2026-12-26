@@ -1,0 +1,1363 @@
+[
+ {
+  "_id": "hQ2IHbD4LFvEtyFT",
+  "_key": "!folders!hQ2IHbD4LFvEtyFT",
+  "name": "Light Armor: Synsuits",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 100000,
+  "color": "#f2b043",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "tGRT9vI2iJx2FaYF",
+  "_key": "!items!tGRT9vI2iJx2FaYF",
+  "name": "Hyakutake Pattern Proto-Synsuit",
+  "type": "armor",
+  "img": "icons/svg/statue.svg",
+  "system": {
+   "description": "<p>The first synsuit pattern, still sold because nothing else is as thin. It sits under a uniform like a second skin and never gets in the way: no maximum Dexterity bonus and no armor check penalty. Couriers, bodyguards and executives who expect trouble pay for it.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 2,
+   "cost": 5000,
+   "equipped": false,
+   "category": "light",
+   "armorBonus": 1,
+   "enhancement": 0,
+   "maxDex": null,
+   "acp": 0,
+   "spellFailure": 0,
+   "touch": false,
+   "material": "standard",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "mods": "",
+   "properties": "",
+   "proficient": true
+  },
+  "effects": [],
+  "folder": "hQ2IHbD4LFvEtyFT",
+  "sort": 100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "41yhLGYyxmKnTnj1",
+  "_key": "!items!41yhLGYyxmKnTnj1",
+  "name": "Halley Pattern Synsuit",
+  "type": "armor",
+  "img": "icons/svg/statue.svg",
+  "system": {
+   "description": "<p>The working synsuit. Maintenance crews, dock hands, transit staff and private security wear it on shift, often as the uniform itself, and their employers usually pay for it.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 4,
+   "cost": 2500,
+   "equipped": false,
+   "category": "light",
+   "armorBonus": 2,
+   "enhancement": 0,
+   "maxDex": 8,
+   "acp": 0,
+   "spellFailure": 5,
+   "touch": false,
+   "material": "standard",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "mods": "",
+   "properties": "",
+   "proficient": true
+  },
+  "effects": [],
+  "folder": "hQ2IHbD4LFvEtyFT",
+  "sort": 200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "VLPbNTGfxjdW1hkd",
+  "_key": "!items!VLPbNTGfxjdW1hkd",
+  "name": "Tempel Pattern Synsuit",
+  "type": "armor",
+  "img": "icons/svg/statue.svg",
+  "system": {
+   "description": "<p>A synsuit with woven plates over the chest, back and thighs. Line workers in the hazard trades wear it, and Reclaimers who trust the Barrier more than plate wear it on contracts.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 8,
+   "cost": 3000,
+   "equipped": false,
+   "category": "light",
+   "armorBonus": 3,
+   "enhancement": 0,
+   "maxDex": 5,
+   "acp": -1,
+   "spellFailure": 10,
+   "touch": false,
+   "material": "standard",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "mods": "",
+   "properties": "",
+   "proficient": true
+  },
+  "effects": [],
+  "folder": "hQ2IHbD4LFvEtyFT",
+  "sort": 300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "JczkBuJaXS1cfWGg",
+  "_key": "!items!JczkBuJaXS1cfWGg",
+  "name": "Wild Pattern Synsuit",
+  "type": "armor",
+  "img": "icons/svg/statue.svg",
+  "system": {
+   "description": "<p>The heaviest synsuit pattern, layered and padded for the Vast. Outpost scouts and caravan crews live in them for weeks.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 12,
+   "cost": 5000,
+   "equipped": false,
+   "category": "light",
+   "armorBonus": 4,
+   "enhancement": 0,
+   "maxDex": 3,
+   "acp": -2,
+   "spellFailure": 15,
+   "touch": false,
+   "material": "standard",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "mods": "",
+   "properties": "",
+   "proficient": true
+  },
+  "effects": [],
+  "folder": "hQ2IHbD4LFvEtyFT",
+  "sort": 400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "Xw3jx2MJhWZsyIIU",
+  "_key": "!folders!Xw3jx2MJhWZsyIIU",
+  "name": "Medium Armor: Outerwear",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 200000,
+  "color": "#f2b043",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "PjgusWJKg5JgcIGj",
+  "_key": "!items!PjgusWJKg5JgcIGj",
+  "name": "Io Pattern Outerwear",
+  "type": "armor",
+  "img": "icons/svg/statue.svg",
+  "system": {
+   "description": "<p>A plated jacket or long coat. It passes for ordinary clothing in most of the Citadel, which is why corporate security likes it.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 15,
+   "cost": 7500,
+   "equipped": false,
+   "category": "medium",
+   "armorBonus": 4,
+   "enhancement": 0,
+   "maxDex": 4,
+   "acp": -2,
+   "spellFailure": 15,
+   "touch": false,
+   "material": "standard",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "mods": "",
+   "properties": "",
+   "proficient": true
+  },
+  "effects": [],
+  "folder": "Xw3jx2MJhWZsyIIU",
+  "sort": 600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "x9gPRhljckv3o8Ou",
+  "_key": "!items!x9gPRhljckv3o8Ou",
+  "name": "Europa Pattern Outerwear",
+  "type": "armor",
+  "img": "icons/svg/statue.svg",
+  "system": {
+   "description": "<p>Sealed, slick outerwear cut for water work: Raki'a's filtration plants, the Great Subterranean Lake, the flooded underlevels. It applies no armor check penalty on Swim checks.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 18,
+   "cost": 12500,
+   "equipped": false,
+   "category": "medium",
+   "armorBonus": 5,
+   "enhancement": 0,
+   "maxDex": 3,
+   "acp": -3,
+   "spellFailure": 20,
+   "touch": false,
+   "material": "standard",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "mods": "",
+   "properties": "No ACP on Swim",
+   "proficient": true
+  },
+  "effects": [],
+  "folder": "Xw3jx2MJhWZsyIIU",
+  "sort": 700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "y9f1BK3pQwaPP3iu",
+  "_key": "!items!y9f1BK3pQwaPP3iu",
+  "name": "Luna Pattern Outerwear",
+  "type": "armor",
+  "img": "icons/svg/statue.svg",
+  "system": {
+   "description": "<p>Light, jointed plating built for spire work and climbing. Its armor check penalty is only −1 on Acrobatics and Climb checks.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 20,
+   "cost": 40000,
+   "equipped": false,
+   "category": "medium",
+   "armorBonus": 6,
+   "enhancement": 0,
+   "maxDex": 3,
+   "acp": -4,
+   "spellFailure": 25,
+   "touch": false,
+   "material": "standard",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "mods": "",
+   "properties": "−1 ACP on Acrobatics and Climb",
+   "proficient": true
+  },
+  "effects": [],
+  "folder": "Xw3jx2MJhWZsyIIU",
+  "sort": 800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "dIy0xVu0k0oH5xL7",
+  "_key": "!items!dIy0xVu0k0oH5xL7",
+  "name": "Titan Pattern Outerwear",
+  "type": "armor",
+  "img": "icons/svg/statue.svg",
+  "system": {
+   "description": "<p>The heaviest outerwear pattern: a plated coat that stops nearly as much as an armorsuit, and moves nearly as badly.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 25,
+   "cost": 30000,
+   "equipped": false,
+   "category": "medium",
+   "armorBonus": 6,
+   "enhancement": 0,
+   "maxDex": 2,
+   "acp": -5,
+   "spellFailure": 30,
+   "touch": false,
+   "material": "standard",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "mods": "",
+   "properties": "",
+   "proficient": true
+  },
+  "effects": [],
+  "folder": "Xw3jx2MJhWZsyIIU",
+  "sort": 900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "RuRUpkoiuj3sIxQd",
+  "_key": "!folders!RuRUpkoiuj3sIxQd",
+  "name": "Heavy Armor: Armorsuits",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 300000,
+  "color": "#f2b043",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "wFuk1VRSBrVwtFq4",
+  "_key": "!items!wFuk1VRSBrVwtFq4",
+  "name": "Mercury Pattern Armorsuit",
+  "type": "armor",
+  "img": "icons/svg/statue.svg",
+  "system": {
+   "description": "<p>The entry armorsuit: full coverage, a sealed helmet, and no more weight than it needs. Breaching teams and new Reclaimer crews start here.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 30,
+   "cost": 40000,
+   "equipped": false,
+   "category": "heavy",
+   "armorBonus": 7,
+   "enhancement": 0,
+   "maxDex": 1,
+   "acp": -5,
+   "spellFailure": 35,
+   "touch": false,
+   "material": "standard",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "mods": "",
+   "properties": "",
+   "proficient": true
+  },
+  "effects": [],
+  "folder": "RuRUpkoiuj3sIxQd",
+  "sort": 1100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "GFptBpTq9o0Za0Tc",
+  "_key": "!items!GFptBpTq9o0Za0Tc",
+  "name": "Venus Pattern Armorsuit",
+  "type": "armor",
+  "img": "icons/svg/statue.svg",
+  "system": {
+   "description": "<p>An armorsuit built around its joints instead of its plates. Its armor check penalty is only −2 on Acrobatics checks.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 25,
+   "cost": 45000,
+   "equipped": false,
+   "category": "heavy",
+   "armorBonus": 7,
+   "enhancement": 0,
+   "maxDex": 3,
+   "acp": -5,
+   "spellFailure": 30,
+   "touch": false,
+   "material": "standard",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "mods": "",
+   "properties": "−2 ACP on Acrobatics",
+   "proficient": true
+  },
+  "effects": [],
+  "folder": "RuRUpkoiuj3sIxQd",
+  "sort": 1200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "hBG0lXEuq4lKxTWb",
+  "_key": "!items!hBG0lXEuq4lKxTWb",
+  "name": "Uranus Pattern Armorsuit",
+  "type": "armor",
+  "img": "icons/svg/statue.svg",
+  "system": {
+   "description": "<p>A sealed armorsuit for deep water and bad air. Its armor check penalty is only −3 on Swim checks, and its internal tank gives 30 minutes of air.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 40,
+   "cost": 150000,
+   "equipped": false,
+   "category": "heavy",
+   "armorBonus": 8,
+   "enhancement": 0,
+   "maxDex": 1,
+   "acp": -6,
+   "spellFailure": 35,
+   "touch": false,
+   "material": "standard",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "mods": "",
+   "properties": "−3 ACP on Swim; 30 minutes of air",
+   "proficient": true
+  },
+  "effects": [],
+  "folder": "RuRUpkoiuj3sIxQd",
+  "sort": 1300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "jgvyWtGESsqwgiL6",
+  "_key": "!items!jgvyWtGESsqwgiL6",
+  "name": "Mars Pattern Armorsuit",
+  "type": "armor",
+  "img": "icons/svg/statue.svg",
+  "system": {
+   "description": "<p>The Civil Dominion Defense Force's standard armorsuit, and the one every surplus dealer in Vilon claims to have.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 35,
+   "cost": 120000,
+   "equipped": false,
+   "category": "heavy",
+   "armorBonus": 8,
+   "enhancement": 0,
+   "maxDex": 2,
+   "acp": -6,
+   "spellFailure": 35,
+   "touch": false,
+   "material": "standard",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "mods": "",
+   "properties": "",
+   "proficient": true
+  },
+  "effects": [],
+  "folder": "RuRUpkoiuj3sIxQd",
+  "sort": 1400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "OPXOVUQpys7JK5v1",
+  "_key": "!items!OPXOVUQpys7JK5v1",
+  "name": "Saturn Pattern Armorsuit",
+  "type": "armor",
+  "img": "icons/svg/statue.svg",
+  "system": {
+   "description": "<p>Heavy plate over a sealed suit, with ringed armor at every joint. P.D. riot squads and Aberration hunters wear it.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 40,
+   "cost": 150000,
+   "equipped": false,
+   "category": "heavy",
+   "armorBonus": 9,
+   "enhancement": 0,
+   "maxDex": 1,
+   "acp": -6,
+   "spellFailure": 35,
+   "touch": false,
+   "material": "standard",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "mods": "",
+   "properties": "",
+   "proficient": true
+  },
+  "effects": [],
+  "folder": "RuRUpkoiuj3sIxQd",
+  "sort": 1500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "UFVMV8zjGPyL0GjN",
+  "_key": "!items!UFVMV8zjGPyL0GjN",
+  "name": "Jupiter Pattern Armorsuit",
+  "type": "armor",
+  "img": "icons/svg/statue.svg",
+  "system": {
+   "description": "<p>The heaviest armor a person can wear without an exo-frame. Its wearer gives up all of its Dexterity bonus to AC for the best armor bonus in the Citadel.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 55,
+   "cost": 450000,
+   "equipped": false,
+   "category": "heavy",
+   "armorBonus": 10,
+   "enhancement": 0,
+   "maxDex": 0,
+   "acp": -8,
+   "spellFailure": 40,
+   "touch": false,
+   "material": "standard",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "mods": "",
+   "properties": "",
+   "proficient": true
+  },
+  "effects": [],
+  "folder": "RuRUpkoiuj3sIxQd",
+  "sort": 1600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "qWKacAMVm7iSUTOH",
+  "_key": "!folders!qWKacAMVm7iSUTOH",
+  "name": "Shields",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 400000,
+  "color": "#f2b043",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "XYBVcTCBSsjAaZE5",
+  "_key": "!items!XYBVcTCBSsjAaZE5",
+  "name": "Armguard",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+   "description": "<p>A plated forearm guard: the modern buckler, and the one shield here with no cell. It works as a buckler, and it does not get in the way of any ranged weapon: you take no penalty with guns, repeaters or bows while you wear it.</p><p>You can hold a weapon in the guarded hand, at a −1 penalty on attack rolls with it. If you attack with a weapon in your off hand, you lose the Armguard's shield bonus until your next turn.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 3,
+   "cost": 500,
+   "equipped": false,
+   "category": "shield",
+   "armorBonus": 1,
+   "enhancement": 0,
+   "maxDex": null,
+   "acp": -1,
+   "spellFailure": 5,
+   "touch": false,
+   "material": "standard",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "mods": "",
+   "properties": "Buckler; ranged weapons",
+   "proficient": true
+  },
+  "effects": [],
+  "folder": "qWKacAMVm7iSUTOH",
+  "sort": 1800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "1lqjuQUPTdegt2IX",
+  "_key": "!items!1lqjuQUPTdegt2IX",
+  "name": "Hardlight Bracer",
+  "type": "armor",
+  "img": "icons/svg/mage-shield.svg",
+  "system": {
+   "description": "<p>A wrist emitter that throws a small hardlight disc. Switching it on or off is a swift action, and it spends 1 charge each round it is on.</p><p>While it is on, its shield bonus also applies to your touch AC, and you can use ranged weapons without penalty. You can hold a weapon in the shielded hand, at a −1 penalty on attack rolls with it. If you attack with a weapon in your off hand, you lose the Bracer's shield bonus until your next turn.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 0,
+   "cost": 5000,
+   "equipped": false,
+   "category": "shield",
+   "armorBonus": 1,
+   "enhancement": 0,
+   "maxDex": null,
+   "acp": 0,
+   "spellFailure": 0,
+   "touch": true,
+   "material": "standard",
+   "charges": {
+    "value": 10,
+    "max": 10
+   },
+   "mods": "",
+   "properties": "Hardlight; 1 charge/round; buckler; ranged weapons",
+   "proficient": true
+  },
+  "effects": [],
+  "folder": "qWKacAMVm7iSUTOH",
+  "sort": 1900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "002ZlFC3QvSCx3Hy",
+  "_key": "!items!002ZlFC3QvSCx3Hy",
+  "name": "Small Aegis",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+   "description": "<p>A light kinetic plate that folds against the forearm. You can draw or stow it as a move action, or as a free action during a move if your base attack bonus is +1 or higher.</p><p><strong>Kinetic brace.</strong> Once per round while it is on, you can spend 2 charges as an immediate action to add its shield bonus to your AC a second time against one attack, before the attack is rolled.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 4,
+   "cost": 1500,
+   "equipped": false,
+   "category": "shield",
+   "armorBonus": 1,
+   "enhancement": 0,
+   "maxDex": null,
+   "acp": -1,
+   "spellFailure": 5,
+   "touch": false,
+   "material": "standard",
+   "charges": {
+    "value": 10,
+    "max": 10
+   },
+   "mods": "",
+   "properties": "Aegis; quickdraw; bash 1d4",
+   "proficient": true
+  },
+  "effects": [],
+  "folder": "qWKacAMVm7iSUTOH",
+  "sort": 2000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "Qb6LYbxfuRjNK4Uq",
+  "_key": "!items!Qb6LYbxfuRjNK4Uq",
+  "name": "Hardlight Glove",
+  "type": "armor",
+  "img": "icons/svg/mage-shield.svg",
+  "system": {
+   "description": "<p>The emitter behind the Hardlight Glove Edge. It projects a blade or a shield, never both: switching it on, off or between modes is a swift action, and it spends 1 charge each round it is on in either mode.</p><p>As a shield, it gives its shield bonus to your AC and your touch AC. As a blade, it is the Glove Edge in the weapons compendium. Buying one gets you both.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 0,
+   "cost": 8000,
+   "equipped": false,
+   "category": "shield",
+   "armorBonus": 1,
+   "enhancement": 0,
+   "maxDex": null,
+   "acp": 0,
+   "spellFailure": 0,
+   "touch": true,
+   "material": "standard",
+   "charges": {
+    "value": 30,
+    "max": 30
+   },
+   "mods": "",
+   "properties": "Hardlight; 1 charge/round; Glove Edge",
+   "proficient": true
+  },
+  "effects": [],
+  "folder": "qWKacAMVm7iSUTOH",
+  "sort": 2100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "YYW8HPkMAGFXpNFZ",
+  "_key": "!items!YYW8HPkMAGFXpNFZ",
+  "name": "Large Aegis",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+   "description": "<p>The standard kinetic plate: a heavy shield with a cell in the boss.</p><p><strong>Kinetic brace.</strong> Once per round while it is on, you can spend 2 charges as an immediate action to add its shield bonus to your AC a second time against one attack, before the attack is rolled.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 10,
+   "cost": 2000,
+   "equipped": false,
+   "category": "shield",
+   "armorBonus": 2,
+   "enhancement": 0,
+   "maxDex": null,
+   "acp": -2,
+   "spellFailure": 15,
+   "touch": false,
+   "material": "standard",
+   "charges": {
+    "value": 20,
+    "max": 20
+   },
+   "mods": "",
+   "properties": "Aegis; bash 1d6",
+   "proficient": true
+  },
+  "effects": [],
+  "folder": "qWKacAMVm7iSUTOH",
+  "sort": 2200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "4h5iidZmalODw5P3",
+  "_key": "!items!4h5iidZmalODw5P3",
+  "name": "Hardlight Gauntlet",
+  "type": "armor",
+  "img": "icons/svg/mage-shield.svg",
+  "system": {
+   "description": "<p>The emitter behind the Hardlight Gauntlet Edge. It projects a blade or a shield, never both: switching it on, off or between modes is a swift action, and it spends 1 charge each round it is on in either mode.</p><p>As a shield, it gives its shield bonus to your AC and your touch AC. As a blade, it is the Gauntlet Edge in the weapons compendium. Buying one gets you both.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 0,
+   "cost": 10000,
+   "equipped": false,
+   "category": "shield",
+   "armorBonus": 2,
+   "enhancement": 0,
+   "maxDex": null,
+   "acp": -1,
+   "spellFailure": 5,
+   "touch": true,
+   "material": "standard",
+   "charges": {
+    "value": 30,
+    "max": 30
+   },
+   "mods": "",
+   "properties": "Hardlight; 1 charge/round; Gauntlet Edge",
+   "proficient": true
+  },
+  "effects": [],
+  "folder": "qWKacAMVm7iSUTOH",
+  "sort": 2300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "799v9fa2PvoiTRTn",
+  "_key": "!items!799v9fa2PvoiTRTn",
+  "name": "Riot Aegis",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+   "description": "<p>A full-height kinetic plate with a window slot. It works as a tower shield: you take a −2 penalty on attack rolls while you carry it, and as a standard action you can plant it to give yourself total cover from one side until your next turn.</p><p><strong>Kinetic brace.</strong> Once per round while it is on, you can spend 2 charges as an immediate action to add its shield bonus to your AC a second time against one attack, before the attack is rolled.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 30,
+   "cost": 4000,
+   "equipped": false,
+   "category": "shield",
+   "armorBonus": 4,
+   "enhancement": 0,
+   "maxDex": 2,
+   "acp": -8,
+   "spellFailure": 50,
+   "touch": false,
+   "material": "standard",
+   "charges": {
+    "value": 30,
+    "max": 30
+   },
+   "mods": "",
+   "properties": "Aegis; tower; −2 on attacks",
+   "proficient": true
+  },
+  "effects": [],
+  "folder": "qWKacAMVm7iSUTOH",
+  "sort": 2400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "jL1mxI7tUXFJGuZG",
+  "_key": "!items!jL1mxI7tUXFJGuZG",
+  "name": "Hardlight Vambrace",
+  "type": "armor",
+  "img": "icons/svg/mage-shield.svg",
+  "system": {
+   "description": "<p>The emitter behind the Hardlight Vambrace Edge. It projects a blade or a wall of light, never both: switching it on, off or between modes is a swift action, and it spends 1 charge each round it is on in either mode.</p><p>As a shield, it works as a tower shield, and its shield bonus applies to your touch AC too. As a blade, it is the Vambrace Edge in the weapons compendium. Buying one gets you both.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 0,
+   "cost": 20000,
+   "equipped": false,
+   "category": "shield",
+   "armorBonus": 4,
+   "enhancement": 0,
+   "maxDex": 2,
+   "acp": -4,
+   "spellFailure": 25,
+   "touch": true,
+   "material": "standard",
+   "charges": {
+    "value": 30,
+    "max": 30
+   },
+   "mods": "",
+   "properties": "Hardlight; 1 charge/round; tower; −2 on attacks; Vambrace Edge",
+   "proficient": true
+  },
+  "effects": [],
+  "folder": "qWKacAMVm7iSUTOH",
+  "sort": 2500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "u02fNiPXKOAjdOp5",
+  "_key": "!folders!u02fNiPXKOAjdOp5",
+  "name": "Tech Mods",
+  "type": "Item",
+  "description": "",
+  "folder": null,
+  "sorting": "m",
+  "sort": 500000,
+  "color": "#f2b043",
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "z04ojdtB5F8sjC2d",
+  "_key": "!items!z04ojdtB5F8sjC2d",
+  "name": "Energy Dispersion Field (light)",
+  "type": "gear",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>SIN mesh in the lining that spreads a working out across the plates. Against touch attacks from Weaving and Radiation abilities, such as a Ruin Blast or Apoptosis, half the armor's armor bonus, enhancement included, applies to your touch AC.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 0,
+   "cost": 5000,
+   "equipped": false,
+   "category": "Tech mod · Half the armor bonus applies to touch AC against Weaving and Radiation",
+   "charges": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "u02fNiPXKOAjdOp5",
+  "sort": 2700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "5o5iJrgvTTUaUYzY",
+  "_key": "!items!5o5iJrgvTTUaUYzY",
+  "name": "Energy Dispersion Field (medium)",
+  "type": "gear",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>SIN mesh in the lining that spreads a working out across the plates. Against touch attacks from Weaving and Radiation abilities, such as a Ruin Blast or Apoptosis, half the armor's armor bonus, enhancement included, applies to your touch AC.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 0,
+   "cost": 10000,
+   "equipped": false,
+   "category": "Tech mod · Half the armor bonus applies to touch AC against Weaving and Radiation",
+   "charges": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "u02fNiPXKOAjdOp5",
+  "sort": 2800000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "QvW0P2Eos73W7xno",
+  "_key": "!items!QvW0P2Eos73W7xno",
+  "name": "Energy Dispersion Field (heavy)",
+  "type": "gear",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>SIN mesh in the lining that spreads a working out across the plates. Against touch attacks from Weaving and Radiation abilities, such as a Ruin Blast or Apoptosis, half the armor's armor bonus, enhancement included, applies to your touch AC.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 0,
+   "cost": 20000,
+   "equipped": false,
+   "category": "Tech mod · Half the armor bonus applies to touch AC against Weaving and Radiation",
+   "charges": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "u02fNiPXKOAjdOp5",
+  "sort": 2900000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "zYKKQimlpw14XQsL",
+  "_key": "!items!zYKKQimlpw14XQsL",
+  "name": "Respirator",
+  "type": "gear",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>A mask and a small tank: 30 minutes of air, for smoke, gas and water.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 0,
+   "cost": 300,
+   "equipped": false,
+   "category": "Tech mod · Head slot; 30 minutes of air",
+   "charges": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "u02fNiPXKOAjdOp5",
+  "sort": 3000000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "CtLVDCIwAiuMki69",
+  "_key": "!items!CtLVDCIwAiuMki69",
+  "name": "Rebreather",
+  "type": "gear",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>A sealed mask with a scrubber. It gives 1 hour of air, and a +2 circumstance bonus on saves against gases and other airborne effects: inhaled poisons and doses, Tear Gas and smoke.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 0,
+   "cost": 1800,
+   "equipped": false,
+   "category": "Tech mod · Head slot; 1 hour of air; +2 on saves against gas and airborne effects",
+   "charges": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "u02fNiPXKOAjdOp5",
+  "sort": 3100000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "3UR3zZMrlnSr0dyW",
+  "_key": "!items!3UR3zZMrlnSr0dyW",
+  "name": "Hazmat",
+  "type": "gear",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Lead-lined seals and a dosimeter. For its harmful effects, Fallout counts as two severity steps lower for you.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 0,
+   "cost": 2000,
+   "equipped": false,
+   "category": "Tech mod · Fallout counts as 2 steps lower",
+   "charges": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "u02fNiPXKOAjdOp5",
+  "sort": 3200000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "lLRnCFyQTCbXGBkK",
+  "_key": "!items!lLRnCFyQTCbXGBkK",
+  "name": "Weatherproof",
+  "type": "gear",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Storm seals, a hood and a windbreak. For its harmful effects, wind counts as one step lower for you.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 0,
+   "cost": 300,
+   "equipped": false,
+   "category": "Tech mod · Wind counts as 1 step lower",
+   "charges": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "u02fNiPXKOAjdOp5",
+  "sort": 3300000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "QgkGDUO08lfYLgJR",
+  "_key": "!items!QgkGDUO08lfYLgJR",
+  "name": "Cloaking Field",
+  "type": "gear",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Light-bending panels over the plates. You gain a +5 circumstance bonus on Stealth checks. It is a cloak: Radiance's Mark and Exposure cancel it.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 0,
+   "cost": 2500,
+   "equipped": false,
+   "category": "Tech mod · +5 on Stealth checks",
+   "charges": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "u02fNiPXKOAjdOp5",
+  "sort": 3400000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "VyLhycPkCoc0e0IT",
+  "_key": "!items!VyLhycPkCoc0e0IT",
+  "name": "Hydraulic Leg Rig",
+  "type": "gear",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Pistons from hip to heel. Your carrying capacity doubles, the distance of your jumps doubles, and you treat every fall as 20 ft. shorter.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 0,
+   "cost": 5000,
+   "equipped": false,
+   "category": "Tech mod · Double carrying capacity and jumps; falls count as 20 ft. shorter",
+   "charges": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "u02fNiPXKOAjdOp5",
+  "sort": 3500000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "sWkMSh6e7JOPts79",
+  "_key": "!items!sWkMSh6e7JOPts79",
+  "name": "Hydraulic Arm Rig",
+  "type": "gear",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>Pistons from shoulder to wrist. You can wield melee weapons one size category larger than you without penalty.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 0,
+   "cost": 250000,
+   "equipped": false,
+   "category": "Tech mod · Hands slot; wield melee weapons one size larger",
+   "charges": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "u02fNiPXKOAjdOp5",
+  "sort": 3600000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ },
+ {
+  "_id": "tzxiJMkjnF6ko0Te",
+  "_key": "!items!tzxiJMkjnF6ko0Te",
+  "name": "Combat Stim Rig",
+  "type": "gear",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+   "description": "<p>An injector port in the collar or the forearm. It holds one stim: a Chemistry stim, a street stim, an ampoule or a Hypertech Injector. Loading it is a full-round action. Once it is loaded, you can inject the stim into yourself as a free action.</p>",
+   "source": "Silicon & Solstice rules",
+   "quantity": 1,
+   "weight": 0,
+   "cost": 1000,
+   "equipped": false,
+   "category": "Tech mod · Inject a loaded stim as a free action",
+   "charges": {
+    "value": 0,
+    "max": 0
+   }
+  },
+  "effects": [],
+  "folder": "u02fNiPXKOAjdOp5",
+  "sort": 3700000,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {},
+  "_stats": {
+   "systemId": "silicon-and-solstice",
+   "systemVersion": "0.3.0",
+   "coreVersion": "13"
+  }
+ }
+]

@@ -1,0 +1,161 @@
+# name | cost | damage | critical | range | capacity | usage | weight | type | special
+@ Simple / light / melee
+Stun Baton | 8000 | 2d4 | x2 | - | 10 | 1/attack | 1 | E | Modern, Energy, Nonlethal
+Monoknife | 3500 | 1d4 | 19/x2 | 10 ft. | - | - | 1 | P or S | Modern
+Power Gauntlet | 1000 | 1d4 | x2 | - | 10 | 1/round | 0 | B | Modern, Penetrating 2
+@ Simple / one / melee
+Mono-Shortspear | 3500 | 1d6 | x2 | 20 ft. | - | - | 3 | P | Modern
+Kinetic Mace | 3000 | 1d8 | x2 | - | 10 | 1/round | 8 | B | Modern, Sunder, Penetrating 6
+Hardlight Morningstar | 3000 | 2d4 | x2 | - | 10 | 1/round | 4 | E/F | Modern, Energy, Burn-through 3
+@ Simple / two / melee
+Monospear | 3500 | 1d8 | x3 | 20 ft. | - | - | 5 | P | Modern, Brace
+Mono-Longspear | 3000 | 1d8 | x3 | - | - | - | 8 | P | Modern, Brace, Reach
+Kinetic Staff | 3000 | 1d6/1d6 | x2 | - | 10 | 1/round | 3 | B | Modern, Double, Monk, Sunder, Penetrating 6
+Hardlight Spear | 3000 | 1d8 | x2 | 20 ft. | 10 | 1/round | 4 | E/F | Modern, Brace, Energy, Burn-through 3
+Hardlight Longspear | 3000 | 1d8 | x2 | - | 10 | 1/round | 6 | E/F | Modern, Brace, Reach, Energy, Burn-through 3
+@ Simple / light / ranged
+Piece | 2000 | 1d6 | x4 | 40 ft. | 6 | - | 2 | B & P | Crude
+Sidearm | 10000 | 1d8 | x4 | 80 ft. | 6 | - | 3 | B & P | Modern
+Stun Pistol | 8000 | 2d4 | x2 | 30 ft. | 10 | 1/attack | 2 | E | Modern, Energy, Nonlethal
+Hardlight Sidearm | 15000 | 1d6 | x2 | 120 ft. | 20 | 1/attack | 3 | E/F | Modern, Energy, Burn-through 3
+@ Simple / one / ranged
+Tec | 6000 | 1d8 | x4 | 40 ft. | 6 | - | 4 | B & P | Crude
+Handgun | 30000 | 1d12 | x4 | 80 ft. | 8 | - | 4 | B & P | Modern
+Sawn-Off | 2500 | 1d8 | x2 | 15 ft. | 2 | - | 6 | B & P | Crude, Scatter
+Hardlight Handgun | 45000 | 1d8 | x2 | 120 ft. | 20 | 1/attack | 4 | E/F | Modern, Energy, Burn-through 3
+@ Simple / two / ranged
+Strap | 10000 | 1d10 | x4 | 60 ft. | 6 | - | 12 | B & P | Crude
+Slugger | 10000 | 1d8 | x2 | 20 ft. | 1 | - | 12 | B & P | Crude, Scatter
+Trench Gun | 50000 | 1d12 | x2 | 30 ft. | 1 | - | 12 | B & P | Modern, Scatter
+Double-Barreled Trench Gun | 75000 | 1d12 | x2 | 30 ft. | 2 | - | 15 | B & P | Modern, Scatter
+Rifle | 50000 | 2d8 | x4 | 80 ft. | 8 | - | 12 | B & P | Modern, Penetrating 2
+Hardlight Longarm | 75000 | 2d6 | x2 | 120 ft. | 20 | 1/attack | 10 | E/F | Modern, Energy, Burn-through 6
+@ Martial / light / melee
+Monotomahawk | 1000 | 1d6 | x3 | 20 ft. | - | - | 2 | S | Modern
+Monogladius | 1500 | 1d6 | 19/x2 | - | - | - | 2 | S or P | Modern
+Chain Machete | 3500 | 2d4 | 19/x2 | - | 20 | 1/round | 2 | S | Modern, Deadly, Disarm
+Chain Hatchet | 3000 | 2d4 | x3 | - | 20 | 1/round | 3 | S | Modern, Deadly, Sunder
+Power Gladius | 4000 | 1d6 | 19/x2 | - | 10 | 1/round | 2 | S or P | Modern, Penetrating 2
+Power Waraxe | 4500 | 1d6 | x3 | - | 10 | 1/round | 3 | S | Modern, Penetrating 2
+Kinetic Hammer | 3500 | 1d6 | x2 | 20 ft. | 10 | 1/round | 2 | B | Modern, Sunder, Penetrating 4
+Kinetic Gauntlet | 6000 | 1d8 | x2 | - | 10 | 1/round | 2 | B | Modern, Sunder, Penetrating 4
+Hardlight Gladius | 4000 | 2d4 | 19/x2 | - | 10 | 1/round | 1 | E/F | Modern, Energy, Burn-through 3
+Hardlight Handaxe | 3000 | 1d8 | x3 | 10 ft. | 10 | 1/round | 1 | E/F | Modern, Energy, Burn-through 3
+Hardlight Glove Edge | 8000 | 1d8 | x2 | - | 30 | 1/round | 0 | E/F | Modern, Energy, Burn-through 3
+@ Martial / one / melee
+Monoaxe | 1500 | 1d8 | x3 | - | - | - | 4 | S | Modern
+Monorapier | 1500 | 1d6 | 18/x2 | - | - | - | 3 | P | Modern, Finesse
+Monosword | 2500 | 1d8 | 19/x2 | - | - | - | 3 | S | Modern
+Chainsword | 3500 | 2d6 | 19/x2 | - | 20 | 1/round | 4 | S | Modern, Deadly, Disarm
+Chainaxe | 3000 | 1d12 | x3 | - | 20 | 1/round | 6 | S | Modern, Deadly, Sunder
+Power Longsword | 9000 | 1d8 | 19/x2 | - | 10 | 1/round | 3 | S | Modern, Penetrating 4
+Power Battleaxe | 8000 | 1d8 | x3 | - | 10 | 1/round | 5 | S | Modern, Penetrating 4
+Power Saber | 10000 | 1d6 | 18/x2 | - | 10 | 1/round | 3 | S | Modern, Finesse, Penetrating 4
+Power Rapier | 12000 | 1d6 | 18/x2 | - | 10 | 1/round | 2 | P | Modern, Finesse, Penetrating 4
+Power Pick | 4000 | 1d6 | x4 | - | 10 | 1/round | 6 | P | Modern, Penetrating 4
+Kinetic Warhammer | 5000 | 1d8 | x3 | - | 10 | 1/round | 8 | B | Modern, Sunder, Penetrating 6
+Kinetic Flail | 4500 | 1d8 | x2 | - | 10 | 1/round | 6 | B | Modern, Disarm, Sunder, Trip, Penetrating 6
+Hardlight Sword | 13500 | 2d6 | 19/x2 | - | 10 | 1/round | 2 | E/F | Modern, Energy, Burn-through 3
+Hardlight Axe | 12500 | 1d12 | x3 | - | 10 | 1/round | 3 | E/F | Modern, Energy, Burn-through 3
+Hardlight Gauntlet Edge | 10000 | 2d6 | x2 | - | 30 | 1/round | 0 | E/F | Modern, Energy, Burn-through 3
+Hardlight Vambrace Edge | 20000 | 3d6 | x2 | - | 30 | 1/round | 0 | E/F | Modern, Energy, Burn-through 3
+@ Martial / two / melee
+Monochopper | 4000 | 1d12 | x3 | - | - | - | 12 | S | Modern
+Monozweihander | 5000 | 2d6 | 19/x2 | - | - | - | 8 | S | Modern
+Chain Falchion | 10000 | 2d8 | 18/x2 | - | 20 | 1/round | 10 | S | Modern, Deadly, Blocking
+Chain Greatblade | 7500 | 3d6 | 19/x2 | - | 20 | 1/round | 12 | S | Modern, Deadly, Disarm
+Chain Cleaver | 6000 | 3d6 | x3 | - | 20 | 1/round | 14 | S | Modern, Deadly, Sunder
+Chain Glaive | 12000 | 2d8 | x3 | - | 20 | 1/round | 14 | S | Modern, Deadly, Brace, Reach
+Chain Scythe | 8000 | 2d8 | x4 | - | 20 | 1/round | 12 | S | Modern, Deadly, Trip
+Power Nodachi | 25000 | 1d10 | 18/x2 | - | 10 | 1/round | 8 | S | Modern, Brace, Penetrating 4
+Power Claymore | 25000 | 2d6 | 19/x2 | - | 10 | 1/round | 8 | S | Modern, Penetrating 4
+Power Greataxe | 22500 | 1d12 | x3 | - | 10 | 1/round | 12 | S | Modern, Penetrating 4
+Power Halberd | 20000 | 1d10 | x3 | - | 10 | 1/round | 12 | S or P | Modern, Brace, Reach, Trip, Penetrating 4
+Power Scythe | 20000 | 2d4 | x4 | - | 10 | 1/round | 12 | S or P | Modern, Trip, Penetrating 4
+Power Mattock | 12000 | 2d4 | x4 | - | 10 | 1/round | 18 | P | Modern, Penetrating 4
+Kinetic Maul | 15000 | 2d6 | x3 | - | 10 | 1/round | 20 | B | Modern, Sunder, Penetrating 6
+Heavy Kinetic Flail | 14000 | 1d10 | x2 | - | 10 | 1/round | 12 | B | Modern, Disarm, Sunder, Trip, Penetrating 6
+Hardlight Greatsword | 16000 | 3d6 | 19/x2 | - | 10 | 1/round | 4 | E/F | Modern, Energy, Burn-through 6
+Hardlight Greataxe | 15000 | 3d6 | x3 | - | 10 | 1/round | 6 | E/F | Modern, Energy, Burn-through 6
+@ Martial / light / ranged
+Hand Repeater | 3000 | 1d4 | 19/x2 | 30 ft. | 10 | - | 3 | P | Modern
+Light Automatic Sidearm | 50000 | 1d8 | x4 | 80 ft. | 20 | - | 4 | B & P | Modern, Automatic
+Needler | 15000 | 1d4 | 19/x2 | 40 ft. | 20 | - | 1 | P | Modern
+Hardlight Chakram | 2500 | 1d6 | x2 | 30 ft. | - | - | 1 | E/F | Modern, Energy, Burn-through 3
+Hardlight Grappling Hook | 25000 | 1d4 | 18/x2 | 20 ft. | 10 | 1/round | 2 | E/F | Modern, Energy, Grapple
+Auto Hardlight Sidearm | 75000 | 1d6 | x2 | 120 ft. | 20 | 10/burst | 3 | E/F | Modern, Energy, Automatic, Burn-through 3
+@ Martial / one / ranged
+Light Repeater | 3000 | 1d8 | 19/x2 | 60 ft. | 10 | - | 4 | P | Modern
+Heavy Automatic Handgun | 75000 | 1d12 | x4 | 80 ft. | 30 | - | 6 | B & P | Modern, Automatic
+Rondo-Class Revolver | 100000 | 1d6 | x3 | 50 ft. | 6 | - | 4 | B & P | Modern
+Autoloader | 50000 | 1d10 | x4 | 80 ft. | 12 | - | 4 | B & P | Modern, Semi-automatic
+Tangle Gun | 20000 | - | - | 30 ft. | 4 | - | 5 | - | Modern
+Breach Pistol | 40000 | 1d10 | x2 | 20 ft. | 6 | - | 5 | B & P | Modern, Scatter
+Auto Hardlight Handgun | 100000 | 1d8 | x2 | 120 ft. | 30 | 10/burst | 4 | E/F | Modern, Energy, Automatic, Burn-through 3
+Hardlight Spreader | 45000 | 1d6 | x2 | 20 ft. | 20 | 1/attack | 4 | E/F | Modern, Energy, Scatter, Burn-through 3
+@ Martial / two / ranged
+Heavy Repeater | 3000 | 2d6 | 19/x2 | 100 ft. | 10 | - | 8 | P | Crude
+Compound Bow (+X) | 10000 | 2d6 | x3 | 110 ft. | - | - | 4 | P | Crude, Strength Rating
+Automatic Rifle | 200000 | 2d8 | x4 | 80 ft. | 40 | - | 16 | B & P | Modern, Automatic, Penetrating 2
+Carbine | 100000 | 2d6 | x4 | 80 ft. | 20 | - | 8 | B & P | Modern, Semi-automatic, Penetrating 2
+Combat Shotgun | 100000 | 1d12 | x2 | 30 ft. | 8 | - | 12 | B & P | Modern, Scatter, Semi-automatic
+Marksman Rifle | 150000 | 2d10 | x4 | 150 ft. | 5 | - | 14 | B & P | Modern, Penetrating 4
+Flamer | 80000 | 2d6 | - | 15-ft. cone | 20 | 2/attack | 20 | F | Modern
+Hardlight Bow | 30000 | 2d6 | x3 | 150 ft. | 30 | 1/attack | 3 | E/F | Modern, Energy, Burn-through 6
+Auto Hardlight Longarm | 250000 | 2d6 | x2 | 120 ft. | 40 | 10/burst | 12 | E/F | Modern, Energy, Automatic, Burn-through 6
+Hardlight Scattergun | 60000 | 1d8 | x2 | 30 ft. | 20 | 1/attack | 8 | E/F | Modern, Energy, Scatter, Burn-through 6
+@ Exotic / light / melee
+Monowire | 1000 | 1d4 | 18/x2 | - | - | - | 1 | S | Modern, Disarm, Grapple, Reach, Trip
+Power Claw | 5000 | 1d6 | 19/x3 | - | 10 | 1/round | 1 | S | Modern, Penetrating 2
+Power Wakizashi | 6000 | 1d6 | 18/x2 | - | 10 | 1/round | 2 | P or S | Modern, Deadly, Penetrating 2
+Kinetic Nunchaku | 3000 | 1d6 | x2 | - | 10 | 1/round | 3 | B | Modern, Monk, Sunder, Penetrating 4
+Hardlight Wire | 25000 | 2d4 | 18/x2 | - | 20 | 1/round | 0 | E/F | Modern, Energy, Reach, Burn-through 3
+Hardlight Wakizashi | 15000 | 2d4 | 18/x2 | - | 10 | 1/round | 1 | E/F | Modern, Energy, Burn-through 3
+Bioglove | 65000 | 2d4 | x2 | - | - | - | 1 | S, P or B | Modern, Bio, Blocking, Deadly, Rare
+Bioslicer | 85000 | 2d4 | 18/x2 | - | - | - | 1 | S | Modern, Bio, Rare
+Biowhip | 85000 | 2d4 | 19/x2 | - | - | - | 1 | S & P | Modern, Bio, Rare
+SIN Weapon (Light) | 250000 | 2d4 | 19/x3 | 20 ft. | 30 | 3/round | 1 | Force | Modern, SIN, Rare
+@ Exotic / one / melee
+Power Katana | 12000 | 1d8 | 18/x2 | - | 10 | 1/round | 2 | S | Modern, Deadly, Penetrating 4
+Hardlight Katana | 15000 | 2d6 | 18/x2 | - | 10 | 1/round | 1 | E/F | Modern, Energy, Deadly, Burn-through 3
+Cryo Hammer | 15000 | 2d6 | 19/x2 | - | 10 | 1/round | 4 | B & C | Modern
+Biomace | 125000 | 2d6 | x4 | - | - | - | 6 | B & P | Modern, Bio, Sunder, Rare
+Biosword | 135000 | 2d6 | 18/x2 | - | - | - | 4 | S | Modern, Bio, Disarm, Rare
+SIN Weapon (Medium) | 250000 | 2d6 | 19/x3 | - | 30 | 3/round | 1 | Force | Modern, SIN, Rare
+@ Exotic / two / melee
+Dual Chainglaive | 11000 | 2d6/2d6 | x3 | - | 20 | 1/round | 0 | S | Modern, Deadly, Disarm, Double
+Massacre Blade | 55000 | 4d6 | x3 | - | 20 | 2/round | 25 | S | Modern, Deadly, Sunder, Unwieldy
+Worldbreaker Greatsword | 235000 | 4d6 | 19/x4 | - | 50 | 10/round | 50 | S & B | Modern, Sunder, Penetrating 6, Unwieldy
+Biocarver | 185000 | 3d6 | 18/x2 | - | - | - | 0 | S | Modern, Bio, Disarm, Rare
+Bioform Dual Glaive | 225000 | 2d6/2d6 | 18/x2 | - | - | - | 0 | S | Modern, Bio, Blocking, Double, Rare
+Biomaul | 165000 | 3d6 | x4 | - | - | - | 0 | B & P | Modern, Bio, Sunder, Rare
+Bioreaper | 175000 | 3d6 | x4 | - | - | - | 0 | S or P | Modern, Bio, Deadly, Rare
+SIN Weapon (Heavy) | 250000 | 3d6 | 19/x3 | - | 30 | 3/round | 1 | Force | Modern, SIN, Rare
+SIN Weapon (Double) | 250000 | 2d6/2d4 | 19/x3 | - | 30 | 6/round | 1 | Force | Modern, Double, SIN, Rare
+@ Exotic / light / ranged
+Disc Launcher | 40000 | 2d4 | 19/x2 | 40 ft. | 6 | - | 3 | S | Modern
+Shuriken Pistol | 3000 | 1d6 | 18/x2 | 60 ft. | 10 | - | 0 | S & P | Modern, Deadly
+Biopistol | 100000 | 2d4 | 18/x2 | 60 ft. | 10 | - | 0 | S & P | Modern, Bio, Rare
+SIN Weapon (Light Firearm) | 250000 | 2d4 | 19/x3 | 60 ft. | 30 | 3/round | 1 | Force | Modern, SIN, Rare
+@ Exotic / one / ranged
+Gyrojet Pistol | 60000 | 1d6 | x3 | 60 ft. | 6 | - | 4 | B & P | Modern
+Seeker Pistol | 120000 | 1d8 | x3 | 60 ft. | 12 | - | 3 | B & P | Modern
+Screamer | 80000 | 2d6 | - | 15-ft. cone | 20 | 2/attack | 4 | So | Modern
+@ Exotic / two / ranged
+Coilgun | 200000 | 2d8 | x3 | 200 ft. | 10 | 1/attack | 14 | P | Modern, Penetrating 6
+Harpoon Gun | 50000 | 2d6 | x3 | 30 ft. | 1 | - | 10 | P | Modern
+Biorifle | 150000 | 2d6 | 18/x2 | 100 ft. | 10 | - | 0 | S & P | Modern, Bio, Rare
+SIN Weapon (Longarm) | 250000 | 2d6 | 19/x3 | 100 ft. | 30 | 3/round | 1 | Force | Modern, SIN, Rare
+@ Heavy / two / melee
+Pile Driver | 150000 | 2d10 | x3 | - | 10 | 1/attack | 35 | B & P | Modern, Heavy, Unwieldy, Sunder, Penetrating 8
+Crusher Claw | 180000 | 2d8 | x2 | - | 10 | 1/attack | 40 | B | Modern, Heavy, Unwieldy, Grapple, Sunder
+Thermic Lance | 160000 | 4d6 | x2 | - | 20 | 2/attack | 30 | F | Modern, Heavy, Unwieldy, Energy, Burn-through 6
+@ Heavy / two / ranged
+Breaching Launcher | 120000 | 3d6 | - | 60 ft. | 4 | - | 20 | F & P | Modern, Heavy, Unwieldy
+Heliolance | 400000 | 2d8 | x2 | 60-ft. line | 40 | 10/attack | 25 | E/F | Modern, Heavy, Unwieldy, Energy, Burn-through 6
+Rail Driver | 300000 | 2d8 | x4 | 150 ft. | 20 | 2/attack | 30 | B & P | Modern, Heavy, Unwieldy, Penetrating 10
+Rotary Cannon | 350000 | 2d10 | x3 | 60 ft. | 200 | 20/burst | 45 | B & P | Modern, Heavy, Unwieldy, Automatic, Penetrating 2
+Seeker Launcher | 500000 | 4d6 | x2 | 120 ft. | 3 | - | 30 | F & P | Modern, Heavy, Unwieldy
+Arc Projector | 450000 | 3d6 | x2 | 30 ft. | 40 | 10/attack | 30 | E | Modern, Heavy, Unwieldy, Energy, Burn-through 6
+Field Mortar | 300000 | 4d6 | - | 500 ft. | 1 | - | 40 | F & P | Modern, Heavy, Unwieldy
+Cryo Cannon | 400000 | 3d6 | - | 30-ft. cone | 40 | 10/attack | 35 | C | Modern, Heavy, Unwieldy

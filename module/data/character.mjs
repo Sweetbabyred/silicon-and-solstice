@@ -152,7 +152,7 @@ export class CharacterData extends foundry.abstract.TypeDataModel {
     const saveBase = { fort: 0, ref: 0, will: 0 };
     let practitionerFromClass = "";
     const classSkillSet = new Set();
-    let bpHD = 0, firstDie = true;
+    let bpHD = 0, firstDie = true, classBP = 0;
     for (const c of classes) {
       const s = c.system;
       const L = s.levels || 0;
@@ -169,6 +169,7 @@ export class CharacterData extends foundry.abstract.TypeDataModel {
       combatTalents += s.combatTalents === "expert" ? L
         : s.combatTalents === "adept" ? L - Math.floor(L / 4)
         : s.combatTalents === "proficient" ? Math.ceil(L / 2) : 0;
+      classBP += L * (s.bpPerRank || 0);
       skillRanks += L * Math.max(1, s.skillsPerRank + mod("int"));
       if (!practitionerFromClass && s.practitioner) practitionerFromClass = s.practitioner;
       for (const [key, on] of Object.entries(s.classSkills ?? {})) if (on) classSkillSet.add(key);
@@ -184,7 +185,7 @@ export class CharacterData extends foundry.abstract.TypeDataModel {
     h.wp.threshold = con.score;
     h.wp.max = Math.max(0, 2 * con.score - 2 * (con.damage + h.burn) - con.drain + h.wp.bonus);
     h.bp.fromHD = Math.floor(bpHD);
-    h.bp.max = Math.max(0, (h.bp.method === "manual" ? h.bp.manual : h.bp.fromHD) + h.bp.bonus + h.bp.perRank * this.rank);
+    h.bp.max = Math.max(0, (h.bp.method === "manual" ? h.bp.manual : h.bp.fromHD) + classBP + h.bp.bonus + h.bp.perRank * this.rank);
     h.regen = Math.max(3, this.rank);
     h.reboots = h.rebootBurn > 0 ? Math.floor(h.burn / h.rebootBurn) : 0;
     h.wounded = h.wp.value <= h.wp.threshold && h.wp.value > 0;

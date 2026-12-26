@@ -410,3 +410,8 @@ body.sns-ui .application input[type="checkbox"]:checked {
 .sns.sheet .skill-table.custom td:nth-child(2) { width: 45%; }
 .sns .custom-skills { margin-top: 12px; }
 .sns.sheet .skill-table.custom input[type="text"] { min-width: 90px; }
+
+/* Compendium text and prices */
+.sns.sheet input[type="number"][name="system.cost"] { width: 84px; }
+.sns.sheet .editor-panel table td { text-align: left; padding: 4px 6px; }
+.sns.sheet .editor-panel table td:first-child { width: 44px; text-align: center; font-family: var(--sns-mono); color: var(--sns-sun); }

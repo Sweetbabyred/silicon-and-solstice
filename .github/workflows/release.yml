@@ -32,9 +32,20 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
 
+      - uses: actions/setup-node@v4
+        if: steps.v.outputs.skip != 'true'
+        with:
+          node-version: 22
+
+      - name: Build and verify the compendiums
+        if: steps.v.outputs.skip != 'true'
+        run: |
+          npm install --no-save --no-audit --no-fund @foundryvtt/foundryvtt-cli@3.0.3
+          node tools/build-packs.mjs
+
       - name: Build the system zip
         if: steps.v.outputs.skip != 'true'
-        run: zip -r silicon-and-solstice.zip system.json README.md module templates styles lang
+        run: zip -r silicon-and-solstice.zip system.json README.md OGL-NOTICE.md module templates styles lang packs
 
       - name: Publish the release
         if: steps.v.outputs.skip != 'true'

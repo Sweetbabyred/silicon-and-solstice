@@ -19,6 +19,18 @@ The whole of Foundry is restyled to match the Silicon & Solstice Wiki: the under
 - The fonts load from Google Fonts, so players need an internet connection to see them; otherwise similar system fonts stand in.
 - Click the **Uplink** indicator in a sheet's header to cycle the network state there (Saturated, Corroded, Dead).
 
+## Compendiums
+
+Open the **Compendium Packs** tab in the sidebar and look in the **Silicon & Solstice** folder. Drag any entry onto a character sheet.
+
+- **Classes:** the twelve classes, with a table of features by Rank. Raise the Rank on the Features tab.
+- **Races:** the five races, with their origin talents. A Human asks which ability score to raise.
+- **Weapons & Ammunition** and **Armor & Shields:** ready to roll or wear. Tick *Worn* for armor on the Combat tab.
+
+After adding a class, press **Rest** once to fill BP and spell points.
+
+To change an entry, edit the files in `tools/content/`, run `python3 tools/generate.py`, and commit the result. The release Action compiles and checks the compendiums.
+
 ## Building a Reclaimer
 
 1. Create an Actor (type **Reclaimer**).
@@ -58,7 +70,7 @@ Tip: build each class, race, weapon and talent once in the **Items** sidebar, th
 ## Not yet (planned)
 
 - NPC, DAEMON and vehicle sheets.
-- Compendiums built from the rules docs.
+- Compendiums for talents, feats, other gear, Hypertech, cybernetics and class features.
 - Hypertech and feat bonuses applied automatically (type them into the Bonus/Misc fields for now).
 
 ## Updating
