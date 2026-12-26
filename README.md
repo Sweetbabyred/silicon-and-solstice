@@ -1,4 +1,4 @@
-# Silicon & Solstice for Foundry VTT (v0.2.0)
+# Silicon & Solstice for Foundry VTT
 
 A from-scratch game system for Foundry VTT V13: a Reclaimer (PC) sheet that does the math and rolls to chat. Built for theater of the mind, so nothing needs targeted tokens.
 

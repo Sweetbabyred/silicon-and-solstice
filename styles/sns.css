@@ -61,7 +61,25 @@
 .sns.sheet select option { background: var(--sns-panel); color: var(--sns-ink); }
 .sns.sheet input:hover, .sns.sheet select:hover { border-color: #4a4370; }
 .sns.sheet input:focus, .sns.sheet select:focus { border-color: var(--sns-sun); outline: none; box-shadow: 0 0 0 1px rgba(242, 176, 67, 0.35); }
-.sns.sheet input[type="checkbox"] { accent-color: var(--sns-sun); width: 14px; height: 14px; margin: 0 3px; }
+/* Checkboxes drawn here, not by Foundry, so an empty box is visible on the dark panels */
+.sns.sheet input[type="checkbox"],
+.sns-dialog input[type="checkbox"],
+body.sns-ui .application input[type="checkbox"] {
+  appearance: none; flex: none; width: 15px; height: 15px; margin: 0 3px; padding: 0; vertical-align: middle; cursor: pointer;
+  background: rgba(255, 255, 255, 0.05) center / 11px no-repeat; border: 1px solid var(--sns-faint); border-radius: 2px;
+}
+.sns.sheet input[type="checkbox"]::before, .sns.sheet input[type="checkbox"]::after,
+.sns-dialog input[type="checkbox"]::before, .sns-dialog input[type="checkbox"]::after,
+body.sns-ui .application input[type="checkbox"]::before, body.sns-ui .application input[type="checkbox"]::after { content: none; }
+.sns.sheet input[type="checkbox"]:hover,
+.sns-dialog input[type="checkbox"]:hover,
+body.sns-ui .application input[type="checkbox"]:hover { border-color: var(--sns-sun); }
+.sns.sheet input[type="checkbox"]:checked,
+.sns-dialog input[type="checkbox"]:checked,
+body.sns-ui .application input[type="checkbox"]:checked {
+  background-color: var(--sns-sun); border-color: var(--sns-sun);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 6.5l2.6 2.6L10 3.4' fill='none' stroke='%23100e18' stroke-width='2'/%3E%3C/svg%3E");
+}
 .sns.sheet input::placeholder { color: var(--sns-faint); }
 .sns.sheet a { color: var(--sns-sun); }
 .sns.sheet a:hover { color: #ffd58a; text-shadow: none; }
@@ -140,8 +158,9 @@
   content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%;
   background: currentColor; box-shadow: 0 0 8px currentColor; margin-right: 6px; vertical-align: 0;
 }
-.sns .uplink.corroded { color: var(--sns-sun); }
-.sns .uplink.dead { color: var(--sns-signal); }
+.sns.sheet a.uplink { color: var(--sns-weave); }
+.sns.sheet a.uplink.corroded { color: var(--sns-sun); }
+.sns.sheet a.uplink.dead { color: var(--sns-signal); }
 .sns .uplink.dead::before { background: transparent; border: 1px solid currentColor; box-shadow: none; }
 
 .sns.sheet .sns-header input.name {
@@ -388,5 +407,6 @@
 
 /* Skill table sizing */
 .sns.sheet .skill-table input[type="number"] { width: 38px; }
-.sns.sheet .skill-table.custom td:nth-child(2) { width: 38%; }
+.sns.sheet .skill-table.custom td:nth-child(2) { width: 45%; }
+.sns .custom-skills { margin-top: 12px; }
 .sns.sheet .skill-table.custom input[type="text"] { min-width: 90px; }

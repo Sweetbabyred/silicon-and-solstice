@@ -95,10 +95,21 @@ Hooks.once("init", () => {
   ]);
 });
 
-/* RIN voice on the pause screen. */
+/**
+ * Pause banner: a line of "// PAUSED" scrolling left, the Banded Star, and a
+ * second line scrolling right. Each line holds two identical halves and moves
+ * by exactly one half, so the loop has no visible seam.
+ */
 Hooks.on("renderGamePause", (app, html) => {
   if (!document.body.classList.contains("sns-ui")) return;
   const root = html instanceof HTMLElement ? html : html?.[0];
-  const caption = root?.querySelector?.("figcaption, .pause-label") ?? document.querySelector("#pause figcaption");
-  if (caption) caption.textContent = "RIN // Session Hold";
+  if (!root) return;
+  root.querySelector(".sns-pause")?.remove();
+  const half = `<span>${"// PAUSED ".repeat(40)}</span>`;
+  const line = dir => `<div class="sns-marquee ${dir}"><div class="sns-marquee-track">${half}${half}</div></div>`;
+  const banner = document.createElement("div");
+  banner.className = "sns-pause";
+  banner.setAttribute("aria-hidden", "true"); // Foundry's own caption stays for screen readers
+  banner.innerHTML = `${line("left")}<div class="sns-star"></div>${line("right")}`;
+  root.append(banner);
 });
