@@ -1,0 +1,39 @@
+<section class="tab kit {{tab.cssClass}}" data-group="primary" data-tab="kit">
+  <div class="two-col">
+    <div class="col">
+      {{#each talentPanels}}
+      <div class="panel">
+        <h3>{{label}} <span class="count">{{count}}</span> <a class="add" data-action="itemCreate" data-type="talent" data-kind="{{kind}}" title="Add"><i class="fa-solid fa-plus"></i></a></h3>
+        {{#each groups}}
+        <div class="sphere-group"><h4>{{sphere}}</h4><ul class="item-list">{{#each items}}{{> "systems/silicon-and-solstice/templates/actor/talent-row.hbs"}}{{/each}}</ul></div>
+        {{else}}<p class="empty-line">None on file. Drag them in from the compendiums.</p>
+        {{/each}}
+      </div>
+      {{/each}}
+    </div>
+    <div class="col">
+      <div class="panel">
+        <h3>Feats and Features <a class="add" data-action="itemCreate" data-type="feat" title="Add a feat"><i class="fa-solid fa-plus"></i></a></h3>
+        <ul class="item-list">{{#each feats}}{{> "systems/silicon-and-solstice/templates/actor/feature-row.hbs"}}{{else}}<li class="empty-line">None on file.</li>{{/each}}</ul>
+      </div>
+      <div class="panel">
+        <h3>Armor and Shields <a class="add" data-action="itemCreate" data-type="armor" title="Add armor"><i class="fa-solid fa-plus"></i></a></h3>
+        <ul class="item-list">{{#each armor}}
+          <li class="item-row" data-item-id="{{id}}" draggable="true"><img src="{{img}}" alt=""><a class="name" data-action="itemEdit">{{name}}</a>
+            <span class="tags"><span class="tag">+{{system.armorBonus}}{{#if system.enhancement}}+{{system.enhancement}}{{/if}}</span></span>
+            <span class="levels">Worn <input type="checkbox" data-item-field="system.equipped" {{checked system.equipped}}></span>
+            <span class="controls"><a data-action="itemEdit" title="Edit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete" title="Delete"><i class="fa-solid fa-trash"></i></a></span></li>
+          {{else}}<li class="empty-line">No armor on file.</li>{{/each}}</ul>
+      </div>
+      <div class="panel">
+        <h3>Gear <a class="add" data-action="itemCreate" data-type="gear" title="Add gear"><i class="fa-solid fa-plus"></i></a></h3>
+        <ul class="item-list">{{#each gear}}
+          <li class="item-row" data-item-id="{{id}}" draggable="true"><img src="{{img}}" alt=""><a class="name" data-action="itemEdit">{{name}}</a>
+            {{#if system.charges.max}}<span class="levels"><input type="number" data-item-field="system.charges.value" value="{{system.charges.value}}" min="0"> / {{system.charges.max}}</span>{{/if}}
+            <span class="controls"><a data-action="itemChat" title="Post to chat"><i class="fa-solid fa-comment"></i></a><a data-action="itemEdit" title="Edit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete" title="Delete"><i class="fa-solid fa-trash"></i></a></span></li>
+          {{else}}<li class="empty-line">Nothing on file.</li>{{/each}}</ul>
+        <div class="form-row"><label>Also carries</label><input type="text" name="system.details.gear" value="{{source.details.gear}}"></div>
+      </div>
+    </div>
+  </div>
+</section>

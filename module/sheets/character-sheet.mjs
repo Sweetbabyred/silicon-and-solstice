@@ -1,60 +1,26 @@
-import { syncClass, pickBudgets, picksIn, spent } from "../documents/class-sync.mjs";
+import { pickBudgets, picksIn, spent } from "../documents/class-sync.mjs";
 import { SNS } from "../config.mjs";
 import { signed } from "../documents/actor.mjs";
-
-const { HandlebarsApplicationMixin, DialogV2 } = foundry.applications.api;
-const { ActorSheetV2 } = foundry.applications.sheets;
+import { SnSActorSheet } from "./base-sheet.mjs";
 
 const T = "systems/silicon-and-solstice/templates/actor";
 
-const TABS = [
-  { id: "main", label: "Record" },
-  { id: "skills", label: "Skills" },
-  { id: "combat", label: "Combat" },
-  { id: "spheres", label: "Spheres" },
-  { id: "gear", label: "Gear" },
-  { id: "features", label: "Features" },
-  { id: "bio", label: "Dossier" }
-];
-
-export class SnSCharacterSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
+export class SnSCharacterSheet extends SnSActorSheet {
 
   static DEFAULT_OPTIONS = {
-    classes: ["sns", "sheet", "actor", "character"],
-    position: { width: 960, height: 860 },
-    window: { resizable: true },
-    form: { submitOnChange: true },
-    actions: {
-      editPortrait: SnSCharacterSheet.#onEditPortrait,
-      rollAbility: SnSCharacterSheet.#onRollAbility,
-      rollSave: SnSCharacterSheet.#onRollSave,
-      rollSkill: SnSCharacterSheet.#onRollSkill,
-      rollCustomSkill: SnSCharacterSheet.#onRollCustomSkill,
-      rollInit: SnSCharacterSheet.#onRollInit,
-      rollCMB: SnSCharacterSheet.#onRollCMB,
-      rollMagic: SnSCharacterSheet.#onRollMagic,
-      attack: SnSCharacterSheet.#onAttack,
-      damage: SnSCharacterSheet.#onDamage,
-      critDamage: SnSCharacterSheet.#onCritDamage,
-      takeDamage: SnSCharacterSheet.#onTakeDamage,
-      heal: SnSCharacterSheet.#onHeal,
-      regen: SnSCharacterSheet.#onRegen,
-      reboot: SnSCharacterSheet.#onReboot,
-      rest: SnSCharacterSheet.#onRest,
-      spendSP: SnSCharacterSheet.#onSpendSP,
-      itemCreate: SnSCharacterSheet.#onItemCreate,
-      itemEdit: SnSCharacterSheet.#onItemEdit,
-      itemDelete: SnSCharacterSheet.#onItemDelete,
-      itemChat: SnSCharacterSheet.#onItemChat,
-      itemToggle: SnSCharacterSheet.#onItemToggle,
-      addCustomSkill: SnSCharacterSheet.#onAddCustomSkill,
-      deleteCustomSkill: SnSCharacterSheet.#onDeleteCustomSkill,
-      addResource: SnSCharacterSheet.#onAddResource,
-      deleteResource: SnSCharacterSheet.#onDeleteResource,
-      cycleNetwork: SnSCharacterSheet.#onCycleNetwork,
-      syncClass: SnSCharacterSheet.#onSyncClass
-    }
+    classes: ["character"],
+    position: { width: 960, height: 860 }
   };
+
+  static SHEET_TABS = [
+    { id: "main", label: "Record" },
+    { id: "skills", label: "Skills" },
+    { id: "combat", label: "Combat" },
+    { id: "spheres", label: "Spheres" },
+    { id: "gear", label: "Gear" },
+    { id: "features", label: "Features" },
+    { id: "bio", label: "Dossier" }
+  ];
 
   static PARTS = {
     header: { template: `${T}/header.hbs` },
@@ -67,17 +33,6 @@ export class SnSCharacterSheet extends HandlebarsApplicationMixin(ActorSheetV2) 
     features: { template: `${T}/features.hbs`, scrollable: [""] },
     bio: { template: `${T}/bio.hbs`, scrollable: [""] }
   };
-
-  tabGroups = { primary: "main" };
-
-  /* -------------------------------------------- */
-
-  _getTabs() {
-    const active = this.tabGroups.primary;
-    return Object.fromEntries(TABS.map(t => [t.id, {
-      ...t, group: "primary", active: t.id === active, cssClass: t.id === active ? "active" : ""
-    }]));
-  }
 
   async _prepareContext(options) {
     const context = await super._prepareContext(options);
@@ -204,6 +159,12 @@ export class SnSCharacterSheet extends HandlebarsApplicationMixin(ActorSheetV2) 
       originTalents: talentGroups("origin"),
       featGroups,
       classFeatures,
+      linked: (actor.linkedUnits ?? []).map(u => {
+        const h = u.system.health;
+        return { id: u.id, name: u.name, img: u.img, kind: u.type === "frame" ? "Exo-frame" : [SNS.companionKinds[u.system.kind], u.system.formLabel].filter(Boolean).join(" · "),
+          bp: h.showBP ? `${h.bp.value}/${h.bp.max}` : "—", vp: h.showVP ? `${h.vp.value}/${h.vp.max}` : "—", wp: h.showWP ? `${h.wp.value}/${h.wp.max}` : "—",
+          flag: h.wrecked ? "Wrecked" : h.dead ? "Down" : h.disrupted ? "Disrupted" : h.wounded ? "Wounded" : "" };
+      }),
       resources,
       rin,
       labels: {
@@ -231,170 +192,5 @@ export class SnSCharacterSheet extends HandlebarsApplicationMixin(ActorSheetV2) 
       }
     });
     return context;
-  }
-
-  async _preparePartContext(partId, context, options) {
-    context = await super._preparePartContext(partId, context, options);
-    context.tab = context.tabs?.[partId];
-    return context;
-  }
-
-  /* -------------------------------------------- */
-
-  async _onRender(context, options) {
-    await super._onRender(context, options);
-
-    // Inline edits of embedded items (class levels, charges, quantity...).
-    for (const el of this.element.querySelectorAll("[data-item-field]")) {
-      el.addEventListener("change", ev => {
-        ev.stopPropagation();
-        const id = el.closest("[data-item-id]")?.dataset.itemId;
-        const item = this.actor.items.get(id);
-        if (!item) return;
-        let value = el.type === "checkbox" ? el.checked : el.value;
-        if (el.type === "number") value = Number.isFinite(el.valueAsNumber) ? el.valueAsNumber : 0;
-        item.update({ [el.dataset.itemField]: value });
-      });
-    }
-
-    // Drag items out of the sheet (to the hotbar or another actor).
-    for (const row of this.element.querySelectorAll("[data-item-id][draggable]")) {
-      row.addEventListener("dragstart", ev => {
-        const item = this.actor.items.get(row.dataset.itemId);
-        if (item) ev.dataTransfer.setData("text/plain", JSON.stringify(item.toDragData()));
-      });
-    }
-
-    // Accept dropped items, unless the base sheet already does.
-    if (!this.#dropBound && typeof ActorSheetV2.prototype._onDropItem !== "function") {
-      this.#dropBound = true;
-      this.element.addEventListener("dragover", ev => ev.preventDefault());
-      this.element.addEventListener("drop", this.#onDropFallback.bind(this));
-    }
-  }
-
-  #dropBound = false;
-
-  async #onDropFallback(event) {
-    if (!this.isEditable) return;
-    const TE = foundry.applications.ux.TextEditor.implementation;
-    const data = TE.getDragEventData(event);
-    if (data?.type !== "Item") return;
-    event.preventDefault();
-    const item = await Item.implementation.fromDropData(data);
-    if (!item || item.parent === this.actor) return;
-    await this.actor.createEmbeddedDocuments("Item", [item.toObject()]);
-  }
-
-  /* -------------------------------------------- */
-  /*  Actions                                     */
-  /* -------------------------------------------- */
-
-  static #item(target) {
-    const id = target.closest("[data-item-id]")?.dataset.itemId;
-    return this.actor.items.get(id);
-  }
-
-  static #onEditPortrait(event, target) {
-    if (!this.isEditable) return;
-    const FP = foundry.applications.apps.FilePicker.implementation;
-    new FP({
-      type: "image",
-      current: this.actor.img,
-      callback: path => this.actor.update({ img: path })
-    }).browse();
-  }
-
-  static #onRollAbility(event, target) { this.actor.rollAbility(target.dataset.key); }
-  static #onRollSave(event, target) { this.actor.rollSave(target.dataset.key); }
-  static #onRollSkill(event, target) { this.actor.rollSkill(target.dataset.key); }
-  static #onRollCustomSkill(event, target) { this.actor.rollCustomSkill(target.dataset.id); }
-  static #onRollInit() { this.actor.rollInitiativeCheck(); }
-  static #onRollCMB() { this.actor.rollCMB(); }
-  static #onRollMagic(event, target) { this.actor.rollMagic(target.dataset.kind); }
-
-  static #onAttack(event, target) {
-    const item = SnSCharacterSheet.#item.call(this, target);
-    if (item) this.actor.rollAttack(item);
-  }
-  static #onDamage(event, target) {
-    const item = SnSCharacterSheet.#item.call(this, target);
-    if (item) this.actor.rollDamage(item);
-  }
-  static #onCritDamage(event, target) {
-    const item = SnSCharacterSheet.#item.call(this, target);
-    if (item) this.actor.rollDamage(item, { critical: true });
-  }
-
-  static #onTakeDamage() { this.actor.damageDialog(); }
-  static #onHeal() { this.actor.healDialog(); }
-  static #onRegen() { this.actor.regenerate(); }
-  static async #onReboot() {
-    const h = this.actor.system.health;
-    if (!h.disrupted) return ui.notifications.warn("You can only Reboot while Disrupted.");
-    const ok = await DialogV2.confirm({
-      window: { title: "Reboot the Barrier?" },
-      content: `<p>Full-round action, provokes attacks of opportunity. BP refills to ${h.bp.max} and Disrupted ends, at the cost of ${h.rebootBurn} Con burn (−${2 * h.rebootBurn} WP).</p>`,
-      rejectClose: false
-    });
-    if (ok) this.actor.reboot();
-  }
-  static #onRest() { this.actor.restDialog(); }
-  static #onSpendSP() { this.actor.spendDialog(); }
-
-  static async #onItemCreate(event, target) {
-    const type = target.dataset.type;
-    const data = { name: `New ${game.i18n.localize(`TYPES.Item.${type}`)}`, type, system: {} };
-    if (target.dataset.kind) data.system.kind = target.dataset.kind;
-    if (target.dataset.category) data.system.category = target.dataset.category;
-    const [item] = await this.actor.createEmbeddedDocuments("Item", [data]);
-    item?.sheet.render({ force: true });
-  }
-  static #onSyncClass(event, target) {
-    const cls = SnSCharacterSheet.#item.call(this, target);
-    if (!cls) return;
-    if (SNS.classPaths[cls.name] && !cls.system.path) ui.notifications.warn(`Choose a ${SNS.classPaths[cls.name].label} for ${cls.name} beside its Rank.`);
-    syncClass(this.actor, cls);
-  }
-  static #onItemEdit(event, target) {
-    SnSCharacterSheet.#item.call(this, target)?.sheet.render({ force: true });
-  }
-  static async #onItemDelete(event, target) {
-    const item = SnSCharacterSheet.#item.call(this, target);
-    if (!item) return;
-    const ok = await DialogV2.confirm({
-      window: { title: `Delete ${item.name}?` },
-      content: `<p>Remove <b>${item.name}</b> from ${this.actor.name}?</p>`,
-      rejectClose: false
-    });
-    if (ok) item.delete();
-  }
-  static #onItemChat(event, target) {
-    SnSCharacterSheet.#item.call(this, target)?.toChat();
-  }
-  static #onItemToggle(event, target) {
-    const item = SnSCharacterSheet.#item.call(this, target);
-    const field = target.dataset.field;
-    if (item && field) item.update({ [field]: !foundry.utils.getProperty(item, field) });
-  }
-
-  static #onAddCustomSkill() {
-    const id = foundry.utils.randomID();
-    this.actor.update({ [`system.customSkills.${id}`]: { name: "Craft (…)", ability: "int", background: true } });
-  }
-  static #onDeleteCustomSkill(event, target) {
-    this.actor.update({ [`system.customSkills.-=${target.dataset.id}`]: null });
-  }
-  static #onCycleNetwork() {
-    const order = Object.keys(SNS.networkStates);
-    const next = order[(order.indexOf(this.actor.system.magic.network) + 1) % order.length];
-    this.actor.update({ "system.magic.network": next });
-  }
-  static #onAddResource() {
-    const id = foundry.utils.randomID();
-    this.actor.update({ [`system.resources.${id}`]: { name: "New resource", value: 0, max: 0 } });
-  }
-  static #onDeleteResource(event, target) {
-    this.actor.update({ [`system.resources.-=${target.dataset.id}`]: null });
   }
 }

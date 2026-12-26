@@ -1,0 +1,27 @@
+<table class="item-table weapons">
+  <thead><tr><th></th><th>Weapon</th><th>Attack</th><th>Damage</th><th>Crit</th><th>Charges</th><th></th></tr></thead>
+  <tbody>
+    {{#each weapons}}
+    <tr data-item-id="{{item.id}}" {{#unless natural}}draggable="true"{{/unless}}>
+      <td class="img"><img src="{{item.img}}" alt=""></td>
+      <td class="name">
+        {{#if natural}}<span class="natural-name">{{item.name}}</span>{{else}}<a data-action="itemEdit">{{item.name}}</a>{{/if}}
+        <div class="sub">{{item.system.damageType}}{{#if item.system.energy}} · touch{{/if}}{{#if item.system.penetrating}} · Pen {{item.system.penetrating}}{{/if}}{{#if item.system.burnThrough}} · BT {{item.system.burnThrough}}{{/if}}{{#if item.system.range}} · {{item.system.range}}{{/if}}{{#if item.system.properties}} · {{item.system.properties}}{{/if}}</div>
+      </td>
+      <td><button type="button" class="roll-btn" data-action="attack" title="Roll attack">{{stats.attackLabel}}</button></td>
+      <td><button type="button" class="roll-btn" data-action="damage" title="Roll damage">{{stats.damageLabel}}</button></td>
+      <td><button type="button" class="roll-btn crit" data-action="critDamage" title="Roll critical damage">{{stats.threat}}</button></td>
+      <td class="charges">{{#if item.system.charges.max}}<input type="number" data-item-field="system.charges.value" value="{{item.system.charges.value}}" min="0"> / {{item.system.charges.max}}{{else}}—{{/if}}</td>
+      <td class="controls">
+        {{#unless natural}}
+        {{#if @root.isFrame}}<a data-action="toggleMount" class="{{#if mounted}}on{{/if}}" title="{{#if mounted}}On a hardpoint. Click to take it off{{else}}Carried. Click to put it on a hardpoint{{/if}}"><i class="fa-solid fa-thumbtack"></i></a>{{/if}}
+        <a data-action="itemEdit" title="Edit"><i class="fa-solid fa-pen"></i></a>
+        <a data-action="itemDelete" title="Delete"><i class="fa-solid fa-trash"></i></a>
+        {{/unless}}
+      </td>
+    </tr>
+    {{else}}
+    <tr><td colspan="7" class="empty">No weapons on file. Drag one in, or use +.</td></tr>
+    {{/each}}
+  </tbody>
+</table>

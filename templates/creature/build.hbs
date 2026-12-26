@@ -1,0 +1,177 @@
+<section class="tab build {{tab.cssClass}}" data-group="primary" data-tab="build">
+  <div class="two-col">
+    <div class="col">
+      {{#if isEnemy}}
+      <div class="panel accent-sun">
+        <h3>Threat Profile</h3>
+        <div class="form-row"><label>Built as</label><select name="system.build">{{selectOptions choices.builds selected=system.build}}</select></div>
+        <p class="hint">{{labels.buildHint}}</p>
+        <div class="details-grid">
+          <div class="form-row"><label>Hit Dice</label><input type="number" name="system.hd" value="{{source.hd}}" min="1" max="40"><span class="hint">d{{system.dieUsed}}</span></div>
+          <div class="form-row"><label>Threat Level</label><input type="text" class="short" name="system.tl" value="{{source.tl}}" placeholder="{{system.threatAuto}}"></div>
+          <div class="form-row"><label>Size</label><select name="system.size">{{selectOptions config.sizes selected=system.size labelAttr="label"}}</select></div>
+          <div class="form-row"><label>Hit Die</label><input type="number" name="system.die" value="{{source.die}}" min="0"><span class="hint">0 = auto</span></div>
+        </div>
+        <div class="form-row"><label>Barrier</label><select name="system.barrier">{{selectOptions choices.barriers selected=system.barrier}}</select></div>
+        <div class="form-row"><label>Adjustment</label><select name="system.adjustment">{{selectOptions choices.adjustments selected=system.adjustment}}</select></div>
+        <div class="details-grid">
+          <div class="form-row"><label>Type</label><input type="text" name="system.details.type" value="{{source.details.type}}" placeholder="humanoid (human)"></div>
+          <div class="form-row"><label>Alignment</label><input type="text" name="system.details.alignment" value="{{source.details.alignment}}"></div>
+        </div>
+        <p class="hint">At {{system.hd}} HD: {{system.feats}} feats{{#if system.talentBudget.combat}}, {{system.talentBudget.combat}} combat talents{{/if}}{{#if system.talentBudget.magic}}, {{system.talentBudget.magic}} magic talents{{/if}}.</p>
+      </div>
+      {{/if}}
+
+      {{#if isCompanion}}
+      <div class="panel accent-sun">
+        <h3>Registration</h3>
+        <div class="form-row"><label>Kind</label><select name="system.kind">{{selectOptions choices.kinds selected=system.kind}}</select></div>
+        {{#if choices.forms}}<div class="form-row"><label>{{labels.form}}</label><select name="system.form">{{selectOptions choices.forms selected=system.formKey}}</select></div>{{/if}}
+        {{#if choices.classes}}<div class="form-row"><label>{{labels.cls}}</label><select name="system.cls">{{selectOptions choices.classes selected=system.clsKey}}</select></div>{{/if}}
+        {{#if labels.wild}}<div class="form-row"><label>Its +4 goes to</label><select name="system.wild">{{selectOptions choices.wild selected=system.wild}}</select></div>{{/if}}
+        {{#if choices.sizes}}<div class="form-row"><label>Size</label><select name="system.size">{{selectOptions choices.sizes selected=system.sizeKey}}</select></div>{{/if}}
+        <div class="form-row"><label>Owner</label><select name="system.owner">{{selectOptions choices.owners selected=system.owner}}</select>{{#if owner}}<a class="open-link" data-action="openActor" data-actor-id="{{owner.id}}" title="Open {{owner.name}}"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>{{/if}}</div>
+        <div class="form-row"><label>{{labels.level}}</label>{{#if system.level.linked}}<span class="derived strong">{{system.level.used}}</span>{{else}}<input type="number" name="system.level.value" value="{{source.level.value}}" min="1" max="20">{{/if}}
+          {{#if labels.from}}<label class="check {{#if system.level.auto}}on{{/if}}"><input type="checkbox" name="system.level.auto" {{checked system.level.auto}}> Follow owner</label>{{/if}}</div>
+        {{#if labels.from}}<p class="hint">{{labels.from}}.</p>{{/if}}
+        <p class="hint">At {{system.rank}} HD: {{system.feats}} feats, {{system.skillRanks}} skill ranks{{#if system.combatTalents}}, {{system.combatTalents}} combat talents{{/if}}{{#if system.magicTalents}}, {{system.magicTalents}} magic talents{{/if}}{{#if system.increases}}, and {{system.increases}} ability point{{#unless (eq system.increases 1)}}s{{/unless}} to add under Bonus{{/if}}.</p>
+        {{#if system.applied.length}}<p class="hint">Counted from talents and mods: {{labels.applied}}.</p>{{/if}}
+      </div>
+      {{/if}}
+
+      <div class="panel">
+        <h3>Ability Scores</h3>
+        <table class="abilities">
+          <thead><tr><th></th><th>{{labels.base}}</th><th>Bonus</th><th title="From its build, talents and Hit Dice">Auto</th><th title="Ability damage (burn is tracked with its pools)">Dmg</th><th>Score</th><th>Mod</th></tr></thead>
+          <tbody>
+            {{#each abilities}}
+            <tr>
+              <th>{{label}}</th>
+              <td>{{#if fixed}}<span class="derived">{{fixedLabel}}</span>{{else}}<input type="number" name="system.abilities.{{key}}.base" value="{{src.base}}" min="0" placeholder="—">{{/if}}</td>
+              <td><input type="number" name="system.abilities.{{key}}.bonus" value="{{src.bonus}}"></td>
+              <td class="derived">{{#if add}}{{snsSigned add}}{{else}}—{{/if}}</td>
+              <td><input type="number" name="system.abilities.{{key}}.damage" value="{{src.damage}}" min="0"></td>
+              <td class="derived strong">{{total}}</td>
+              <td class="mod">{{modLabel}}</td>
+            </tr>
+            {{/each}}
+          </tbody>
+        </table>
+        <p class="hint">Leave a score empty for “—”.</p>
+      </div>
+
+      <div class="panel">
+        <h3>Saving Throws</h3>
+        <table class="saves">
+          <thead><tr><th></th><th>Total</th><th>Rate</th><th>Base</th><th>Ability</th><th>Misc</th></tr></thead>
+          <tbody>{{#each saves}}
+            <tr><th>{{label}}</th><td class="mod">{{totalLabel}}</td>
+              <td><select name="system.attributes.saves.{{key}}.good">{{selectOptions @root.choices.saveRates selected=good}}</select></td>
+              <td class="derived">{{base}}</td><td class="derived">{{ability}}</td>
+              <td><input type="number" name="system.attributes.saves.{{key}}.bonus" value="{{bonus}}"></td></tr>{{/each}}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="panel">
+        <h3>Pools</h3>
+        <table class="saves pools">
+          <thead><tr><th></th><th>Max</th><th>Bonus</th><th title="Leave empty to let the sheet work it out">Set to</th></tr></thead>
+          <tbody>{{#each pools}}
+            <tr><th>{{label}}</th><td class="mod">{{max}}</td>
+              <td><input type="number" name="system.health.{{key}}.bonus" value="{{src.bonus}}"></td>
+              <td><input type="number" name="system.health.{{key}}.override" value="{{src.override}}" min="0" placeholder="auto"></td></tr>{{/each}}
+          </tbody>
+        </table>
+        <div class="form-row"><label>BP regeneration</label><input type="number" name="system.health.regenOverride" value="{{source.health.regenOverride}}" min="0" placeholder="auto"><span class="hint">Now {{system.health.regen}} a round</span></div>
+        <p class="hint">A Toughness feat on this sheet already adds +1 WP per Hit Die.</p>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="panel">
+        <h3>Defense and Movement</h3>
+        <table class="ac-table">
+          <tbody>
+            <tr><th>Armor</th><td><input type="number" name="system.attributes.ac.armorBase" value="{{source.attributes.ac.armorBase}}"></td><th>Shield</th><td><input type="number" name="system.attributes.ac.shieldBase" value="{{source.attributes.ac.shieldBase}}"></td></tr>
+            <tr><th>Natural{{#if system.attributes.ac.naturalAuto}} <small>+{{system.attributes.ac.naturalAuto}}</small>{{/if}}</th><td><input type="number" name="system.attributes.ac.natural" value="{{source.attributes.ac.natural}}"></td><th>Max Dex</th><td><input type="number" name="system.attributes.ac.maxDex" value="{{source.attributes.ac.maxDex}}" min="0" placeholder="—"></td></tr>
+            <tr><th>Deflection</th><td><input type="number" name="system.attributes.ac.deflection" value="{{source.attributes.ac.deflection}}"></td><th>Dodge</th><td><input type="number" name="system.attributes.ac.dodge" value="{{source.attributes.ac.dodge}}"></td></tr>
+            <tr><th>Misc AC</th><td><input type="number" name="system.attributes.ac.misc" value="{{source.attributes.ac.misc}}"></td><th>Initiative</th><td><input type="number" name="system.attributes.init.bonus" value="{{source.attributes.init.bonus}}"></td></tr>
+            <tr><th>BAB</th><td><input type="number" name="system.attributes.bab.bonus" value="{{source.attributes.bab.bonus}}"></td><th>CMB</th><td><input type="number" name="system.attributes.cmb.bonus" value="{{source.attributes.cmb.bonus}}"></td></tr>
+            <tr><th>CMD</th><td><input type="number" name="system.attributes.cmd.bonus" value="{{source.attributes.cmd.bonus}}"></td><th>Speed</th><td>{{#if fixedSpeed}}<input type="number" name="system.attributes.speed.bonus" value="{{source.attributes.speed.bonus}}">{{else}}<input type="number" name="system.attributes.speed.base" value="{{source.attributes.speed.base}}" min="0" step="5">{{/if}}</td></tr>
+          </tbody>
+        </table>
+        <div class="form-row"><label>Counts vs. touch</label>
+          <label class="check {{#if system.attributes.ac.touchArmor}}on{{/if}}"><input type="checkbox" name="system.attributes.ac.touchArmor" {{checked system.attributes.ac.touchArmor}}> Armor</label>
+          <label class="check {{#if system.attributes.ac.touchShield}}on{{/if}}"><input type="checkbox" name="system.attributes.ac.touchShield" {{checked system.attributes.ac.touchShield}}> Shield</label></div>
+        <p class="hint">Worn armor and shields from the Talents &amp; Gear tab count too; the better one applies.{{#if fixedSpeed}} Its body sets its speed: type only a bonus.{{/if}}</p>
+        <div class="form-row"><label>BAB rate</label><select name="system.attributes.bab.progression">{{selectOptions choices.babRates selected=system.attributes.bab.progression}}</select></div>
+        <div class="form-row"><label>Natural attacks</label><label class="check {{#if system.attributes.finesse}}on{{/if}}"><input type="checkbox" name="system.attributes.finesse" {{checked system.attributes.finesse}}> Use Dex when it is better</label></div>
+        <div class="form-row"><label>Other movement</label><input type="text" name="system.attributes.speed.notes" value="{{source.attributes.speed.notes}}" placeholder="climb 30 ft."></div>
+        <div class="form-row"><label>CMD notes</label><input type="text" name="system.attributes.cmd.notes" value="{{source.attributes.cmd.notes}}" placeholder="+4 vs. trip"></div>
+        <div class="form-row"><label>DR &amp; resistances</label><input type="text" name="system.attributes.resistances" value="{{source.attributes.resistances}}" placeholder="DR 5/Modern"></div>
+        <div class="form-row"><label>Immunities</label><input type="text" name="system.attributes.immunities" value="{{source.attributes.immunities}}"></div>
+        <div class="form-row"><label>Senses</label><input type="text" name="system.attributes.senses" value="{{source.attributes.senses}}" placeholder="darkvision 60 ft."></div>
+      </div>
+
+      <div class="panel">
+        <h3>Skills</h3>
+        <table class="skill-table custom compact">
+          <thead><tr><th>Skill</th><th>Ability</th><th>Ranks</th><th title="Class skill">CS</th><th>Misc</th><th>Total</th><th></th></tr></thead>
+          <tbody>{{#each skills}}
+            <tr><td class="name"><input type="text" name="system.customSkills.{{id}}.name" value="{{name}}"></td>
+              <td><select name="system.customSkills.{{id}}.ability">{{selectOptions @root.choices.skillAbilities selected=ability}}</select></td>
+              <td><input type="number" name="system.customSkills.{{id}}.ranks" value="{{ranks}}" min="0"></td>
+              <td><input type="checkbox" name="system.customSkills.{{id}}.classSkill" {{checked classSkill}}></td>
+              <td><input type="number" name="system.customSkills.{{id}}.misc" value="{{misc}}"></td>
+              <td class="mod">{{totalLabel}}</td>
+              <td><a class="delete" data-action="deleteCustomSkill" data-id="{{id}}" title="Remove"><i class="fa-solid fa-trash"></i></a></td></tr>
+            {{else}}<tr><td colspan="7" class="empty">No skills on file.</td></tr>{{/each}}
+          </tbody>
+        </table>
+        <div class="form-row add-skill"><select>{{selectOptions choices.skills selected=""}}</select><button type="button" class="mini" data-action="addSkill"><i class="fa-solid fa-plus"></i> Add</button></div>
+        <p class="hint">To copy a finished total, set the ability to “—” and type it under Misc.</p>
+      </div>
+
+      <div class="panel">
+        <h3>Casting</h3>
+        <div class="details-grid">
+          <div class="form-row"><label>Magic</label><select name="system.magic.type">{{selectOptions choices.magicTypes selected=system.magic.type}}</select></div>
+          {{#unless isGhost}}
+          <div class="form-row"><label>Ability</label><select name="system.magic.ability">{{selectOptions choices.mental selected=system.magic.ability}}</select></div>
+          <div class="form-row"><label>Caster level</label><select name="system.magic.casting">{{selectOptions choices.casting selected=system.magic.casting}}</select></div>
+          {{/unless}}
+          <div class="form-row"><label>Bonus CL</label><input type="number" name="system.magic.clBonus" value="{{source.magic.clBonus}}"></div>
+          <div class="form-row"><label>Bonus DC</label><input type="number" name="system.magic.dcBonus" value="{{source.magic.dcBonus}}"></div>
+          {{#unless isGhost}}
+          <div class="form-row"><label>Bonus SP</label><input type="number" name="system.magic.sp.bonus" value="{{source.magic.sp.bonus}}"></div>
+          <div class="form-row"><label>Set SP to</label><input type="number" name="system.magic.sp.override" value="{{source.magic.sp.override}}" min="0" placeholder="auto"></div>
+          <div class="form-row"><label>Drawbacks</label><select name="system.magic.leftover" data-dtype="Number">{{selectOptions choices.leftover selected=system.magic.leftover}}</select></div>
+          {{/unless}}
+        </div>
+        <div class="form-row"><label>Tradition</label><input type="text" name="system.magic.tradition" value="{{source.magic.tradition}}"></div>
+        <div class="form-row tall"><label>Spheres</label><textarea name="system.magic.notes" rows="2" placeholder="Ruin (Ruin Blast; Arc, Pulse)">{{source.magic.notes}}</textarea></div>
+      </div>
+
+      <div class="panel">
+        <h3>Martial Training</h3>
+        <div class="form-row"><label>Tradition</label><input type="text" name="system.martial.tradition" value="{{source.martial.tradition}}"></div>
+        <div class="form-row"><label>Practitioner</label><select name="system.martial.ability">{{selectOptions choices.abilities selected=system.martial.ability}}</select><span class="hint">DC {{system.martial.dc}}</span></div>
+        <div class="form-row"><label>Bonus DC</label><input type="number" name="system.martial.dcBonus" value="{{source.martial.dcBonus}}"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h3>Special Abilities <a class="add" data-action="addSpecial" title="Add an ability"><i class="fa-solid fa-plus"></i></a></h3>
+    {{#each specials}}
+    <div class="special-edit">
+      <input type="text" name="system.specials.{{id}}.name" value="{{name}}" placeholder="Name">
+      <input type="text" class="short" name="system.specials.{{id}}.kind" value="{{kind}}" placeholder="Ex, Sp, Su">
+      <a class="delete" data-action="deleteSpecial" data-id="{{id}}" title="Remove"><i class="fa-solid fa-trash"></i></a>
+      <textarea name="system.specials.{{id}}.text" rows="3">{{text}}</textarea>
+    </div>
+    {{else}}<p class="empty-line">No special abilities on file.</p>
+    {{/each}}
+  </div>
+</section>

@@ -1,0 +1,83 @@
+<section class="tab main {{tab.cssClass}}" data-group="primary" data-tab="main">
+  <div class="score-strip">
+    {{#each abilities}}<div class="rollable" data-action="rollAbility" data-key="{{key}}" title="Roll {{label}} check"><label>{{abbr}}</label><span>{{modLabel}}</span><small>{{total}}</small></div>{{/each}}
+    {{#each saves}}<div class="rollable save" data-action="rollSave" data-key="{{key}}" title="Roll {{label}} save"><label>{{abbr}}</label><span>{{totalLabel}}</span><small>save</small></div>{{/each}}
+  </div>
+
+  <div class="two-col wide-right">
+    <div class="col">
+      {{> "systems/silicon-and-solstice/templates/creature/health.hbs"}}
+
+      <div class="panel">
+        <h3>Defense</h3>
+        <dl class="lines">
+          <dt>AC</dt><dd>{{system.attributes.ac.total}}, touch {{system.attributes.ac.touch}}, flat-footed {{system.attributes.ac.flat}}{{#if system.attributes.ac.breakdown}} <small>({{system.attributes.ac.breakdown}})</small>{{/if}}</dd>
+          <dt>CMB / CMD</dt><dd><a class="rollable" data-action="rollCMB">{{labels.cmb}}</a> / {{system.attributes.cmd.total}}{{#if system.attributes.cmd.notes}} <small>({{system.attributes.cmd.notes}})</small>{{/if}}</dd>
+          <dt>Speed</dt><dd>{{system.attributes.speed.line}}</dd>
+          {{#each defenses}}<dt>{{label}}</dt><dd>{{text}}</dd>{{/each}}
+        </dl>
+      </div>
+
+      {{#if skills.length}}
+      <div class="panel">
+        <h3>Skills</h3>
+        <div class="skill-chips">{{#each skills}}<a class="rollable" data-action="rollCustomSkill" data-id="{{id}}">{{name}} <b>{{totalLabel}}</b></a>{{/each}}</div>
+      </div>
+      {{/if}}
+    </div>
+
+    <div class="col">
+      <div class="panel accent-sun">
+        <h3>Attacks <a class="add" data-action="itemCreate" data-type="weapon" title="Add a weapon"><i class="fa-solid fa-plus"></i></a></h3>
+        {{> "systems/silicon-and-solstice/templates/creature/attacks.hbs"}}
+        {{#if labels.fullAttack}}<p class="hint">{{labels.fullAttack}}</p>{{/if}}
+      </div>
+
+      {{#if system.magic.has}}
+      <div class="panel {{#if (eq system.magic.type "radiation")}}accent-rad{{else}}accent-weave{{/if}}">
+        <h3>Spherecasting</h3>
+        <div class="glance five">
+          <div><label>CL</label><span>{{system.magic.cl}}</span></div>
+          <div class="rollable" data-action="rollMagic" data-kind="msb" title="Magic skill check"><label>MSB</label><span>{{snsSigned system.magic.msb}}</span></div>
+          <div><label>MSD</label><span>{{system.magic.msd}}</span></div>
+          <div><label>DC</label><span>{{system.magic.dc}}</span></div>
+          <div class="rollable" data-action="rollMagic" data-kind="concentration" title="Concentration check"><label>Conc.</label><span>{{snsSigned system.magic.concentration}}</span></div>
+        </div>
+        {{#if system.magic.sp.max}}
+        <div class="sp-row"><label>Spell points</label><input type="number" name="system.magic.sp.value" value="{{system.magic.sp.value}}"> / {{system.magic.sp.max}}
+          <button type="button" data-action="spendSP" {{#unless system.magic.sp.value}}disabled{{/unless}}><i class="fa-solid fa-bolt"></i> Spend</button></div>
+        {{/if}}
+        {{#if system.magic.notes}}<p class="stat-text">{{system.magic.notes}}</p>{{/if}}
+        {{#if isGhost}}<p class="hint">It casts from the pool it shares with its Echo.</p>{{/if}}
+      </div>
+      {{/if}}
+
+      {{#if showMartial}}
+      <div class="panel accent-martial">
+        <h3>Martial</h3>
+        <dl class="lines">
+          <dt>Tradition</dt><dd>{{#if system.martial.tradition}}{{system.martial.tradition}}{{else}}—{{/if}}</dd>
+          <dt>DC</dt><dd>{{system.martial.dc}} <small>(practitioner {{labels.practitioner}})</small></dd>
+          <dt>Focus</dt><dd><input type="checkbox" name="system.martial.focus" {{checked system.martial.focus}}></dd>
+        </dl>
+      </div>
+      {{/if}}
+
+      {{#if specials.length}}
+      <div class="panel">
+        <h3>Special Abilities</h3>
+        {{#each specials}}
+        <div class="special"><a data-action="specialChat" data-id="{{id}}" title="Post to chat"><b>{{name}}</b>{{#if kind}} ({{kind}}){{/if}} <i class="fa-solid fa-comment"></i></a><p class="stat-text">{{text}}</p></div>
+        {{/each}}
+      </div>
+      {{/if}}
+
+      {{#if tactics.length}}
+      <div class="panel">
+        <h3>Tactics</h3>
+        <dl class="lines">{{#each tactics}}<dt>{{label}}</dt><dd>{{text}}</dd>{{/each}}</dl>
+      </div>
+      {{/if}}
+    </div>
+  </div>
+</section>

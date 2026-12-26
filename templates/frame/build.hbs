@@ -1,0 +1,47 @@
+<section class="tab build {{tab.cssClass}}" data-group="primary" data-tab="build">
+  <div class="two-col">
+    <div class="col">
+      <div class="panel accent-sun">
+        <h3>Chassis</h3>
+        {{#if system.built}}<p class="hint">Built by {{pilot.name}}: it grows with their Ironclad Rank ({{system.rank}}), and their archetypes and mods count here.</p>
+        {{else}}<div class="form-row"><label>Rating</label><input type="number" name="system.rating" value="{{source.rating}}" min="1" max="20"><span class="hint">With an Ironclad pilot, their Rank</span></div>{{/if}}
+        <div class="form-row"><label>Pattern</label><input type="text" name="system.details.pattern" value="{{source.details.pattern}}"></div>
+        <div class="form-row"><label>Origin</label><input type="text" name="system.details.origin" value="{{source.details.origin}}" placeholder="Salvage yard, maker, contract..."></div>
+        <div class="form-row"><label>Size</label><select name="system.size">{{selectOptions choices.sizes selected=system.size}}</select></div>
+        <div class="form-row"><label>Electronics</label><select name="system.details.network">{{selectOptions choices.network selected=system.details.network}}</select></div>
+        <h4>Scores that replace the pilot's</h4>
+        <div class="form-row"><label>Strength</label><input type="number" name="system.scores.str" value="{{source.scores.str}}" min="0" placeholder="—"></div>
+        <div class="form-row"><label>Dexterity</label><input type="number" name="system.scores.dex" value="{{source.scores.dex}}" min="0" placeholder="—"></div>
+        <p class="hint">Leave empty to use the pilot's own.</p>
+      </div>
+    </div>
+    <div class="col">
+      <div class="panel">
+        <h3>Tuning and Adjustments</h3>
+        <div class="form-row"><label>Armor tuning</label><input type="number" name="system.attributes.ac.enhancement" value="{{source.attributes.ac.enhancement}}" min="0"><span class="hint">Enhancement bonus</span></div>
+        <div class="form-row"><label>Slam tuning</label><input type="number" name="system.attributes.slam.enhancement" value="{{source.attributes.slam.enhancement}}" min="0"><span class="hint">Tuned separately</span></div>
+        <div class="form-row"><label>Bonus armor</label><input type="number" name="system.attributes.ac.armorBonus" value="{{source.attributes.ac.armorBonus}}"></div>
+        <div class="form-row"><label>Bonus max Dex</label><input type="number" name="system.attributes.ac.maxDexBonus" value="{{source.attributes.ac.maxDexBonus}}"></div>
+        <div class="form-row"><label>Misc AC</label><input type="number" name="system.attributes.ac.misc" value="{{source.attributes.ac.misc}}"></div>
+        <div class="form-row"><label>Bonus BP</label><input type="number" name="system.health.bp.bonus" value="{{source.health.bp.bonus}}"></div>
+        <div class="form-row"><label>Bonus regen</label><input type="number" name="system.health.regenBonus" value="{{source.health.regenBonus}}"></div>
+        <div class="form-row"><label>Bonus charges</label><input type="number" name="system.core.bonus" value="{{source.core.bonus}}"></div>
+        <div class="form-row"><label>Bonus mod points</label><input type="number" name="system.modPoints" value="{{source.modPoints}}"></div>
+        <div class="form-row"><label>Extra hardpoints</label><input type="number" name="system.hardpoints" value="{{source.hardpoints}}" min="0"></div>
+        <div class="form-row"><label>Bonus speed</label><input type="number" name="system.attributes.speed.bonus" value="{{source.attributes.speed.bonus}}"></div>
+        <div class="form-row"><label>CMB / CMD</label><input type="number" name="system.attributes.cmb.bonus" value="{{source.attributes.cmb.bonus}}"><input type="number" name="system.attributes.cmd.bonus" value="{{source.attributes.cmd.bonus}}"></div>
+        <div class="form-row"><label>Craft (mechanical)</label><input type="number" name="system.craft" value="{{source.craft}}" placeholder="auto"><span class="hint">Now {{snsSigned system.reboot.mod}}, {{system.reboot.source}}</span></div>
+        <div class="form-row"><label>Other movement</label><input type="text" name="system.attributes.speed.notes" value="{{source.attributes.speed.notes}}"></div>
+        <div class="form-row"><label>Resistances</label><input type="text" name="system.attributes.resistances" value="{{source.attributes.resistances}}"></div>
+      </div>
+      <div class="panel">
+        <h3>Shields and Cargo <a class="add" data-action="itemCreate" data-type="armor" data-category="shield" title="Add a shield"><i class="fa-solid fa-plus"></i></a></h3>
+        <ul class="item-list">{{#each cargo}}
+          <li class="item-row" data-item-id="{{id}}" draggable="true"><img src="{{img}}" alt=""><a class="name" data-action="itemEdit">{{name}}</a>
+            {{#if (eq type "armor")}}<span class="levels">Ready <input type="checkbox" data-item-field="system.equipped" {{checked system.equipped}}></span>{{/if}}
+            <span class="controls"><a data-action="itemEdit" title="Edit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete" title="Delete"><i class="fa-solid fa-trash"></i></a></span></li>
+          {{else}}<li class="empty-line">Nothing stowed.</li>{{/each}}</ul>
+      </div>
+    </div>
+  </div>
+</section>

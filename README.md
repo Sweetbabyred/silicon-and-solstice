@@ -1,6 +1,6 @@
 # Silicon & Solstice for Foundry VTT
 
-A from-scratch game system for Foundry VTT V13: a Reclaimer (PC) sheet that does the math and rolls to chat. Built for theater of the mind, so nothing needs targeted tokens.
+A from-scratch game system for Foundry VTT V13: sheets for Reclaimers (PCs), enemies, companions and exo-frames that do the math and roll to chat. Built for theater of the mind, so nothing needs targeted tokens.
 
 ## Installing on Molten Hosting
 
@@ -77,10 +77,38 @@ Tip: build each class, race, weapon and talent once in the **Items** sidebar, th
 - **Weapons:** attack (auto-confirms threats, spends per-attack charges), damage, and critical damage with the WP reminder.
 - Click any ability, save, skill, initiative, CMB, MSB or concentration to roll it.
 
+## Enemies
+
+Create an Actor of type **Enemy**. The **Stat Block** tab is what you run it from; the **Build** tab is where you set it up.
+
+- Pick what it is **built as** (Trooper, Operator, Weaver, DAEMON, Aberration, Husk or Custom) and its **Hit Dice**. BAB, saves, BP or VP, WP and Threat Level follow. Aberrations choose two good saves under Saving Throws.
+- Choose its **Barrier**: none, a Barrier Matrix, or a bootleg one (3 BP a round, 3 burn a Reboot). DAEMONs pay for a Reboot in WP.
+- **Veteran** and **Green** move it one step up or down without touching the numbers you typed.
+- Anything can be typed over: set a pool or a regeneration rate outright, or add to any line under Bonus or Misc.
+- Drag in weapons, armor, feats and talents. Skills, tactics and special abilities have their own places, and a special ability's name posts it to chat.
+- **Reset** puts every pool back to full. An enemy's damage, healing and Reboot cards go to the GM alone.
+
+## Companions
+
+Create an Actor of type **Companion**, choose its kind, and set its **Owner**. It grows as its owner does, or you can type its Hit Dice.
+
+- **DAEMON** and **Progeny creature:** choose a frame or body and a class or strain. Its scores, natural armor, pools and natural weapons fill in. Drag its (frame) or (body) talents onto it: the ones that change its size, scores, armor, speed or weapons are counted.
+- **Echo's ghost:** choose its persona and form. The table by Rank is built in, and ghost mods on the Echo's own sheet count. It has only BP: at 0 it collapses into Ride, and past that it can scatter.
+- **Crew member** and **animal companion:** type their scores. The rest follows their profession, or their owner.
+- When the owner **rests**, their companions and frames recover too. The owner's Combat tab lists them.
+
+## Exo-frames
+
+Create an Actor of type **Exo-Frame** and link its **pilot**. With an Ironclad pilot, the frame grows with their Rank and reads their mods and archetypes; for anyone else, set its rating.
+
+- **Damage** strikes the frame's BP first, crits included, then carries on to the pilot's sheet. Tick **Brace** to spend a charge and stop it there.
+- **Reboot** rolls Craft (mechanical) against DC 10 + Rank. **Servo Surge**, **Spend**, **Battery** and **Service** run the power core.
+- Attacks, saves and AC are the pilot's numbers inside the frame. Pin a weapon to count it against the hardpoints and add bonuses for mounted weapons.
+- The Ironclad's own trackers for Frame BP and Core charges stay in step with the frame.
+
 ## Not yet (planned)
 
-- NPC, DAEMON and vehicle sheets.
-- Exo-Frames, once they are ready for players.
+- Vehicle sheets.
 - Skill-specific armor check penalties, and class spheres that use full Rank as caster level.
 - Hypertech and feat bonuses applied automatically (type them into the Bonus/Misc fields for now).
 

@@ -1,0 +1,20 @@
+<header class="sns-header">
+  <figure class="portrait-frame"><img src="{{actor.img}}" alt="{{actor.name}}" data-action="editPortrait" title="Change portrait"></figure>
+  <div class="identity">
+    <div class="procline">
+      <span class="proc">{{rin.proc}}</span>
+      {{#if rin.network}}<a class="uplink {{rin.network.cls}}" data-action="cycleNetwork" title="Network state here (click to change)">{{rin.network.label}}</a>{{/if}}
+    </div>
+    <input class="name" type="text" name="name" value="{{actor.name}}" placeholder="Name">
+    <div class="chips">{{#each rin.chips}}<span class="chip {{cls}}">{{label}}</span>{{/each}}</div>
+    <div class="quick-stats flow">
+      {{#if system.health.showWP}}<div class="stat wp" title="Wound Points (threshold {{system.health.wp.threshold}})"><label>WP</label><span>{{system.health.wp.value}}<small>/{{system.health.wp.max}}</small></span></div>{{/if}}
+      {{#if system.health.showBP}}<div class="stat bp" title="Barrier Points"><label>BP</label><span>{{system.health.bp.value}}<small>/{{system.health.bp.max}}</small>{{#if system.health.bp.temp}}<small class="temp"> +{{system.health.bp.temp}}</small>{{/if}}</span></div>{{/if}}
+      {{#if system.health.showVP}}<div class="stat vp" title="Vigor Points"><label>VP</label><span>{{system.health.vp.value}}<small>/{{system.health.vp.max}}</small></span></div>{{/if}}
+      <div class="stat" title="{{system.attributes.ac.breakdown}}"><label>AC · T · FF</label><span>{{system.attributes.ac.total}}<small> {{system.attributes.ac.touch}} · {{system.attributes.ac.flat}}</small></span></div>
+      <div class="stat rollable" data-action="rollInit" title="Roll initiative"><label>Init</label><span>{{labels.init}}</span></div>
+      <div class="stat"><label>Speed</label><span>{{system.attributes.speed.total}}<small> ft</small></span></div>
+      <div class="stat"><label>BAB</label><span>{{labels.bab}}</span></div>
+    </div>
+  </div>
+</header>

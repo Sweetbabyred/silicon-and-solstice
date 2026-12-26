@@ -1,0 +1,16 @@
+<header class="sns-header">
+  <figure class="portrait-frame"><img src="{{actor.img}}" alt="{{actor.name}}" data-action="editPortrait" title="Change portrait"></figure>
+  <div class="identity">
+    <div class="procline"><span class="proc">{{rin.proc}}</span></div>
+    <input class="name" type="text" name="name" value="{{actor.name}}" placeholder="Name">
+    <div class="chips">{{#each rin.chips}}<span class="chip {{cls}}">{{label}}</span>{{/each}}</div>
+    <div class="quick-stats flow">
+      <div class="stat bp" title="The frame's own Barrier"><label>Frame BP</label><span>{{system.health.bp.value}}<small>/{{system.health.bp.max}}</small>{{#if system.health.bp.temp}}<small class="temp"> +{{system.health.bp.temp}}</small>{{/if}}</span></div>
+      <div class="stat core" title="Power core charges"><label>Core</label><span>{{system.core.value}}<small>/{{system.core.max}}</small></span></div>
+      <div class="stat" title="AC / touch / flat-footed, with this pilot"><label>AC · T · FF</label><span>{{system.attributes.ac.total}}<small> {{system.attributes.ac.touch}} · {{system.attributes.ac.flat}}</small></span></div>
+      <div class="stat rollable" data-action="rollInit" title="Roll initiative"><label>Init</label><span>{{labels.init}}</span></div>
+      <div class="stat"><label>Speed</label><span>{{system.attributes.speed.total}}<small> ft</small></span></div>
+      <div class="stat"><label>BAB</label><span>{{labels.bab}}</span></div>
+    </div>
+  </div>
+</header>

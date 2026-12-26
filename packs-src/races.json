@@ -33,7 +33,7 @@
   "flags": {},
   "_stats": {
    "systemId": "silicon-and-solstice",
-   "systemVersion": "0.6.0",
+   "systemVersion": "0.7.0",
    "coreVersion": "13"
   }
  },
@@ -71,7 +71,7 @@
   "flags": {},
   "_stats": {
    "systemId": "silicon-and-solstice",
-   "systemVersion": "0.6.0",
+   "systemVersion": "0.7.0",
    "coreVersion": "13"
   }
  },
@@ -109,7 +109,7 @@
   "flags": {},
   "_stats": {
    "systemId": "silicon-and-solstice",
-   "systemVersion": "0.6.0",
+   "systemVersion": "0.7.0",
    "coreVersion": "13"
   }
  },
@@ -147,7 +147,7 @@
   "flags": {},
   "_stats": {
    "systemId": "silicon-and-solstice",
-   "systemVersion": "0.6.0",
+   "systemVersion": "0.7.0",
    "coreVersion": "13"
   }
  },
@@ -185,7 +185,7 @@
   "flags": {},
   "_stats": {
    "systemId": "silicon-and-solstice",
-   "systemVersion": "0.6.0",
+   "systemVersion": "0.7.0",
    "coreVersion": "13"
   }
  }

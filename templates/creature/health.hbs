@@ -1,0 +1,61 @@
+<div class="panel health accent-weave">
+  <h3>{{labels.health}}</h3>
+  <p class="proc">{{rin.vitals}}</p>
+
+  {{#if system.health.showBP}}
+  <div class="pool bp {{#if system.health.disrupted}}disrupted{{/if}}">
+    <div class="pool-head">
+      <span class="pool-name">Barrier <small>BP</small></span>
+      <span class="pool-nums"><input type="number" name="system.health.bp.value" value="{{system.health.bp.value}}"> / {{system.health.bp.max}}
+        <span class="temp-label">temp</span><input type="number" name="system.health.bp.temp" value="{{system.health.bp.temp}}" min="0"></span>
+    </div>
+    <div class="bar"><div class="fill" style="width: {{system.health.bp.pct}}%"></div></div>
+    <div class="pool-foot">
+      <span>Regen {{system.health.regen}}/round</span>
+      {{#unless system.health.noWP}}<label class="check {{#if system.health.disrupted}}on{{/if}}"><input type="checkbox" name="system.health.disrupted" {{checked system.health.disrupted}}> Disrupted</label>{{/unless}}
+      {{#if isGhost}}<label class="check {{#if system.scattered}}on{{/if}}"><input type="checkbox" name="system.scattered" {{checked system.scattered}}> Scattered</label>{{/if}}
+    </div>
+  </div>
+  {{/if}}
+
+  {{#if system.health.showVP}}
+  <div class="pool vp">
+    <div class="pool-head">
+      <span class="pool-name">Vigor <small>VP</small></span>
+      <span class="pool-nums"><input type="number" name="system.health.vp.value" value="{{system.health.vp.value}}"> / {{system.health.vp.max}}
+        <span class="temp-label">temp</span><input type="number" name="system.health.vp.temp" value="{{system.health.vp.temp}}" min="0"></span>
+    </div>
+    <div class="bar"><div class="fill" style="width: {{system.health.vp.pct}}%"></div></div>
+  </div>
+  {{/if}}
+
+  {{#if system.health.showWP}}
+  <div class="pool wp">
+    <div class="pool-head">
+      <span class="pool-name">Wounds <small>WP</small></span>
+      <span class="pool-nums"><input type="number" name="system.health.wp.value" value="{{system.health.wp.value}}"> / {{system.health.wp.max}}</span>
+    </div>
+    <div class="bar"><div class="fill" style="width: {{system.health.wp.pct}}%"></div><div class="threshold" style="left: {{system.health.wp.thresholdPct}}%" title="Wound threshold"></div></div>
+    <div class="pool-foot">
+      <span>Threshold {{system.health.wp.threshold}}</span>
+      {{#if system.health.dead}}<span class="state dead">{{labels.dead}}</span>{{else if system.health.wounded}}<span class="state wounded">Wounded &amp; staggered</span>{{/if}}
+    </div>
+  </div>
+  {{/if}}
+
+  {{#if system.health.strain}}
+  <div class="strain">
+    <span>Reboot: {{system.health.strain.text}}</span>
+    {{#if system.health.rebootBurn}}<span>Burn <input type="number" name="system.health.burn" value="{{system.health.burn}}" min="0"></span>{{/if}}
+  </div>
+  {{/if}}
+
+  <div class="button-row">
+    <button type="button" data-action="takeDamage"><i class="fa-solid fa-burst"></i> Damage</button>
+    <button type="button" data-action="heal"><i class="fa-solid fa-kit-medical"></i> Heal</button>
+    {{#if system.health.barrier}}<button type="button" data-action="regen" {{#if system.health.disrupted}}disabled{{/if}}><i class="fa-solid fa-rotate"></i> Regen</button>{{/if}}
+    {{#if system.health.strain}}<button type="button" data-action="reboot" class="{{#if system.health.disrupted}}hot{{/if}}"><i class="fa-solid fa-power-off"></i> Reboot</button>{{/if}}
+    {{#if isCrew}}<button type="button" data-action="rest"><i class="fa-solid fa-bed"></i> Rest</button>
+    {{else}}<button type="button" data-action="restoreAll" title="Every pool back to full"><i class="fa-solid fa-arrow-rotate-left"></i> Reset</button>{{/if}}
+  </div>
+</div>

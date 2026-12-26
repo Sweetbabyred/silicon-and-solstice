@@ -3,10 +3,12 @@
  */
 import { SNS } from "./config.mjs";
 import { CharacterData } from "./data/character.mjs";
+import { EnemyData, CompanionData, FrameData } from "./data/creature.mjs";
 import { ITEM_MODELS } from "./data/items.mjs";
 import { SnSActor } from "./documents/actor.mjs";
 import { SnSItem } from "./documents/item.mjs";
 import { SnSCharacterSheet } from "./sheets/character-sheet.mjs";
+import { SnSEnemySheet, SnSCompanionSheet, SnSFrameSheet } from "./sheets/creature-sheets.mjs";
 import { SnSItemSheet } from "./sheets/item-sheet.mjs";
 
 const ID = "silicon-and-solstice";
@@ -44,7 +46,7 @@ Hooks.once("init", () => {
 
   CONFIG.Actor.documentClass = SnSActor;
   CONFIG.Item.documentClass = SnSItem;
-  CONFIG.Actor.dataModels = { character: CharacterData };
+  CONFIG.Actor.dataModels = { character: CharacterData, enemy: EnemyData, companion: CompanionData, frame: FrameData };
   CONFIG.Item.dataModels = { ...ITEM_MODELS };
 
   CONFIG.Combat.initiative = { formula: "1d20 + @init", decimals: 0 };
@@ -59,6 +61,9 @@ Hooks.once("init", () => {
     console.warn("Silicon & Solstice | Could not unregister core sheets", err);
   }
   Actors.registerSheet(ID, SnSCharacterSheet, { types: ["character"], makeDefault: true, label: "Reclaimer sheet" });
+  Actors.registerSheet(ID, SnSEnemySheet, { types: ["enemy"], makeDefault: true, label: "Threat record" });
+  Actors.registerSheet(ID, SnSCompanionSheet, { types: ["companion"], makeDefault: true, label: "Companion sheet" });
+  Actors.registerSheet(ID, SnSFrameSheet, { types: ["frame"], makeDefault: true, label: "Exo-frame sheet" });
   Items.registerSheet(ID, SnSItemSheet, { makeDefault: true, label: "Silicon & Solstice item" });
 
   // Handlebars helpers
@@ -92,8 +97,35 @@ Hooks.once("init", () => {
   loader([
     ...Object.keys(ITEM_MODELS).map(t => `${T}/${t}.hbs`),
     `systems/${ID}/templates/actor/talent-row.hbs`,
-    `systems/${ID}/templates/actor/feature-row.hbs`
+    `systems/${ID}/templates/actor/feature-row.hbs`,
+    `systems/${ID}/templates/creature/attacks.hbs`,
+    `systems/${ID}/templates/creature/health.hbs`
   ]);
+});
+
+/**
+ * Companions grow with their owner, and a frame fights with its pilot's numbers. When one changes, the other is
+ * worked out again, and any open sheet that shows it is redrawn.
+ */
+const redraw = actor => Object.values(actor?.apps ?? {}).forEach(app => app.render());
+
+function refreshLinked(actor, userId) {
+  if (!actor || actor.pack || !game.actors) return;
+  for (const unit of actor.linkedUnits ?? []) {
+    const full = unit.fullPools();
+    unit.reset();
+    if (userId === game.user.id && unit.isOwner) unit.keepFull(full);
+    redraw(unit);
+  }
+  const holder = game.actors.get(actor.type === "companion" ? actor.system.owner : actor.type === "frame" ? actor.system.pilot : "");
+  if (holder) redraw(holder);
+}
+Hooks.on("updateActor", (actor, changed, options, userId) => refreshLinked(actor, userId));
+for (const event of ["createItem", "deleteItem"]) Hooks.on(event, (item, options, userId) => { if (item.parent?.documentName === "Actor") refreshLinked(item.parent, userId); });
+Hooks.on("updateItem", (item, changed, options, userId) => { if (item.parent?.documentName === "Actor") refreshLinked(item.parent, userId); });
+Hooks.once("ready", () => {
+  // At load, a companion may have been prepared before its owner.
+  for (const actor of game.actors) if (["companion", "frame"].includes(actor.type)) actor.reset();
 });
 
 /**

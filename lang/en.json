@@ -1,7 +1,10 @@
 {
   "TYPES": {
     "Actor": {
-      "character": "Reclaimer"
+      "character": "Reclaimer",
+      "enemy": "Enemy",
+      "companion": "Companion",
+      "frame": "Exo-Frame"
     },
     "Item": {
       "class": "Class",

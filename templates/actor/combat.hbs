@@ -37,6 +37,21 @@
     </table>
   </div>
 
+  {{#if linked.length}}
+  <div class="panel accent-weave">
+    <h3>Companions and Frames</h3>
+    <table class="item-table">
+      <thead><tr><th></th><th>Unit</th><th>BP</th><th>VP</th><th>WP</th><th></th></tr></thead>
+      <tbody>
+        {{#each linked}}
+        <tr><td class="img"><img src="{{img}}" alt=""></td><td class="name"><a data-action="openActor" data-actor-id="{{id}}">{{name}}</a><div class="sub">{{kind}}</div></td>
+          <td class="derived">{{bp}}</td><td class="derived">{{vp}}</td><td class="derived">{{wp}}</td><td>{{#if flag}}<span class="tag drawback">{{flag}}</span>{{/if}}</td></tr>
+        {{/each}}
+      </tbody>
+    </table>
+  </div>
+  {{/if}}
+
   <div class="two-col">
     <div class="col">
       <div class="panel">

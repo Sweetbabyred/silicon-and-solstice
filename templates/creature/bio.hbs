@@ -1,0 +1,34 @@
+<section class="tab bio {{tab.cssClass}}" data-group="primary" data-tab="bio">
+  {{#if isEnemy}}
+  <div class="two-col">
+    <div class="col"><div class="panel">
+      <h3>Threat Record</h3>
+      <div class="form-row"><label>Encountered</label><input type="text" name="system.details.encountered" value="{{source.details.encountered}}"></div>
+      <div class="form-row"><label>Where</label><input type="text" name="system.details.where" value="{{source.details.where}}"></div>
+      <div class="form-row"><label>Weak to</label><input type="text" name="system.details.weak" value="{{source.details.weak}}"></div>
+      <div class="form-row"><label>Languages</label><input type="text" name="system.details.languages" value="{{source.details.languages}}"></div>
+      <div class="form-row"><label>Space and reach</label><input type="text" name="system.details.space" value="{{source.details.space}}"></div>
+    </div></div>
+    <div class="col"><div class="panel">
+      <h3>Tactics</h3>
+      <div class="form-row tall"><label>Before combat</label><textarea name="system.tactics.before" rows="2">{{source.tactics.before}}</textarea></div>
+      <div class="form-row tall"><label>During combat</label><textarea name="system.tactics.during" rows="3">{{source.tactics.during}}</textarea></div>
+      <div class="form-row tall"><label>Morale</label><textarea name="system.tactics.morale" rows="2">{{source.tactics.morale}}</textarea></div>
+    </div></div>
+  </div>
+  {{/if}}
+  {{#if isCompanion}}
+  <div class="panel">
+    <h3>Personnel File</h3>
+    <div class="details-grid">
+      <div class="form-row"><label>Type</label><input type="text" name="system.details.type" value="{{source.details.type}}"></div>
+      <div class="form-row"><label>Role</label><input type="text" name="system.details.role" value="{{source.details.role}}"></div>
+      <div class="form-row"><label>Languages</label><input type="text" name="system.details.languages" value="{{source.details.languages}}"></div>
+    </div>
+  </div>
+  {{/if}}
+  <div class="panel editor-panel"><h3>{{labels.biography}}</h3>
+    <prose-mirror name="system.biography" value="{{system.biography}}" toggled>{{{enriched.biography}}}</prose-mirror></div>
+  <div class="panel editor-panel"><h3>Notes</h3>
+    <prose-mirror name="system.notes" value="{{system.notes}}" toggled>{{{enriched.notes}}}</prose-mirror></div>
+</section>

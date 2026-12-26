@@ -14,6 +14,13 @@ export class SnSItem extends Item {
     const actor = this.parent;
     if (actor?.documentName !== "Actor") return;
 
+    // Only a Reclaimer has classes and a race, and a frame has no training of its own.
+    const barred = { enemy: ["class", "race"], companion: ["class", "race"], frame: ["class", "race", "talent"] }[actor.type] ?? [];
+    if (barred.includes(this.type) || (actor.type === "frame" && (this.flags?.[SCOPE]?.magic || this.flags?.[SCOPE]?.martial))) {
+      ui.notifications.warn(`${actor.name} cannot take ${this.name}: that belongs on a Reclaimer's sheet.`);
+      return false;
+    }
+
     if (this.type === "class" && actor.items.some(i => i.type === "class" && i.name === this.name)) {
       ui.notifications.warn(`${actor.name} already has ${this.name}. Raise its Rank on the Features tab instead.`);
       return false;
@@ -98,6 +105,12 @@ export class SnSItem extends Item {
   #refuseFeature(actor) {
     const f = this.flags?.[SCOPE] ?? {};
     if (!f.class || !f.kind) return false;
+    if (actor.type === "frame") {
+      if (f.group !== "Frame mod") return ui.notifications.warn(`${this.name} is not a frame mod.`) || true;
+      if (f.needs > actor.system.rank) ui.notifications.warn(`${this.name} needs Rank ${f.needs}. ${actor.name} is ${actor.system.rank}.`);
+      return false;
+    }
+    if (actor.type !== "character") return false; // Enemies and companions borrow class features freely
     const cls = actor.items.find(i => i.type === "class" && i.name === f.class);
     if (f.kind === "archetype") {
       if (!cls) return ui.notifications.warn(`${this.name} is a ${f.class} archetype. Add the ${f.class} class first.`) || true;

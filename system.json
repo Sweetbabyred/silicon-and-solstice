@@ -2,7 +2,7 @@
   "id": "silicon-and-solstice",
   "title": "Silicon & Solstice",
   "description": "Character sheets and rolls for Silicon & Solstice, a post-post-apocalyptic solarpunk setting. Uses Open Game Content; see OGL-NOTICE.md.",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "compatibility": {
     "minimum": "13",
     "verified": "13"
@@ -29,6 +29,24 @@
   "documentTypes": {
     "Actor": {
       "character": {
+        "htmlFields": [
+          "biography",
+          "notes"
+        ]
+      },
+      "enemy": {
+        "htmlFields": [
+          "biography",
+          "notes"
+        ]
+      },
+      "companion": {
+        "htmlFields": [
+          "biography",
+          "notes"
+        ]
+      },
+      "frame": {
         "htmlFields": [
           "biography",
           "notes"
@@ -93,7 +111,7 @@
   "url": "https://github.com/Sweetbabyred/silicon-and-solstice",
   "readme": "https://github.com/Sweetbabyred/silicon-and-solstice/blob/main/README.md",
   "manifest": "https://github.com/Sweetbabyred/silicon-and-solstice/releases/latest/download/system.json",
-  "download": "https://github.com/Sweetbabyred/silicon-and-solstice/releases/download/v0.6.0/silicon-and-solstice.zip",
+  "download": "https://github.com/Sweetbabyred/silicon-and-solstice/releases/download/v0.7.0/silicon-and-solstice.zip",
   "packs": [
     {
       "name": "classes",

@@ -1,0 +1,90 @@
+<section class="tab main {{tab.cssClass}}" data-group="primary" data-tab="main">
+  <div class="score-strip">
+    {{#each abilities}}<div class="rollable" data-action="rollAbility" data-key="{{key}}" title="Roll {{label}} check"><label>{{abbr}}</label><span>{{modLabel}}</span><small>{{total}}</small></div>{{/each}}
+    {{#each saves}}<div class="rollable save" data-action="rollSave" data-key="{{key}}" title="Roll {{label}} save"><label>{{abbr}}</label><span>{{totalLabel}}</span><small>save</small></div>{{/each}}
+  </div>
+  <div class="two-col wide-right">
+    <div class="col">
+      <div class="panel health accent-weave">
+        <h3>Barrier Matrix</h3>
+        <p class="proc">{{rin.vitals}}</p>
+        <div class="pool bp {{#if system.health.disrupted}}disrupted{{/if}}">
+          <div class="pool-head"><span class="pool-name">Frame <small>BP</small></span>
+            <span class="pool-nums"><input type="number" name="system.health.bp.value" value="{{system.health.bp.value}}"> / {{system.health.bp.max}}
+              <span class="temp-label">temp</span><input type="number" name="system.health.bp.temp" value="{{system.health.bp.temp}}" min="0"></span></div>
+          <div class="bar"><div class="fill" style="width: {{system.health.bp.pct}}%"></div></div>
+          <div class="pool-foot"><span>Regen {{system.health.regen}}/round</span>
+            <label class="check {{#if system.health.disrupted}}on{{/if}}"><input type="checkbox" name="system.health.disrupted" {{checked system.health.disrupted}}> Disrupted</label>
+            <label class="check {{#if system.health.wrecked}}on{{/if}}"><input type="checkbox" name="system.health.wrecked" {{checked system.health.wrecked}}> Wrecked</label></div>
+        </div>
+        <div class="button-row">
+          <button type="button" data-action="takeDamage"><i class="fa-solid fa-burst"></i> Damage</button>
+          <button type="button" data-action="heal"><i class="fa-solid fa-wrench"></i> Repair</button>
+          <button type="button" data-action="regen" {{#if labels.noRegen}}disabled{{/if}}><i class="fa-solid fa-rotate"></i> Regen</button>
+          <button type="button" data-action="reboot" class="{{#if system.health.disrupted}}hot{{/if}}" title="Craft (mechanical) {{snsSigned system.reboot.mod}} vs. DC {{system.reboot.dc}}"><i class="fa-solid fa-power-off"></i> Reboot</button>
+        </div>
+        <p class="hint">Reboot: Craft (mechanical) {{snsSigned system.reboot.mod}} vs. DC {{system.reboot.dc}} ({{system.reboot.source}}). No Barrier Strain.</p>
+      </div>
+
+      <div class="panel accent-sun">
+        <h3>Power Core</h3>
+        <div class="pool core">
+          <div class="pool-head"><span class="pool-name">Core <small>charges</small></span>
+            <span class="pool-nums"><input type="number" name="system.core.value" value="{{system.core.value}}" min="0"> / {{system.core.max}}</span></div>
+          <div class="bar"><div class="fill" style="width: {{system.core.pct}}%"></div></div>
+        </div>
+        <div class="checks">
+          <label class="check {{#if system.powered}}on{{/if}}"><input type="checkbox" name="system.powered" {{checked system.powered}}> Powered</label>
+          {{#if labels.hasProjector}}<label class="check {{#if system.projector}}on{{/if}}"><input type="checkbox" name="system.projector" {{checked system.projector}}> Hardlight Projector</label>{{/if}}
+        </div>
+        <div class="button-row">
+          <button type="button" data-action="spendCore" {{#unless system.core.value}}disabled{{/unless}}><i class="fa-solid fa-bolt"></i> Spend</button>
+          {{#if labels.hasSurge}}<button type="button" data-action="surge" class="{{#if system.surge}}active{{/if}}" title="{{system.surgeCost}} charges"><i class="fa-solid fa-gauge-high"></i> {{#if system.surge}}End Surge{{else}}Servo Surge{{/if}}</button>{{/if}}
+          <button type="button" data-action="refuel" title="Capsule Battery: half the core, once per fight"><i class="fa-solid fa-battery-half"></i> Battery</button>
+          <button type="button" data-action="service" title="8 hours of rest and work: BP and core full, wreck rebuilt"><i class="fa-solid fa-screwdriver-wrench"></i> Service</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>Pilot {{#if pilot}}<a class="add" data-action="openActor" data-actor-id="{{pilot.id}}" title="Open {{pilot.name}}"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>{{/if}}</h3>
+        <div class="form-row"><label>Linked to</label><select name="system.pilot">{{selectOptions choices.pilots selected=system.pilot}}</select></div>
+        <div class="form-row"><label>State</label><select name="system.mode">{{selectOptions choices.modes selected=system.mode}}</select></div>
+        {{#if pilot}}
+        <dl class="lines">
+          {{#each pilot.pools}}<dt>{{label}}</dt><dd>{{value}} / {{max}}{{#if note}} <small>({{note}})</small>{{/if}}</dd>{{/each}}
+        </dl>
+        <p class="hint">Damage past the frame's BP carries to {{pilot.name}}.</p>
+        {{else}}<p class="empty-line">No pilot on file. Attacks, saves and AC need one.</p>{{/if}}
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="panel accent-sun">
+        <h3>Weapons <span class="count {{#if system.mounts.over}}over{{/if}}" title="Weapons on hardpoints">{{system.mounts.used}} / {{system.mounts.max}} hardpoints</span> <a class="add" data-action="itemCreate" data-type="weapon" title="Add a weapon"><i class="fa-solid fa-plus"></i></a></h3>
+        {{> "systems/silicon-and-solstice/templates/creature/attacks.hbs"}}
+        {{#if labels.mountBonus}}<p class="hint">{{labels.mountBonus}}</p>{{/if}}
+      </div>
+
+      <div class="panel">
+        <h3>Defense</h3>
+        <dl class="lines">
+          <dt>AC</dt><dd>{{system.attributes.ac.total}}, touch {{system.attributes.ac.touch}}{{#if system.attributes.ac.energyTouch}} ({{system.attributes.ac.energyTouch}} vs. energy){{/if}}, flat-footed {{system.attributes.ac.flat}} <small>({{labels.acLine}})</small></dd>
+          <dt>Armor</dt><dd>+{{system.attributes.ac.armor}} heavy, max Dex +{{system.attributes.ac.maxDex}}, ACP {{system.armor.acp}}</dd>
+          <dt>CMB / CMD</dt><dd><a class="rollable" data-action="rollCMB">{{labels.cmb}}</a> / {{system.attributes.cmd.total}}</dd>
+          <dt>Speed</dt><dd>{{system.attributes.speed.line}}</dd>
+          {{#if system.defenses}}<dt>Systems</dt><dd>{{system.defenses}}</dd>{{/if}}
+        </dl>
+      </div>
+
+      <div class="panel">
+        <h3>Mods <span class="count {{#if system.points.over}}over{{/if}}">{{system.points.used}} / {{system.points.max}} points</span> <a class="add" data-action="itemCreate" data-type="feat" title="Add a mod"><i class="fa-solid fa-plus"></i></a></h3>
+        {{#if pilotMods.length}}
+        <h4>From {{pilot.name}}'s sheet</h4>
+        <ul class="item-list">{{#each pilotMods}}<li class="item-row"><img src="{{img}}" alt=""><span class="name">{{name}}</span><span class="tags"><span class="tag">{{system.points}} pt</span></span></li>{{/each}}</ul>
+        {{/if}}
+        {{#if mods.length}}<ul class="item-list">{{#each mods}}{{> "systems/silicon-and-solstice/templates/actor/feature-row.hbs"}}{{/each}}</ul>{{/if}}
+        {{#unless system.modList.length}}<p class="empty-line">No mods fitted. {{#if system.built}}Choose them on {{pilot.name}}'s Features tab.{{else}}Drag Frame mods in from the Class Features compendium.{{/if}}</p>{{/unless}}
+      </div>
+    </div>
+  </div>
+</section>

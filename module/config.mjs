@@ -79,9 +79,15 @@ SNS.skills = {
 
 /** Size modifiers (Pathfinder). */
 SNS.sizes = {
+  fine: { label: "Fine", ac: 8, cmb: -8, stealth: 16, fly: 8, carry: 0.125 },
+  diminutive: { label: "Diminutive", ac: 4, cmb: -4, stealth: 12, fly: 6, carry: 0.25 },
+  tiny: { label: "Tiny", ac: 2, cmb: -2, stealth: 8, fly: 4, carry: 0.5 },
   small: { label: "Small", ac: 1, cmb: -1, stealth: 4, fly: 2, carry: 0.75 },
   medium: { label: "Medium", ac: 0, cmb: 0, stealth: 0, fly: 0, carry: 1 },
-  large: { label: "Large", ac: -1, cmb: 1, stealth: -4, fly: -2, carry: 2 }
+  large: { label: "Large", ac: -1, cmb: 1, stealth: -4, fly: -2, carry: 2 },
+  huge: { label: "Huge", ac: -2, cmb: 2, stealth: -8, fly: -4, carry: 4 },
+  gargantuan: { label: "Gargantuan", ac: -4, cmb: 4, stealth: -12, fly: -6, carry: 8 },
+  colossal: { label: "Colossal", ac: -8, cmb: 8, stealth: -16, fly: -8, carry: 16 }
 };
 
 SNS.babProgressions = { full: "Full", threeQuarter: "¾", half: "½" };
@@ -199,3 +205,6 @@ SNS.cyberGrades = { trinket: "Trinket", minor: "Minor implant", major: "Major cy
 
 /** Pathfinder heavy load by Strength score, 1–29. */
 SNS.heavyLoad = [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 115, 130, 150, 175, 200, 230, 260, 300, 350, 400, 460, 520, 600, 700, 800, 920, 1040, 1200, 1400];
+
+/** Names for the kinds of companion. The rules behind them are in creatures.mjs. */
+SNS.companionKinds = { daemon: "DAEMON", progeny: "Progeny", ghost: "Ghost", crew: "Crew", animal: "Animal companion", custom: "Companion" };
