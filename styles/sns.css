@@ -422,3 +422,10 @@ body.sns-ui .application input[type="checkbox"]:checked {
 .sns .tag.role { color: var(--sns-ground); background: var(--sns-sun); border-color: var(--sns-sun); }
 .sns .tag.drawback { color: var(--sns-signal); border-color: rgba(255, 92, 143, 0.5); }
 .sns.sheet .editor-panel h4 { font: 600 13px var(--sns-display); letter-spacing: 0.04em; text-transform: none; color: var(--sns-sun); }
+
+/* Class features */
+.sns .item-row .rank { flex: 0 0 24px; text-align: center; font: 600 11px var(--sns-mono); color: var(--sns-sun); border: 1px solid var(--sns-line); padding: 2px 0; }
+.sns .item-row select.path { flex: 0 0 auto; width: auto; max-width: 130px; height: 26px; }
+.sns .class-features h4 .count { margin-left: 6px; }
+.sns .resources span.res-name { flex: 1; font-weight: 600; color: var(--sns-bright); }
+.sns .resources span.res-max { min-width: 34px; text-align: center; font-family: var(--sns-mono); color: var(--sns-sun); }

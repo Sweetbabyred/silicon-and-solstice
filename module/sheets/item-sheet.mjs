@@ -32,7 +32,7 @@ export class SnSItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
       source: item.system._source,
       config: SNS,
       editable: this.isEditable,
-      typeLabel: game.i18n.localize(`TYPES.Item.${item.type}`),
+      typeLabel: item.type === "feat" ? SNS.featCategories[item.system.category] : game.i18n.localize(`TYPES.Item.${item.type}`),
       detailsPartial: `${T}/details/${item.type}.hbs`,
       enrichedDescription: await TE.enrichHTML(item.system.description ?? "", { relativeTo: item, secrets: item.isOwner }),
       skillList: Object.entries(SNS.skills).map(([key, cfg]) => ({

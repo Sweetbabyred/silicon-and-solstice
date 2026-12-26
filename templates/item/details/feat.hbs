@@ -2,5 +2,13 @@
   <div class="form-row"><label>Category</label><select name="system.category">{{selectOptions config.featCategories selected=system.category}}</select></div>
   <div class="form-row"><label>Tags</label><input type="text" name="system.tags" value="{{system.tags}}" placeholder="Combat, Casting, Champion..."></div>
   <div class="form-row wide"><label>Prerequisites</label><input type="text" name="system.prerequisites" value="{{system.prerequisites}}"></div>
+  <div class="form-row"><label>Class</label><input type="text" name="system.className" value="{{system.className}}" placeholder="Bastion, Reactor..."></div>
+  <div class="form-row"><label>Rank</label><input type="number" name="system.rank" value="{{system.rank}}" min="0" max="20"></div>
+  <div class="form-row"><label>Group</label><input type="text" name="system.group" value="{{system.group}}" placeholder="Vent, Doctrine..."></div>
+  <div class="form-row"><label>Action</label><input type="text" name="system.action" value="{{system.action}}"></div>
+  <div class="form-row"><label>Cost</label><input type="text" name="system.cost" value="{{system.cost}}"></div>
+  <div class="form-row"><label>Points</label><input type="number" name="system.points" value="{{system.points}}" min="0"><span class="hint">Frame, genome</span></div>
+  <div class="form-row"><label>Free</label><input type="checkbox" name="system.free" {{checked system.free}}><span class="hint">Doesn't count as a pick</span></div>
+  <div class="form-row"><label>Daily uses</label><input type="checkbox" name="system.daily" {{checked system.daily}}><span class="hint">Refill on a rest</span></div>
   <div class="form-row"><label>Uses</label><input type="number" name="system.uses.value" value="{{system.uses.value}}" min="0"> / <input type="number" name="system.uses.max" value="{{system.uses.max}}" min="0"></div>
 </div>

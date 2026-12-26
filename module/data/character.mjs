@@ -328,6 +328,14 @@ export class CharacterData extends foundry.abstract.TypeDataModel {
     };
     this.skillPoints.normal.over = this.skillPoints.normal.spent > normalAvailable;
 
+    /* ----- Class pools: Heat, Flux, Read... ----- */
+    for (const [key, r] of Object.entries(this.resources)) {
+      const pool = SNS.classPools[key];
+      const cls = pool && classes.find(c => c.name === pool.class);
+      r.auto = !!cls;
+      if (cls) r.max = SNS.poolMax(pool, { system: this, items }, cls.system.levels);
+    }
+
     /* ----- Cybernetics: the Augmented Threshold ----- */
     const majors = items.filter(i => i.type === "cybernetic" && i.system.grade === "major" && i.system.installed).length;
     const threshold = Math.max(0, mod("cha"));

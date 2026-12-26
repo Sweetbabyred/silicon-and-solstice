@@ -1,0 +1,18 @@
+<li class="item-row" data-item-id="{{id}}" draggable="true">
+  <img src="{{img}}" alt="">
+  {{#if system.rank}}<span class="rank" title="Gained at Rank {{system.rank}}">{{system.rank}}</span>{{/if}}
+  <a class="name" data-action="itemEdit">{{name}}</a>
+  <span class="tags">
+    {{#if (eq system.category "archetype")}}{{else}}{{#if system.rank}}{{#if system.group}}<span class="tag">{{system.group}}</span>{{/if}}{{/if}}{{/if}}
+    {{#if system.tags}}<span class="tag" title="{{system.tags}}">{{system.tags}}</span>{{/if}}
+    {{#if system.free}}<span class="tag free" title="Granted by an archetype: doesn't count against your picks">free</span>{{/if}}
+    {{#if system.action}}<span class="tag" title="{{system.action}}">{{system.action}}</span>{{/if}}
+    {{#if system.cost}}<span class="tag" title="{{system.cost}}">{{system.cost}}</span>{{/if}}
+  </span>
+  {{#if system.uses.max}}<span class="levels">Uses <input type="number" data-item-field="system.uses.value" value="{{system.uses.value}}" min="0"> / {{system.uses.max}}</span>{{/if}}
+  <span class="controls">
+    <a data-action="itemChat" title="Post to chat"><i class="fa-solid fa-comment"></i></a>
+    <a data-action="itemEdit" title="Edit"><i class="fa-solid fa-pen"></i></a>
+    <a data-action="itemDelete" title="Delete"><i class="fa-solid fa-trash"></i></a>
+  </span>
+</li>

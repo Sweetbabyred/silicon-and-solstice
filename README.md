@@ -24,6 +24,7 @@ The whole of Foundry is restyled to match the Silicon & Solstice Wiki: the under
 Open the **Compendium Packs** tab in the sidebar and look in the **Silicon & Solstice** folder. Drag any entry onto a character sheet.
 
 - **Classes:** the twelve classes, with a table of features by Rank. Raise the Rank on the Features tab.
+- **Class Features** and **Archetypes:** mostly you won't need to open these. Add a class and its features, bonus sphere and pools (Heat, Flux, Read...) arrive with it; raise its Rank on the Features tab and the new ones are added. Reactors, Heliotropes and Echoes choose a core, Season or persona as they join. Drag your **picks** (vents, doctrines, frame mods...) from the class's folder: the sheet counts them against what your Rank allows. Drag an **archetype** on and it swaps the features it replaces, and swaps them back if you remove it.
 - **Races:** the five races. Dropping one adds its origin talents too, and removing or replacing it takes them away. A Human asks which ability score to raise.
 - **Weapons & Ammunition** and **Armor & Shields:** ready to roll or wear. Tick *Worn* for armor on the Combat tab.
 - **Magic Spheres & Talents** and **Combat Spheres & Talents:** one folder per sphere. Drag the **sphere** first: it costs one talent and holds the full text of its base abilities and packages. Then add talents. Base abilities and packages are also there as free entries, for a quick button on the sheet. Each sphere drawback adds a talent to your budget.
@@ -38,7 +39,7 @@ After adding a class, press **Rest** once to fill BP and spell points.
 
 Open Game Content notices and the full license are in `OGL-NOTICE.md`.
 
-To change an entry, edit the files in `tools/content/`, run `python3 tools/generate.py`, and commit the result. Talents and everything after them come from the wiki: `python3 -I tools/import_wiki.py path/to/index.html` refreshes `talents.json` and `items.json` first (it skips GM notes and Exo-Frames). The release Action compiles and checks the compendiums.
+To change an entry, edit the files in `tools/content/`, run `python3 tools/generate.py`, and commit the result. Talents and everything after them come from the wiki: `python3 -I tools/import_wiki.py path/to/index.html` refreshes `talents.json`, `items.json` and `classes.json` first (it skips GM notes and Exo-Frames). The release Action compiles and checks the compendiums.
 
 ## Building a Reclaimer
 
@@ -79,7 +80,6 @@ Tip: build each class, race, weapon and talent once in the **Items** sidebar, th
 ## Not yet (planned)
 
 - NPC, DAEMON and vehicle sheets.
-- Compendiums for class features and archetypes, by Rank.
 - Exo-Frames, once they are ready for players.
 - Skill-specific armor check penalties, and class spheres that use full Rank as caster level.
 - Hypertech and feat bonuses applied automatically (type them into the Bonus/Misc fields for now).

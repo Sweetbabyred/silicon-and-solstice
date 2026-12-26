@@ -52,15 +52,19 @@ def rows(file):
         yield section, [x.strip() for x in line.split("|")]
 
 STATS = {"systemId": "silicon-and-solstice", "systemVersion": VERSION, "coreVersion": "13"}
+FEAT = {"uses": {"value": 0, "max": 0}, "daily": False, "className": "", "rank": 0, "group": "", "action": "", "cost": "", "points": 0, "free": False}
 class Pack:
     def __init__(s, name): s.name, s.docs, s.folders = name, [], {}
-    def folder(s, name, color="#f2b043"):
-        if name not in s.folders:
-            i = fid(s.name, "folder", name); s.folders[name] = i
-            s.docs.append({"_id": i, "_key": f"!folders!{i}", "name": name, "type": "Item", "description": "", "folder": None,
+    def folder(s, name, color="#f2b043", parent=None):
+        key = f"{parent}/{name}" if parent else name
+        if key not in s.folders:
+            up = s.folder(parent, color) if parent else None
+            i = fid(s.name, "folder", key); s.folders[key] = i
+            s.docs.append({"_id": i, "_key": f"!folders!{i}", "name": name, "type": "Item", "description": "", "folder": up,
                            "sorting": "m", "sort": len(s.folders) * 100000, "color": color, "flags": {}, "_stats": STATS})
-        return s.folders[name]
+        return s.folders[key]
     def item(s, folder, type, name, img, system):
+        if type == "feat": system = {**FEAT, **system}
         i = fid(s.name, name)
         s.docs.append({"_id": i, "_key": f"!items!{i}", "name": name, "type": type, "img": f"icons/svg/{img}.svg", "system": system,
                        "effects": [], "folder": folder, "sort": len(s.docs) * 100000, "ownership": {"default": 0}, "flags": {}, "_stats": STATS})
@@ -76,6 +80,9 @@ KINDS = {"Martial": ("#ff8f3f", "sword"), "Magic": ("#f474c9", "lightning"), "Ch
 ABIL = dict(str="Strength", dex="Dexterity", con="Constitution", int="Intelligence", wis="Wisdom", cha="Charisma")
 TALENTS = {"expert": "Expert: a combat talent at every Rank, 20 in all.", "adept": "Adept: a combat talent at every Rank except 4, 8, 12, 16 and 20, 15 in all.",
            "proficient": "Proficient: a combat talent at every odd Rank, 10 in all."}
+WIKI = {c["name"]: c for c in json.loads((C / "classes.json").read_text())}
+# The one-time choice some classes make at Rank 1: the wiki section it is on, and what the choice is called.
+PATHS = {"Reactor": (("Reactor Cores",), "Reactor Core"), "Heliotrope": (("Seasons",), "Season"), "Echo": (("Personas",), "Persona")}
 p = Pack("classes")
 for c in CLASSES:
     color, img = KINDS[c["kind"]]
@@ -93,11 +100,20 @@ for c in CLASSES:
     body = md(t[0]) + md("\n".join(t[1:]))
     body += "<h3>Features by Rank</h3><table><thead><tr><th>Rank</th><th>Features</th></tr></thead><tbody>" + "".join(
         f"<tr><td>{r}</td><td>{html.escape(f, quote=False)}</td></tr>" for r, f in c["feats"]) + "</tbody></table>"
+    for s in WIKI[c["name"]]["sections"]:
+        if s["title"] in PATHS.get(c["name"], ("",))[0]:
+            body += f"<h3>{s['title']}</h3>" + "".join(f"<h4>{b['title']}</h4>{b['html']}" for b in s["blocks"] if b["title"])
     p.item(p.folder(c["kind"], color), "class", c["name"], img, {
         "description": body, "source": "Silicon & Solstice rules", "levels": 1, "role": c["role"], "hd": c["hd"], "bab": c["bab"],
         "saves": {k: k in c["saves"].split() for k in ("fort", "ref", "will")}, "skillsPerRank": c["skills"], "casting": c["casting"],
-        "magicType": c["magic"], "combatTalents": c["talents"], "practitioner": c["prac"], "bonusSphere": c["sphere"], "bpPerRank": c.get("bp", 0),
+        "magicType": c["magic"], "combatTalents": c["talents"], "practitioner": c["prac"], "path": "", "bonusSphere": c["sphere"], "bpPerRank": c.get("bp", 0),
         "classSkills": {k: k in on for k in SKILLS.values()}})
+    ask = []
+    if c["name"] in PATHS:
+        titles, label = PATHS[c["name"]]
+        ask.append({"key": "path", "label": label, "options": [b["title"] for s in WIKI[c["name"]]["sections"] if s["title"] in titles for b in s["blocks"] if b["title"]]})
+    if c["name"] == "Ironclad": ask.append({"key": "package", "label": "Bulwark post", "options": ["Call Out", "Guard", "Hold Ground"]})
+    if ask: p.docs[-1]["flags"] = {"silicon-and-solstice": {"ask": ask}}
 p.save()
 
 # ---------------------------------------------------------------- races
@@ -448,3 +464,100 @@ for f in X["vehicleMods"]:
     put(p, "Vehicle Mods", "gear", f["Mod"][:m.start()] if m else f["Mod"], "upgrade", {"description": link(spec({"Price": f["Price"], "Status": status}) + f"<p>{f['Effect']}</p>"), "source": SRC, "quantity": 1, "weight": 0,
         "cost": price(f["Price"]), "equipped": False, "category": "Vehicle mod" + (f" · {status}" if status else ""), "charges": {"value": 0, "max": 0}})
 p.save()
+
+# ================================================================ stage 4: class features and archetypes
+CF, AR = Pack("class-features"), Pack("archetypes")
+KIND = {c["name"]: KINDS[c["kind"]] for c in CLASSES}
+# Rules tables sit on the feature that uses them: (class, section, block) -> feature.
+TABLES = {("Reactor", "Heat", ""): "Heat", ("Heliotrope", "Light", ""): "Stored Light", ("Bastion", "Barrier Grid", ""): "Barrier Grid", ("Sinblade", "Living Edge and Iterate", ""): "Iterate",
+          ("Chimera", "Breakout, Genome and Overgrowth", ""): "Overgrowth", ("Sys-Op", "Root and Console", ""): "Root", ("Strategist", "Legwork, Intel and Suspicion", "Security DC"): "Legwork",
+          ("Strategist", "Legwork, Intel and Suspicion", "Intel"): "Intel", ("Strategist", "Legwork, Intel and Suspicion", "Suspicion"): "Suspicion"}
+PICKS = {"Frame mod", "Discharge", "Known Ground", "Field Craft", "Gambit", "Scheme", "Vent", "Command", "Major command", "Root command", "Cultivar", "Ghost mod", "Procedure", "Routine", "Doctrine", "Genome trait", "Breakout trait"}
+AUTO = {"Opening", "Call", "Ghost ability"}
+# What an archetype does beyond trading features, read off its feature text.
+EFFECTS = {
+    "Gun Platform": {"move": {"Hardpoints": 1}},
+    "Scrap Knight": {"points": {"Frame mod": [7, 7, 12, 17]}},
+    "Skyjack": {"grants": [["Jump-Jets", 1, True], ["Thrusters", 5, True]]},
+    "Caravan Warden": {"move": {"Known Ground": 5}, "skip": {"Known Ground": 1}},
+    "Ruin Runner": {"grants": [["Ruins", 1, False]], "classChanges": {"classSkills": {"disableDevice": True}}},
+    "Architect of Ruin": {"classChanges": {"magicType": "weaving"}},
+    "Scrubber": {"grants": [["Take the Dose", 2, False], ["Bleed-Off", 11, True]]},
+    "Daemon Admin": {"skip": {"Command": 1}, "talents": [["magic-talents", "Daemonology Sphere"], ["magic-talents", "DAEMON Companion"]]},
+    "Dawnbringer": {"skip": {"Cultivar": 2}},
+    "Agronomist": {"grants": [["Hydroponics", 2, True]]},
+    "Gravetender": {"sphere": "Necrosis"},
+    "Lamplighter": {"sphere": "Radiance"},
+    "Nullifier": {"classChanges": {"casting": "none", "magicType": "none", "combatTalents": "adept"}},
+    "Lab-Grown": {"points": {"Genome trait": [1, 4, 8, 12, 16, 20]}},
+}
+def feature(cls, t, rank, group, tags, desc, category="classFeature", cost=None):
+    sp = t["spec"]; daily = sp.get("Uses") == "Once per day"
+    m = re.match(r"(\d+) points?$", cost or "")
+    return {"description": link(desc), "source": SRC, "category": category, "className": cls, "rank": rank, "group": group, "tags": " · ".join(tags), "prerequisites": t["prereq"],
+            "action": sp.get("Action", ""), "cost": cost if cost is not None else sp.get("Cost", ""), "points": int(m[1]) if m else 0, "free": False, "daily": daily, "uses": {"value": int(daily), "max": int(daily)}}
+def add(p, folder, name, img, system, cls, flags, key):
+    p.item(folder, "feat", name, img, system); d = p.docs[-1]
+    d["flags"] = {"silicon-and-solstice": flags}; i = fid(p.name, cls, key, name); d["_id"] = i; d["_key"] = f"!items!{i}"
+def text_of(t): return specline(t) + t["html"]
+FID = {}
+for c in WIKI.values():
+    cls = c["name"]; color, img = KIND[cls]; ranks = {}; top = CF.folder(cls, color)
+    tables = {TABLES[(cls, s["title"], b["title"])]: "".join(re.findall(r"<table>.*?</table>", b["html"], re.S)) for s in c["sections"] for b in s["blocks"] if (cls, s["title"], b["title"]) in TABLES}
+    used = set()
+    for s in c["sections"]:
+        ghost = [t for b in s["blocks"] for t in b["cards"] if t["tags"] == "Ghost rules"]
+        if ghost:   # thirteen short rules cards and two tables read better as one feature
+            stats = next(b for b in s["blocks"] if b["title"] == "Ghost Statistics"); pers = next(b for x in c["sections"] if x["title"] == "Personas" for b in x["blocks"] if not b["title"])
+            body = s["blocks"][0]["html"] + "".join(f"<h4>{t['name']}</h4>{text_of(t)}" for t in ghost) + f"<h3>Ghost Statistics</h3>{stats['html']}<h3>Personas</h3>{pers['html']}"
+            blank = {"spec": {}, "prereq": ""}
+            add(CF, top, "The Ghost", "aura", feature(cls, blank, 1, "", [], body), cls, {"class": cls, "kind": "feature", "rank": 1}, "")
+            ranks["The Ghost"] = 1
+        for b in s["blocks"]:
+            for t in b["cards"]:
+                if t["tags"] == "Ghost rules": continue
+                parts = tag_list = [x.strip() for x in t["tags"].split(" · ") if x.strip()]
+                rank = next((int(x[5:]) for x in parts if re.fullmatch(r"Rank \d+", x)), 0); rest = [x for x in parts if not re.fullmatch(r"Rank \d+", x)]
+                head = rest[0] if rest else ""; cost = None
+                if head in PICKS and not rank:   # Flare and Arc Strike carry a Rank: everyone gets those
+                    kind, group = "option", head; rest = rest[1:]; need = re.search(r"Rank (\d+)", t["prereq"]); need = int(need[1]) if need else 0
+                    if group in ("Major command", "Root command"): rest, group = [group], "Command"
+                    if group == "Frame mod": cost, rest = rest[0], []
+                    if group in ("Genome trait", "Breakout trait"): cost = t["spec"]["Cost"]
+                    folder = CF.folder(s["title"] if cls != "Strategist" or group != "Call" else "Calls", color, cls)
+                    flags = {"class": cls, "kind": "option", "group": group, "needs": need}; rk = 0
+                elif cls in PATHS and s["title"] in PATHS[cls][0]:
+                    kind, group, rk = "path", head, rank or 1; rest = rest[1:]; folder = CF.folder(head, color, cls); flags = {"class": cls, "kind": "path", "path": head, "rank": rk}
+                else:
+                    kind, group, rk = "feature", head if head in AUTO else "", rank or 1; rest = rest[1:] if group else rest; folder = top; flags = {"class": cls, "kind": "feature", "rank": rk}
+                    ranks[t["name"]] = rk
+                body = text_of(t)
+                if kind == "feature" and t["name"] in tables: body += tables[t["name"]]; used.add(t["name"])
+                pic = "sun" if "Capstone" in parts else "hazard" if t["role"] == "drawback" else "upgrade" if kind == "option" else img
+                add(CF, folder, t["name"], pic, feature(cls, t, rk, group, rest, body, cost=cost), cls, flags, group)
+                FID[(cls, t["name"])] = CF.docs[-1]["_id"]
+    assert used == set(tables), (cls, set(tables) - used)
+    base = lambda n: re.sub(r" \(.*", "", n)
+    for a in c["archetypes"]:
+        eff = json.loads(json.dumps(EFFECTS.get(a["name"], {}))); changes, gone, feats = [], [], []
+        for t in a["features"]:
+            parts = [x.strip() for x in t["tags"].split(" · ")]
+            hits = [m for m in (re.match(r"(Replaces|Alters) (.+)", x) for x in parts) if m]
+            assert hits, (a["name"], t["name"])
+            changes += [base(m[2]) for m in hits]
+            gone += [m[2] for m in hits if m[1] == "Replaces" and m[2] in ranks]
+            rank = next((int(x[5:]) for x in parts if re.fullmatch(r"Rank \d+", x)), 0) or min([ranks[base(m[2])] for m in hits if base(m[2]) in ranks] or [1])
+            feats.append((t, rank, [m[0] for m in hits]))
+        grants = [{"id": FID[(cls, n)], "rank": r, "free": free} for n, r, free in eff.pop("grants", [])]
+        talents = []
+        for pack, n in eff.pop("talents", []):
+            d = next(d for d in json.loads((ROOT / f"packs-src/{pack}.json").read_text()) if d["name"] == n and d.get("type") == "talent" and d["system"]["sphere"] == "Daemonology"); talents.append({"pack": pack, "id": d["_id"]})
+        flags = {"class": cls, "kind": "archetype", "changes": sorted(set(changes)), "gone": sorted(set(gone)), **eff}
+        if grants: flags["gives"] = grants
+        if talents: flags["talents"] = talents
+        body = f"<p><em>{esc(a['line'])}</em></p><p><strong>{esc(a['changes'])}</strong></p>{a['html']}" + "".join(f"<h4>{esc(t['name'])} (Rank {r} · {esc(' · '.join(h))})</h4>{text_of(t)}" for t, r, h in feats)
+        blank = {"spec": {}, "prereq": f"{cls}"}
+        add(AR, AR.folder(cls, color), a["name"], "book", feature(cls, blank, 1, "", [], body, "archetype"), cls, flags, "archetype")
+        for t, r, h in feats:
+            add(AR, AR.folder(a["name"], color, cls), t["name"], "sun" if r == 20 else "up", feature(cls, t, r, a["name"], h, text_of(t)), cls, {"class": cls, "kind": "archetypeFeature", "archetype": a["name"], "rank": r}, a["name"])
+CF.save(); AR.save()

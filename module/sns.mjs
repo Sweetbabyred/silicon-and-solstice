@@ -91,7 +91,8 @@ Hooks.once("init", () => {
   const loader = foundry.applications.handlebars?.loadTemplates ?? globalThis.loadTemplates;
   loader([
     ...Object.keys(ITEM_MODELS).map(t => `${T}/${t}.hbs`),
-    `systems/${ID}/templates/actor/talent-row.hbs`
+    `systems/${ID}/templates/actor/talent-row.hbs`,
+    `systems/${ID}/templates/actor/feature-row.hbs`
   ]);
 });
 

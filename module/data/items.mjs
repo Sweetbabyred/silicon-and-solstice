@@ -48,6 +48,7 @@ export class ClassData extends BaseItemData {
       magicType: str("none", { choices: Object.keys(SNS.magicTypes) }),
       combatTalents: str("none", { choices: Object.keys(SNS.combatTalentSchedules) }),
       practitioner: str(""),
+      path: str(),
       bonusSphere: str(),
       bpPerRank: int(0),
       classSkills: new SchemaField(Object.fromEntries(Object.keys(SNS.skills).map(k => [k, bool()])))
@@ -78,7 +79,16 @@ export class FeatData extends BaseItemData {
       category: str("feat", { choices: Object.keys(SNS.featCategories) }),
       tags: str(),
       prerequisites: str(),
-      uses: charges()
+      uses: charges(),
+      daily: bool(false),
+      // Class features and the options you pick for them
+      className: str(),
+      rank: int(0, { min: 0, max: 20 }),
+      group: str(),
+      action: str(),
+      cost: str(),
+      points: int(0, { min: 0 }),
+      free: bool(false)
     };
   }
 }

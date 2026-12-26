@@ -1,5 +1,6 @@
 import { SNS } from "../config.mjs";
 import { chatCard } from "./actor.mjs";
+import { syncClass, clearClass, archetypesOf } from "./class-sync.mjs";
 
 /** Where the compendiums keep an entry's drop instructions. */
 const SCOPE = "silicon-and-solstice";
@@ -17,6 +18,13 @@ export class SnSItem extends Item {
       ui.notifications.warn(`${actor.name} already has ${this.name}. Raise its Rank on the Features tab instead.`);
       return false;
     }
+    if (this.type === "class" && this.flags?.[SCOPE]?.ask?.length && !this.system.path) {
+      const ask = this.flags[SCOPE].ask;
+      const pick = await this.#choose("Rank 1 choices", "Registration · choose your build", ask);
+      if (!pick) return false;
+      ask.forEach((a, n) => this.updateSource(a.key === "path" ? { "system.path": a.options[pick[n]] } : { [`flags.${SCOPE}.${a.key}`]: a.options[pick[n]] }));
+    }
+    if (this.type === "feat" && !options.snsAuto && this.#refuseFeature(actor)) return false;
 
     if (this.type === "talent" && this.system.role === "sphere" && actor.items.some(i => i.type === "talent" && i.system.role === "sphere" && i.name === this.name)) {
       ui.notifications.warn(`${actor.name} already has the ${this.name}.`);
@@ -72,9 +80,75 @@ export class SnSItem extends Item {
     if (this.type === "race") this.#grantOriginTalents();
     if (this.type === "feat" && this.flags?.[SCOPE]?.magic) this.#applyCastingTradition();
     if (this.type === "feat" && this.flags?.[SCOPE]?.martial) this.#grantTraining();
+    if (this.type === "feat" && this.flags?.[SCOPE]?.kind === "archetype") this.#applyArchetype();
     if (this.type !== "class") return;
     const type = this.system.magicType;
     if (type !== "none" && this.parent.system.magic?.type === "none") this.parent.update({ "system.magic.type": type });
+    syncClass(this.parent, this, { created: true });
+  }
+
+  /** A new Rank, or a new core, season or persona, brings its features. */
+  _onUpdate(changed, options, userId) {
+    super._onUpdate(changed, options, userId);
+    if (userId !== game.user.id || this.type !== "class" || this.parent?.documentName !== "Actor") return;
+    if (changed.system?.levels !== undefined || changed.system?.path !== undefined) syncClass(this.parent, this);
+  }
+
+  /** Rules for class features dropped by hand. True means no. */
+  #refuseFeature(actor) {
+    const f = this.flags?.[SCOPE] ?? {};
+    if (!f.class || !f.kind) return false;
+    const cls = actor.items.find(i => i.type === "class" && i.name === f.class);
+    if (f.kind === "archetype") {
+      if (!cls) return ui.notifications.warn(`${this.name} is a ${f.class} archetype. Add the ${f.class} class first.`) || true;
+      const root = n => n.toLowerCase().replace(/s$/, "");
+      const mine = new Set((f.changes ?? []).map(root));
+      for (const a of archetypesOf(actor, f.class)) {
+        if (a.name === this.name) return ui.notifications.warn(`${actor.name} is already a ${this.name}.`) || true;
+        const clash = (a.flags?.[SCOPE]?.changes ?? []).filter(n => mine.has(root(n)));
+        if (clash.length) return ui.notifications.warn(`${this.name} and ${a.name} both change ${clash.join(", ")}. Two archetypes cannot change the same feature.`) || true;
+      }
+      return false;
+    }
+    if (f.kind === "option") {
+      const rank = cls?.system.levels ?? 0;
+      if (!cls) ui.notifications.warn(`${this.name} belongs to the ${f.class}, which ${actor.name} does not have.`);
+      else if (f.needs > rank) ui.notifications.warn(`${this.name} needs ${f.class} Rank ${f.needs}. ${actor.name} is Rank ${rank}.`);
+      return false;
+    }
+    if (actor.items.some(i => i.type === "feat" && i.name === this.name && i.system.className === f.class && i.system.group === this.system.group)) {
+      ui.notifications.warn(`${actor.name} already has ${this.name}.`);
+      return true;
+    }
+    return false;
+  }
+
+  /** An archetype can change the class itself, as well as its features. The old values are kept for when it leaves. */
+  async #applyArchetype() {
+    const actor = this.parent, f = this.flags[SCOPE];
+    const cls = actor.items.find(i => i.type === "class" && i.name === f.class);
+    if (!cls) return;
+    if (f.classChanges) {
+      const was = cls.system.toObject?.() ?? cls.system;
+      const before = {};
+      for (const [k, v] of Object.entries(f.classChanges)) before[k] = typeof v === "object" ? Object.fromEntries(Object.keys(v).map(x => [x, was[k][x]])) : was[k];
+      await this.update({ [`flags.${SCOPE}.before`]: before });
+      await cls.update({ system: f.classChanges });
+      const type = f.classChanges.magicType;
+      if (type && actor.system.magic.type === before.magicType) await actor.update({ "system.magic.type": type });
+    }
+    await syncClass(actor, cls);
+  }
+
+  async #undoArchetype(actor) {
+    const f = this.flags[SCOPE];
+    const cls = actor.items.find(i => i.type === "class" && i.name === f.class);
+    if (!cls) return;
+    if (f.before) {
+      await cls.update({ system: f.before });
+      if (f.classChanges.magicType && actor.system.magic.type === f.classChanges.magicType) await actor.update({ "system.magic.type": f.before.magicType });
+    }
+    await syncClass(actor, cls);
   }
 
   /** Ids of the origin talents a race brought with it. */
@@ -93,6 +167,8 @@ export class SnSItem extends Item {
     const actor = this.parent;
     if (options.snsReplace || userId !== game.user.id || actor?.documentName !== "Actor") return;
     const own = this.flags?.[SCOPE] ?? {};
+    if (this.type === "class") return void clearClass(actor, this.name);
+    if (own.kind === "archetype") return void this.#undoArchetype(actor);
     const ids = this.type === "race" ? SnSItem.originTalents(actor, this.name) : own.martial ? SnSItem.traditionTalents(actor, this.id) : [];
     if (ids.length) actor.deleteEmbeddedDocuments("Item", ids);
     if (own.martial && actor.system.martial?.tradition === this.name) actor.update({ "system.martial.tradition": "" });
@@ -176,7 +252,7 @@ export class SnSItem extends Item {
     const s = this.system;
     const tags = [];
     if (this.type === "talent") tags.push(s.sphere, s.role === "talent" ? "" : SNS.talentRoles[s.role], s.tags, s.legendary ? "Legendary" : "", s.action, s.cost);
-    if (this.type === "feat") tags.push(s.tags);
+    if (this.type === "feat") tags.push(s.className ? `${s.className}${s.rank ? ` ${s.rank}` : ""}` : "", s.group, s.tags, s.action, s.cost);
     if (this.type === "hypertech") tags.push(s.effect);
     if (this.type === "cybernetic") tags.push(s.effect);
     return ChatMessage.implementation.create({

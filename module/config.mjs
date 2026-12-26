@@ -106,8 +106,64 @@ SNS.talentKinds = { magic: "Magic talent", combat: "Combat talent", origin: "Ori
 SNS.talentRoles = {
   sphere: "Sphere", base: "Base ability", package: "Package", talent: "Talent", drawback: "Drawback (+1 talent)"
 };
+/** The one-time choice some classes make at Rank 1. */
+SNS.classPaths = {
+  Reactor: { label: "Reactor Core", options: ["Fission", "Fusion", "Decay", "Breeder"] },
+  Heliotrope: { label: "Season", options: ["Spring", "Summer", "Autumn", "Winter"] },
+  Echo: { label: "Persona", options: ["Upload", "Fragment", "Stray"] }
+};
+/** Options each class picks, and the Ranks it picks them at, or the points it spends on them. */
+SNS.classPicks = {
+  Ironclad: [{ group: "Frame mod", label: "Frame mods", one: "frame", points: r => r + 1 }],
+  Dynamo: [{ group: "Discharge", label: "Discharges", one: "discharge", ranks: [2, 4, 6, 8, 10, 12, 14, 16, 18, 20] }],
+  Outrider: [
+    { group: "Known Ground", label: "Known Grounds", one: "Known Ground", ranks: [1, 5, 9, 13, 17] },
+    { group: "Field Craft", label: "Field Craft", one: "Field Craft", ranks: [2, 6, 10, 14, 18] }
+  ],
+  Strategist: [
+    { group: "Gambit", label: "Gambits", one: "gambit", ranks: [3, 6, 9, 12, 15, 18] },
+    { group: "Scheme", label: "Schemes", one: "scheme", ranks: [4, 8, 12, 16] }
+  ],
+  Reactor: [{ group: "Vent", label: "Vents", one: "vent", ranks: [2, 4, 6, 8, 10, 12, 14, 16, 18] }],
+  "Sys-Op": [{ group: "Command", label: "Commands", one: "command", ranks: [1, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20] }],
+  Heliotrope: [{ group: "Cultivar", label: "Cultivars", one: "cultivar", ranks: [2, 4, 6, 8, 10, 12, 14, 16, 18] }],
+  Echo: [{ group: "Ghost mod", label: "Ghost mods", one: "ghost mod", ranks: [1, 4, 7, 10, 13, 16, 19] }],
+  Auditor: [{ group: "Procedure", label: "Procedures", one: "procedure", ranks: [4, 8, 12, 16] }],
+  Sinblade: [{ group: "Routine", label: "Routines", one: "routine", ranks: [4, 8, 12, 16] }],
+  Bastion: [{ group: "Doctrine", label: "Doctrines", one: "doctrine", ranks: [4, 8, 12, 16] }],
+  Chimera: [
+    { group: "Genome trait", label: "Genome traits", one: "genome", points: r => 2 + Math.floor(r / 2) },
+    { group: "Breakout trait", label: "Breakout traits", one: "Breakout", points: r => r + 2 }
+  ]
+};
+/**
+ * Class pools. `max(rank, mod, n)`: mod(key) is an ability modifier ("cam" for the casting ability), and n(name) counts a
+ * feature or option by name. `rest` says what a night's rest does: "full", "empty", or nothing.
+ */
+const half = r => Math.floor(r / 2);
+SNS.classPools = {
+  frameCore: { class: "Ironclad", label: "Core charges", rest: "full", max: (r, mod, n) => Math.max(1, half(r) + mod("int")) + 2 * n("Overcharged Core") },
+  frameBP: { class: "Ironclad", label: "Frame BP", rest: "full", max: (r, mod, n) => Math.max(10, (n("Junk Frame") ? 7 : 5) * r) + 5 * n("Matrix Capacitor") },
+  flux: { class: "Dynamo", label: "Flux", rest: "empty", max: (r, mod) => Math.max(1, half(r) + mod("cha")) },
+  read: { class: "Outrider", label: "Read", max: (r, mod, n) => 3 + Math.floor(r / 5) + 2 * n("Hunter's Patience") + 3 * n("Apex Hunter") },
+  prep: { class: "Strategist", label: "Prep", max: (r, mod, n) => Math.max(2, half(r) + mod("int")) + 2 * n("Deep Prep") + 3 * n("Long Game") + 2 * n("According to Plan") },
+  heat: { class: "Reactor", label: "Heat", max: (r, mod, n) => Math.max(1, half(r) + mod("cam")) + 2 * n("Thermal Mass") + 3 * n("Magnetic Bottle") },
+  light: { class: "Heliotrope", label: "Light", max: (r, mod, n) => Math.max(2, half(r) + mod("cam")) + n("Reap") + 2 * n("Stockpile") + 2 * n("Lantern Bearer") },
+  overlay: { class: "Echo", label: "Ghost Overlay rounds", rank: 3, needs: "Ghost Overlay", rest: "full", max: r => 3 + (r >= 17 ? 2 * r : r) },
+  recall: { class: "Echo", label: "Recall", rank: 6, rest: "full", max: r => Math.floor((r - 2) / 4) },
+  evidence: { class: "Auditor", label: "Evidence", rest: "empty", max: (r, mod, n) => Math.max(1, half(r) + mod("int")) + 2 * n("Asset Forfeiture") },
+  holdFast: { class: "Bastion", label: "Hold Fast", rank: 5, rest: "full", max: (r, mod) => Math.max(0, 1 + mod("wis")) },
+  breakout: { class: "Chimera", label: "Breakout rounds", rest: "full", max: (r, mod) => Math.max(0, 4 + mod("wis") + 2 * (r - 1)) }
+};
+SNS.poolMax = (pool, actor, rank) => {
+  const sys = actor.system;
+  const mod = k => sys.abilities?.[k === "cam" ? sys.magic?.ability : k]?.mod ?? 0;
+  const n = name => actor.items.filter(i => i.type === "feat" && i.name === name && i.system.className === pool.class).length;
+  return pool.max(rank, mod, n);
+};
+
 SNS.featCategories = {
-  feat: "Feat", classFeature: "Class feature", racial: "Racial trait",
+  feat: "Feat", classFeature: "Class feature", archetype: "Archetype", racial: "Racial trait",
   tradition: "Tradition", other: "Other"
 };
 

@@ -331,7 +331,8 @@ export class SnSActor extends Actor {
       "system.health.bp.value": max,
       "system.health.disrupted": false,
       "system.health.burn": h.burn + burn,
-      "system.health.wp.value": wp
+      "system.health.wp.value": wp,
+      ...(this.system.resources.flux?.auto ? { "system.resources.flux.value": this.system.resources.flux.max } : {})
     });
     const notes = [
       `Full-round action; provokes attacks of opportunity.`,
@@ -361,8 +362,15 @@ export class SnSActor extends Actor {
       "system.magic.sp.value": sys.magic.sp.max,
       "system.martial.focus": true
     });
-    const daily = this.items.filter(i => i.type === "hypertech" && i.system.daily && i.system.charges.value < i.system.charges.max);
-    if (daily.length) await this.updateEmbeddedDocuments("Item", daily.map(i => ({ _id: i.id, "system.charges.value": i.system.charges.max })));
+    const pools = {};
+    for (const [key, r] of Object.entries(sys.resources)) {
+      const rule = r.auto ? SNS.classPools[key].rest : null;
+      if (rule && r.value !== (rule === "full" ? r.max : 0)) pools[`system.resources.${key}.value`] = rule === "full" ? r.max : 0;
+    }
+    if (Object.keys(pools).length) await this.update(pools);
+    const uses = i => (i.type === "feat" ? i.system.uses : i.system.charges);
+    const daily = this.items.filter(i => ["hypertech", "feat"].includes(i.type) && i.system.daily && uses(i).value < uses(i).max);
+    if (daily.length) await this.updateEmbeddedDocuments("Item", daily.map(i => ({ _id: i.id, [`system.${i.type === "feat" ? "uses" : "charges"}.value`]: uses(i).max })));
     await ChatMessage.implementation.create({
       speaker: this.speaker,
       content: chatCard(`${this.name} ${kind === "day" ? "takes a full day of bed rest" : "rests for the night"}`, { label: "RIN // Rest cycle", tone: "sun",

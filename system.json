@@ -2,7 +2,7 @@
   "id": "silicon-and-solstice",
   "title": "Silicon & Solstice",
   "description": "Character sheets and rolls for Silicon & Solstice, a post-post-apocalyptic solarpunk setting. Uses Open Game Content; see OGL-NOTICE.md.",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "compatibility": {
     "minimum": "13",
     "verified": "13"
@@ -93,12 +93,34 @@
   "url": "https://github.com/Sweetbabyred/silicon-and-solstice",
   "readme": "https://github.com/Sweetbabyred/silicon-and-solstice/blob/main/README.md",
   "manifest": "https://github.com/Sweetbabyred/silicon-and-solstice/releases/latest/download/system.json",
-  "download": "https://github.com/Sweetbabyred/silicon-and-solstice/releases/download/v0.5.0/silicon-and-solstice.zip",
+  "download": "https://github.com/Sweetbabyred/silicon-and-solstice/releases/download/v0.6.0/silicon-and-solstice.zip",
   "packs": [
     {
       "name": "classes",
       "label": "Classes",
       "path": "packs/classes",
+      "type": "Item",
+      "system": "silicon-and-solstice",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "class-features",
+      "label": "Class Features",
+      "path": "packs/class-features",
+      "type": "Item",
+      "system": "silicon-and-solstice",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "archetypes",
+      "label": "Archetypes",
+      "path": "packs/archetypes",
       "type": "Item",
       "system": "silicon-and-solstice",
       "ownership": {
@@ -235,6 +257,8 @@
       "color": "#f2b043",
       "packs": [
         "classes",
+        "class-features",
+        "archetypes",
         "races",
         "weapons",
         "armor",

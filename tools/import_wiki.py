@@ -146,3 +146,27 @@ x["gear"] += [dict(r, page="Insurance") for r in table("eq-services") if r["sect
 x["vehicles"], x["vehicleMods"] = table("eq-vehicles", lambda h: h[0] == "Vehicle"), table("eq-vehicles", lambda h: h[0] == "Mod")
 (OUT.parent / "items.json").write_text(json.dumps(x, indent=1, ensure_ascii=False) + "\n", encoding="utf8")
 print({k: len(v) for k, v in x.items()})
+
+# ---------------------------------------------------------------- stage 4: classes.json
+def tag_parts(t): return [p.strip() for p in t["tags"].split(" · ") if p.strip()]
+out4 = []
+for a in soup.select('article[id^="class-"]'):
+    c = dict(name=text(a.find("h1")), sections=[], archetypes=[])
+    for sec in a.select("details.sec"):
+        title, body = text(sec.find("h2")), sec.select_one(".sec-body")
+        if title in ("Class Details", "Progression", "In the Setting"): continue
+        if title == "Archetypes":
+            for d in body.select("details.arch"):
+                inner = d.select_one(".arch-body")
+                c["archetypes"].append(dict(name=text(d.select_one(".arch-name")), line=text(d.select_one(".arch-line")), changes=text(d.select_one(".arch-changes")),
+                    html="".join(block(p) for p in inner.find_all("p", recursive=False)), features=[talent(t) for t in inner.select("div.talent")]))
+            continue
+        blocks = [dict(title="", html="", cards=[])]
+        for e in body.find_all(recursive=False):
+            if e.name == "h3": blocks.append(dict(title=text(e), html="", cards=[]))
+            elif "talents" in (e.get("class") or []): blocks[-1]["cards"] += [talent(t) for t in e.select("div.talent")]
+            elif "xref" not in (e.get("class") or []): blocks[-1]["html"] += block(e)
+        c["sections"].append(dict(title=title, blocks=blocks))
+    out4.append(c)
+(OUT.parent / "classes.json").write_text(json.dumps(out4, indent=1, ensure_ascii=False) + "\n", encoding="utf8")
+print(len(out4), "classes,", sum(len(b["cards"]) for c in out4 for s in c["sections"] for b in s["blocks"]), "features and options,", sum(len(c["archetypes"]) for c in out4), "archetypes with", sum(len(x["features"]) for c in out4 for x in c["archetypes"]), "features")

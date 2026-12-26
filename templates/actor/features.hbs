@@ -34,8 +34,10 @@
             <img src="{{img}}" alt="">
             <a class="name" data-action="itemEdit">{{name}}</a>
             <span class="tags"><span class="tag">d{{system.hd}}</span><span class="tag">{{snsLookup @root.config.babProgressions system.bab}} BAB</span></span>
+            {{#if paths}}<select class="path" data-item-field="system.path" title="{{pathLabel}}">{{selectOptions paths selected=system.path}}</select>{{/if}}
             <span class="levels">Rank <input type="number" data-item-field="system.levels" value="{{system.levels}}" min="0" max="20"></span>
             <span class="controls">
+              <a data-action="syncClass" title="Add any features missing for this Rank"><i class="fa-solid fa-rotate"></i></a>
               <a data-action="itemEdit" title="Edit"><i class="fa-solid fa-pen"></i></a>
               <a data-action="itemDelete" title="Delete"><i class="fa-solid fa-trash"></i></a>
             </span>
@@ -47,8 +49,27 @@
     </div>
   </div>
 
+  {{#each classFeatures}}
+  <div class="panel class-features">
+    <h3>{{name}} <span class="count">Rank {{rank}}{{#if path}} · {{path}}{{/if}}</span></h3>
+    {{#if archetypes.length}}
+    <h4>Archetypes</h4>
+    <ul class="item-list">{{#each archetypes}}{{> "systems/silicon-and-solstice/templates/actor/feature-row.hbs"}}{{/each}}</ul>
+    {{/if}}
+    {{#if features.length}}
+    {{#if archetypes.length}}<h4>Features</h4>{{/if}}
+    <ul class="item-list">{{#each features}}{{> "systems/silicon-and-solstice/templates/actor/feature-row.hbs"}}{{/each}}</ul>
+    {{else}}<p class="empty-line">No features on file. Press the circling arrows beside the class to add them.</p>{{/if}}
+    {{#each picks}}
+    <h4>{{label}} <span class="count {{#if over}}over{{/if}}" title="{{#if points}}Points spent / available{{else}}Chosen / available at this Rank{{/if}}">{{used}} / {{max}}{{#if points}} pts{{/if}}</span></h4>
+    {{#if items.length}}<ul class="item-list">{{#each items}}{{> "systems/silicon-and-solstice/templates/actor/feature-row.hbs"}}{{/each}}</ul>
+    {{else}}<p class="empty-line">None chosen. Drag them from the Class Features compendium.</p>{{/if}}
+    {{/each}}
+  </div>
+  {{/each}}
+
   {{#each featGroups}}
-  {{#if (or items.length (eq key "feat") (eq key "classFeature"))}}
+  {{#if (or items.length (eq key "feat"))}}
   <div class="panel">
     <h3>{{label}}s <a class="add" data-action="itemCreate" data-type="feat" data-category="{{key}}" title="Add"><i class="fa-solid fa-plus"></i></a></h3>
     {{#if items.length}}

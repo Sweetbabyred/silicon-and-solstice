@@ -12,7 +12,7 @@
   "flags": {},
   "_stats": {
    "systemId": "silicon-and-solstice",
-   "systemVersion": "0.5.0",
+   "systemVersion": "0.6.0",
    "coreVersion": "13"
   }
  },
@@ -39,6 +39,7 @@
    "magicType": "none",
    "combatTalents": "expert",
    "practitioner": "int",
+   "path": "",
    "bonusSphere": "Bulwark",
    "bpPerRank": 0,
    "classSkills": {
@@ -87,10 +88,24 @@
   "ownership": {
    "default": 0
   },
-  "flags": {},
+  "flags": {
+   "silicon-and-solstice": {
+    "ask": [
+     {
+      "key": "package",
+      "label": "Bulwark post",
+      "options": [
+       "Call Out",
+       "Guard",
+       "Hold Ground"
+      ]
+     }
+    ]
+   }
+  },
   "_stats": {
    "systemId": "silicon-and-solstice",
-   "systemVersion": "0.5.0",
+   "systemVersion": "0.6.0",
    "coreVersion": "13"
   }
  },
@@ -117,6 +132,7 @@
    "magicType": "none",
    "combatTalents": "expert",
    "practitioner": "cha",
+   "path": "",
    "bonusSphere": "",
    "bpPerRank": 0,
    "classSkills": {
@@ -168,7 +184,7 @@
   "flags": {},
   "_stats": {
    "systemId": "silicon-and-solstice",
-   "systemVersion": "0.5.0",
+   "systemVersion": "0.6.0",
    "coreVersion": "13"
   }
  },
@@ -195,6 +211,7 @@
    "magicType": "none",
    "combatTalents": "expert",
    "practitioner": "wis",
+   "path": "",
    "bonusSphere": "Recon",
    "bpPerRank": 0,
    "classSkills": {
@@ -246,7 +263,7 @@
   "flags": {},
   "_stats": {
    "systemId": "silicon-and-solstice",
-   "systemVersion": "0.5.0",
+   "systemVersion": "0.6.0",
    "coreVersion": "13"
   }
  },
@@ -273,6 +290,7 @@
    "magicType": "none",
    "combatTalents": "adept",
    "practitioner": "int",
+   "path": "",
    "bonusSphere": "",
    "bpPerRank": 0,
    "classSkills": {
@@ -324,7 +342,7 @@
   "flags": {},
   "_stats": {
    "systemId": "silicon-and-solstice",
-   "systemVersion": "0.5.0",
+   "systemVersion": "0.6.0",
    "coreVersion": "13"
   }
  },
@@ -341,7 +359,7 @@
   "flags": {},
   "_stats": {
    "systemId": "silicon-and-solstice",
-   "systemVersion": "0.5.0",
+   "systemVersion": "0.6.0",
    "coreVersion": "13"
   }
  },
@@ -352,7 +370,7 @@
   "type": "class",
   "img": "icons/svg/lightning.svg",
   "system": {
-   "description": "<p>Every Radiation Mage pays for power with their body. A Reactor stopped fighting the bill: they bank the dose as Heat, run hot, and go critical when it counts.</p><ul><li><strong>Proficiencies:</strong> Simple weapons and light armor.</li><li><strong>Casting:</strong> You start with a Radiation casting tradition at Rank 1, such as Geiger, Curie or Gray. It sets your casting ability modifier. You have no martial tradition. You are a high caster: your caster level equals your Rank. You gain 2 bonus magic talents at Rank 1 and a magic talent each time your caster level rises.</li><li><strong>Saves:</strong> Saves against your Reactor features use <strong>DC 10 + half your caster level + your casting ability modifier</strong>, unless a feature says otherwise.</li><li><strong>Bonus sphere:</strong> You gain the Ruin sphere as a bonus magic talent at Rank 1. If you already have it, you gain a Ruin talent instead.</li></ul><h3>Features by Rank</h3><table><thead><tr><th>Rank</th><th>Features</th></tr></thead><tbody><tr><td>1</td><td>Radiation tradition, Ruin, Heat, Core Temperature, Flare, Reactor Core</td></tr><tr><td>2</td><td>Vent</td></tr><tr><td>3</td><td>Heat Sink</td></tr><tr><td>4</td><td>Vent</td></tr><tr><td>5</td><td>Go Critical, core feature</td></tr><tr><td>6</td><td>Vent</td></tr><tr><td>7</td><td>Thermal Mass</td></tr><tr><td>8</td><td>Vent</td></tr><tr><td>9</td><td>Core feature</td></tr><tr><td>10</td><td>Vent</td></tr><tr><td>11</td><td>Twin Vent</td></tr><tr><td>12</td><td>Vent</td></tr><tr><td>13</td><td>Core feature</td></tr><tr><td>14</td><td>Vent</td></tr><tr><td>15</td><td>Meltdown Control</td></tr><tr><td>16</td><td>Vent</td></tr><tr><td>17</td><td>Core feature</td></tr><tr><td>18</td><td>Vent</td></tr><tr><td>19</td><td>Hot Start</td></tr><tr><td>20</td><td>Daystar</td></tr></tbody></table>",
+   "description": "<p>Every Radiation Mage pays for power with their body. A Reactor stopped fighting the bill: they bank the dose as Heat, run hot, and go critical when it counts.</p><ul><li><strong>Proficiencies:</strong> Simple weapons and light armor.</li><li><strong>Casting:</strong> You start with a Radiation casting tradition at Rank 1, such as Geiger, Curie or Gray. It sets your casting ability modifier. You have no martial tradition. You are a high caster: your caster level equals your Rank. You gain 2 bonus magic talents at Rank 1 and a magic talent each time your caster level rises.</li><li><strong>Saves:</strong> Saves against your Reactor features use <strong>DC 10 + half your caster level + your casting ability modifier</strong>, unless a feature says otherwise.</li><li><strong>Bonus sphere:</strong> You gain the Ruin sphere as a bonus magic talent at Rank 1. If you already have it, you gain a Ruin talent instead.</li></ul><h3>Features by Rank</h3><table><thead><tr><th>Rank</th><th>Features</th></tr></thead><tbody><tr><td>1</td><td>Radiation tradition, Ruin, Heat, Core Temperature, Flare, Reactor Core</td></tr><tr><td>2</td><td>Vent</td></tr><tr><td>3</td><td>Heat Sink</td></tr><tr><td>4</td><td>Vent</td></tr><tr><td>5</td><td>Go Critical, core feature</td></tr><tr><td>6</td><td>Vent</td></tr><tr><td>7</td><td>Thermal Mass</td></tr><tr><td>8</td><td>Vent</td></tr><tr><td>9</td><td>Core feature</td></tr><tr><td>10</td><td>Vent</td></tr><tr><td>11</td><td>Twin Vent</td></tr><tr><td>12</td><td>Vent</td></tr><tr><td>13</td><td>Core feature</td></tr><tr><td>14</td><td>Vent</td></tr><tr><td>15</td><td>Meltdown Control</td></tr><tr><td>16</td><td>Vent</td></tr><tr><td>17</td><td>Core feature</td></tr><tr><td>18</td><td>Vent</td></tr><tr><td>19</td><td>Hot Start</td></tr><tr><td>20</td><td>Daystar</td></tr></tbody></table><h3>Reactor Cores</h3><h4>Fission</h4><p>Split the atom and let it run. A Fission core feeds itself: once it is hot, it gets hotter every turn, and a Fission Reactor has to keep venting or melt down. In exchange, nothing burns faster.</p><h4>Fusion</h4><p>A small sun, like the one in Machon: slow to light, and once lit, it does not go out. A Fusion Reactor holds Heat from one fight to the next, gets some of it back every time it vents, and shares its warmth with the people beside it.</p><h4>Decay</h4><p>Slow, patient and lethal, like the cells that power a Silicon Age beacon for a hundred years. A Decay Reactor does not burn its Heat. It leaves it in its enemies as a dose, and waits.</p><h4>Breeder</h4><p>A breeder makes more fuel than it burns. A Breeder Reactor drinks in whatever energy hits it, holds it as Heat, and turns Heat back into spell points. It is the Reactor that stands at the front.</p>",
    "source": "Silicon & Solstice rules",
    "levels": 1,
    "role": "Blaster",
@@ -368,6 +386,7 @@
    "magicType": "radiation",
    "combatTalents": "none",
    "practitioner": "",
+   "path": "",
    "bonusSphere": "Ruin",
    "bpPerRank": 0,
    "classSkills": {
@@ -416,10 +435,25 @@
   "ownership": {
    "default": 0
   },
-  "flags": {},
+  "flags": {
+   "silicon-and-solstice": {
+    "ask": [
+     {
+      "key": "path",
+      "label": "Reactor Core",
+      "options": [
+       "Fission",
+       "Fusion",
+       "Decay",
+       "Breeder"
+      ]
+     }
+    ]
+   }
+  },
   "_stats": {
    "systemId": "silicon-and-solstice",
-   "systemVersion": "0.5.0",
+   "systemVersion": "0.6.0",
    "coreVersion": "13"
   }
  },
@@ -446,6 +480,7 @@
    "magicType": "weaving",
    "combatTalents": "none",
    "practitioner": "",
+   "path": "",
    "bonusSphere": "Scan",
    "bpPerRank": 0,
    "classSkills": {
@@ -497,7 +532,7 @@
   "flags": {},
   "_stats": {
    "systemId": "silicon-and-solstice",
-   "systemVersion": "0.5.0",
+   "systemVersion": "0.6.0",
    "coreVersion": "13"
   }
  },
@@ -508,7 +543,7 @@
   "type": "class",
   "img": "icons/svg/lightning.svg",
   "system": {
-   "description": "<p>A sun is a radiation source. Heliotropes remember that: they turn toward the light, bank it, and spend it clean, on healing that does not make the healer sick.</p><ul><li><strong>Proficiencies:</strong> Simple weapons and light armor.</li><li><strong>Casting:</strong> You start with a Radiation casting tradition at Rank 1, such as Geiger, Curie or Gray. It sets your casting ability modifier. You have no martial tradition. You are a mid caster, except with the Regenesis sphere, which uses your Rank as its caster level. You gain 2 bonus magic talents at Rank 1 and a magic talent each time your caster level rises.</li><li><strong>Saves:</strong> Saves against your Heliotrope features use <strong>DC 10 + half your Rank + your casting ability modifier</strong>.</li><li><strong>Bonus sphere:</strong> You gain the Regenesis sphere as a bonus magic talent at Rank 1 (Lifebringer).</li></ul><h3>Features by Rank</h3><table><thead><tr><th>Rank</th><th>Features</th></tr></thead><tbody><tr><td>1</td><td>Radiation tradition, Lifebringer, stored light, Photosynthesis, Sunlamp, gardens (10 ft.), Season</td></tr><tr><td>2</td><td>Cultivar</td></tr><tr><td>3</td><td>Burn the Dead</td></tr><tr><td>4</td><td>Cultivar</td></tr><tr><td>5</td><td>Season feature</td></tr><tr><td>6</td><td>Cultivar, gardens grow (15 ft.)</td></tr><tr><td>7</td><td>Turn to the Light</td></tr><tr><td>8</td><td>Cultivar</td></tr><tr><td>9</td><td>Season feature, Second Garden</td></tr><tr><td>10</td><td>Cultivar</td></tr><tr><td>11</td><td>Daybreak</td></tr><tr><td>12</td><td>Cultivar, gardens grow (20 ft.)</td></tr><tr><td>13</td><td>Season feature, Grow-Lamp</td></tr><tr><td>14</td><td>Cultivar</td></tr><tr><td>15</td><td>Solar Flare</td></tr><tr><td>16</td><td>Cultivar</td></tr><tr><td>17</td><td>Season feature, Inner Light</td></tr><tr><td>18</td><td>Cultivar, gardens grow (25 ft.)</td></tr><tr><td>19</td><td>Perennial</td></tr><tr><td>20</td><td>Solstice</td></tr></tbody></table>",
+   "description": "<p>A sun is a radiation source. Heliotropes remember that: they turn toward the light, bank it, and spend it clean, on healing that does not make the healer sick.</p><ul><li><strong>Proficiencies:</strong> Simple weapons and light armor.</li><li><strong>Casting:</strong> You start with a Radiation casting tradition at Rank 1, such as Geiger, Curie or Gray. It sets your casting ability modifier. You have no martial tradition. You are a mid caster, except with the Regenesis sphere, which uses your Rank as its caster level. You gain 2 bonus magic talents at Rank 1 and a magic talent each time your caster level rises.</li><li><strong>Saves:</strong> Saves against your Heliotrope features use <strong>DC 10 + half your Rank + your casting ability modifier</strong>.</li><li><strong>Bonus sphere:</strong> You gain the Regenesis sphere as a bonus magic talent at Rank 1 (Lifebringer).</li></ul><h3>Features by Rank</h3><table><thead><tr><th>Rank</th><th>Features</th></tr></thead><tbody><tr><td>1</td><td>Radiation tradition, Lifebringer, stored light, Photosynthesis, Sunlamp, gardens (10 ft.), Season</td></tr><tr><td>2</td><td>Cultivar</td></tr><tr><td>3</td><td>Burn the Dead</td></tr><tr><td>4</td><td>Cultivar</td></tr><tr><td>5</td><td>Season feature</td></tr><tr><td>6</td><td>Cultivar, gardens grow (15 ft.)</td></tr><tr><td>7</td><td>Turn to the Light</td></tr><tr><td>8</td><td>Cultivar</td></tr><tr><td>9</td><td>Season feature, Second Garden</td></tr><tr><td>10</td><td>Cultivar</td></tr><tr><td>11</td><td>Daybreak</td></tr><tr><td>12</td><td>Cultivar, gardens grow (20 ft.)</td></tr><tr><td>13</td><td>Season feature, Grow-Lamp</td></tr><tr><td>14</td><td>Cultivar</td></tr><tr><td>15</td><td>Solar Flare</td></tr><tr><td>16</td><td>Cultivar</td></tr><tr><td>17</td><td>Season feature, Inner Light</td></tr><tr><td>18</td><td>Cultivar, gardens grow (25 ft.)</td></tr><tr><td>19</td><td>Perennial</td></tr><tr><td>20</td><td>Solstice</td></tr></tbody></table><h3>Seasons</h3><h4>Spring</h4><p>The season of new growth, and of healers. A Spring Heliotrope heals more, heals more people at once, and keeps their gardens full of people getting back up.</p><h4>Summer</h4><p>The season of the high sun, and of Heliotropes who fight. A Summer Heliotrope focuses light into fire, scorches the ground under their enemies, and is at their best under an open sky.</p><h4>Autumn</h4><p>The season of the harvest, and of letting go. Autumn Heliotropes work hospices and battlefields: they take something back from every ending, starve their enemies of healing, and store up light for the lean times.</p><h4>Winter</h4><p>The season of endurance. Winter Heliotropes come from the Vancouver Moors, the high passes and the deep underlevels, where the job is keeping everyone alive until spring. Their gardens slow their enemies and keep the dying from slipping away.</p>",
    "source": "Silicon & Solstice rules",
    "levels": 1,
    "role": "Healer, support",
@@ -524,6 +559,7 @@
    "magicType": "radiation",
    "combatTalents": "none",
    "practitioner": "",
+   "path": "",
    "bonusSphere": "Regenesis",
    "bpPerRank": 0,
    "classSkills": {
@@ -572,10 +608,25 @@
   "ownership": {
    "default": 0
   },
-  "flags": {},
+  "flags": {
+   "silicon-and-solstice": {
+    "ask": [
+     {
+      "key": "path",
+      "label": "Season",
+      "options": [
+       "Spring",
+       "Summer",
+       "Autumn",
+       "Winter"
+      ]
+     }
+    ]
+   }
+  },
   "_stats": {
    "systemId": "silicon-and-solstice",
-   "systemVersion": "0.5.0",
+   "systemVersion": "0.6.0",
    "coreVersion": "13"
   }
  },
@@ -586,7 +637,7 @@
   "type": "class",
   "img": "icons/svg/lightning.svg",
   "system": {
-   "description": "<p>Weavers who share their head with someone else: a whole mind with nowhere else to live, a fragment of a stranger's backup, or something out of a Silicon Age ruin that the RIN has never logged.</p><p>Every Echo has a <strong>ghost</strong>: a mind that lives in their implants, has no body of its own, and weaves better than they do.</p><ul><li><strong>Proficiencies:</strong> Simple weapons and light armor.</li><li><strong>Casting:</strong> You start with a SIN Weaving casting tradition at Rank 1, such as Rigger, Wired or Nanoborn. It sets your casting ability modifier. You have no martial tradition. You are a low caster: your caster level is half your Rank (minimum 1). You and your ghost share one pool of spell points (see Shared Pool). You gain 2 bonus magic talents at Rank 1 and a magic talent each time your caster level rises.</li><li><strong>Saves:</strong> Saves against your Echo features use <strong>DC 10 + half your Rank + your casting ability modifier</strong>. Your ghost's sphere abilities use its own caster level and casting ability modifier.</li></ul><h3>Features by Rank</h3><table><thead><tr><th>Rank</th><th>Features</th></tr></thead><tbody><tr><td>1</td><td>SIN Weaving tradition, ghost, Shared Pool, Ride, Manifest, ghost mod</td></tr><tr><td>2</td><td>Jump, Live Feed</td></tr><tr><td>3</td><td>Ghost Overlay</td></tr><tr><td>4</td><td>Interference, ghost mod</td></tr><tr><td>5</td><td>Background Process</td></tr><tr><td>6</td><td>Recall 1/day</td></tr><tr><td>7</td><td>Ghost mod</td></tr><tr><td>8</td><td>Ghost Overlay improves</td></tr><tr><td>9</td><td>Proxy</td></tr><tr><td>10</td><td>Fused, Recall 2/day, ghost mod</td></tr><tr><td>11</td><td>Clean Signal</td></tr><tr><td>12</td><td>Greater Interference</td></tr><tr><td>13</td><td>Ghost Overlay improves, ghost mod</td></tr><tr><td>14</td><td>Backup, Recall 3/day</td></tr><tr><td>15</td><td>Quick Manifest</td></tr><tr><td>16</td><td>Two Minds, ghost mod</td></tr><tr><td>17</td><td>Ghost Overlay doubles</td></tr><tr><td>18</td><td>Ghost Overlay improves, Recall 4/day</td></tr><tr><td>19</td><td>Persistent, ghost mod</td></tr><tr><td>20</td><td>Ghost Protocol</td></tr></tbody></table>",
+   "description": "<p>Weavers who share their head with someone else: a whole mind with nowhere else to live, a fragment of a stranger's backup, or something out of a Silicon Age ruin that the RIN has never logged.</p><p>Every Echo has a <strong>ghost</strong>: a mind that lives in their implants, has no body of its own, and weaves better than they do.</p><ul><li><strong>Proficiencies:</strong> Simple weapons and light armor.</li><li><strong>Casting:</strong> You start with a SIN Weaving casting tradition at Rank 1, such as Rigger, Wired or Nanoborn. It sets your casting ability modifier. You have no martial tradition. You are a low caster: your caster level is half your Rank (minimum 1). You and your ghost share one pool of spell points (see Shared Pool). You gain 2 bonus magic talents at Rank 1 and a magic talent each time your caster level rises.</li><li><strong>Saves:</strong> Saves against your Echo features use <strong>DC 10 + half your Rank + your casting ability modifier</strong>. Your ghost's sphere abilities use its own caster level and casting ability modifier.</li></ul><h3>Features by Rank</h3><table><thead><tr><th>Rank</th><th>Features</th></tr></thead><tbody><tr><td>1</td><td>SIN Weaving tradition, ghost, Shared Pool, Ride, Manifest, ghost mod</td></tr><tr><td>2</td><td>Jump, Live Feed</td></tr><tr><td>3</td><td>Ghost Overlay</td></tr><tr><td>4</td><td>Interference, ghost mod</td></tr><tr><td>5</td><td>Background Process</td></tr><tr><td>6</td><td>Recall 1/day</td></tr><tr><td>7</td><td>Ghost mod</td></tr><tr><td>8</td><td>Ghost Overlay improves</td></tr><tr><td>9</td><td>Proxy</td></tr><tr><td>10</td><td>Fused, Recall 2/day, ghost mod</td></tr><tr><td>11</td><td>Clean Signal</td></tr><tr><td>12</td><td>Greater Interference</td></tr><tr><td>13</td><td>Ghost Overlay improves, ghost mod</td></tr><tr><td>14</td><td>Backup, Recall 3/day</td></tr><tr><td>15</td><td>Quick Manifest</td></tr><tr><td>16</td><td>Two Minds, ghost mod</td></tr><tr><td>17</td><td>Ghost Overlay doubles</td></tr><tr><td>18</td><td>Ghost Overlay improves, Recall 4/day</td></tr><tr><td>19</td><td>Persistent, ghost mod</td></tr><tr><td>20</td><td>Ghost Protocol</td></tr></tbody></table><h3>Personas</h3><h4>Upload</h4><p>A whole person: a mind scanned with Intrusion's Psyche Upload and copied into your implants, with the original's memories, skills and opinions. Legally, it is a DEVIL, with a DEVIL's rights. It is the best partner and the most independent of the three, with a body and a caster level between the other two. It can say no, and there is only one of it.</p><h4>Fragment</h4><p>A piece of a mind below the line of sapience, like a Civil-Class DAEMON: a corrupted backup, a training model, the habits of someone who is not there. It is closer to a tool than a person. It has the toughest body and the most flexible loadout of the three and is the weakest Weaver, and it does exactly what you tell it.</p><h4>Stray</h4><p>Something neither of you can name, picked up in a Silicon Age ruin or a blind spot in the RIN. The RIN has no file on it, and there is Enigma code in it. It is the strongest Weaver of the three and the frailest body, its code does not always hold, and it has reasons of its own.</p>",
    "source": "Silicon & Solstice rules",
    "levels": 1,
    "role": "Companion, utility",
@@ -602,6 +653,7 @@
    "magicType": "weaving",
    "combatTalents": "none",
    "practitioner": "",
+   "path": "",
    "bonusSphere": "",
    "bpPerRank": 0,
    "classSkills": {
@@ -650,10 +702,24 @@
   "ownership": {
    "default": 0
   },
-  "flags": {},
+  "flags": {
+   "silicon-and-solstice": {
+    "ask": [
+     {
+      "key": "path",
+      "label": "Persona",
+      "options": [
+       "Upload",
+       "Fragment",
+       "Stray"
+      ]
+     }
+    ]
+   }
+  },
   "_stats": {
    "systemId": "silicon-and-solstice",
-   "systemVersion": "0.5.0",
+   "systemVersion": "0.6.0",
    "coreVersion": "13"
   }
  },
@@ -670,7 +736,7 @@
   "flags": {},
   "_stats": {
    "systemId": "silicon-and-solstice",
-   "systemVersion": "0.5.0",
+   "systemVersion": "0.6.0",
    "coreVersion": "13"
   }
  },
@@ -697,6 +763,7 @@
    "magicType": "weaving",
    "combatTalents": "proficient",
    "practitioner": "cha",
+   "path": "",
    "bonusSphere": "Augment",
    "bpPerRank": 0,
    "classSkills": {
@@ -748,7 +815,7 @@
   "flags": {},
   "_stats": {
    "systemId": "silicon-and-solstice",
-   "systemVersion": "0.5.0",
+   "systemVersion": "0.6.0",
    "coreVersion": "13"
   }
  },
@@ -775,6 +842,7 @@
    "magicType": "weaving",
    "combatTalents": "adept",
    "practitioner": "wis",
+   "path": "",
    "bonusSphere": "Lattice",
    "bpPerRank": 2,
    "classSkills": {
@@ -826,7 +894,7 @@
   "flags": {},
   "_stats": {
    "systemId": "silicon-and-solstice",
-   "systemVersion": "0.5.0",
+   "systemVersion": "0.6.0",
    "coreVersion": "13"
   }
  },
@@ -853,6 +921,7 @@
    "magicType": "radiation",
    "combatTalents": "adept",
    "practitioner": "wis",
+   "path": "",
    "bonusSphere": "Mutation",
    "bpPerRank": 0,
    "classSkills": {
@@ -904,7 +973,7 @@
   "flags": {},
   "_stats": {
    "systemId": "silicon-and-solstice",
-   "systemVersion": "0.5.0",
+   "systemVersion": "0.6.0",
    "coreVersion": "13"
   }
  },
@@ -931,6 +1000,7 @@
    "magicType": "none",
    "combatTalents": "proficient",
    "practitioner": "int",
+   "path": "",
    "bonusSphere": "",
    "bpPerRank": 0,
    "classSkills": {
@@ -982,7 +1052,7 @@
   "flags": {},
   "_stats": {
    "systemId": "silicon-and-solstice",
-   "systemVersion": "0.5.0",
+   "systemVersion": "0.6.0",
    "coreVersion": "13"
   }
  }

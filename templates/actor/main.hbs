@@ -139,16 +139,16 @@
         <ul class="resources">
           {{#each resources}}
           <li>
-            <input type="text" class="res-name" name="system.resources.{{id}}.name" value="{{name}}">
+            {{#if auto}}<span class="res-name" title="Worked out from your class. The number on the right is your maximum.">{{name}}</span>{{else}}<input type="text" class="res-name" name="system.resources.{{id}}.name" value="{{name}}">{{/if}}
             <input type="number" name="system.resources.{{id}}.value" value="{{value}}">
             <span>/</span>
-            <input type="number" name="system.resources.{{id}}.max" value="{{max}}">
+            {{#if auto}}<span class="res-max">{{max}}</span>{{else}}<input type="number" name="system.resources.{{id}}.max" value="{{max}}">{{/if}}
             <a class="delete" data-action="deleteResource" data-id="{{id}}" title="Remove"><i class="fa-solid fa-xmark"></i></a>
           </li>
           {{/each}}
         </ul>
         {{else}}
-        <p class="empty-line">No class resources on file. Track Heat, Flux, Read, Prep, Breakout rounds or frame BP here.</p>
+        <p class="empty-line">No class resources on file. Class pools such as Heat and Flux appear when you add the class. Track anything else here.</p>
         {{/if}}
       </div>
     </div>

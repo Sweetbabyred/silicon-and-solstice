@@ -1,3 +1,4 @@
+import { syncClass, pickBudgets, picksIn, spent } from "../documents/class-sync.mjs";
 import { SNS } from "../config.mjs";
 import { signed } from "../documents/actor.mjs";
 
@@ -50,7 +51,8 @@ export class SnSCharacterSheet extends HandlebarsApplicationMixin(ActorSheetV2) 
       deleteCustomSkill: SnSCharacterSheet.#onDeleteCustomSkill,
       addResource: SnSCharacterSheet.#onAddResource,
       deleteResource: SnSCharacterSheet.#onDeleteResource,
-      cycleNetwork: SnSCharacterSheet.#onCycleNetwork
+      cycleNetwork: SnSCharacterSheet.#onCycleNetwork,
+      syncClass: SnSCharacterSheet.#onSyncClass
     }
   };
 
@@ -126,9 +128,32 @@ export class SnSCharacterSheet extends HandlebarsApplicationMixin(ActorSheetV2) 
       }));
     };
 
+    // Class features, under the class they belong to
+    const placed = new Set();
+    const classFeatures = byType("class").map(c => {
+      const mine = items.filter(i => i.type === "feat" && i.system.className === c.name && ["classFeature", "archetype"].includes(i.system.category));
+      mine.forEach(i => placed.add(i.id));
+      const archetypes = mine.filter(i => i.system.category === "archetype");
+      const picks = pickBudgets(c.name, c.system.levels, archetypes).map(b => {
+        const list = picksIn(actor, c.name, b.group).sort((x, y) => x.name.localeCompare(y.name));
+        const used = spent(actor, c.name, b);
+        return { ...b, items: list, used, over: used > b.max };
+      });
+      const chosen = new Set((SNS.classPicks[c.name] ?? []).map(p => p.group));
+      // Options held before their Rank allows any still show, rather than vanish
+      for (const g of chosen) {
+        if (picks.some(p => p.group === g)) continue;
+        const list = picksIn(actor, c.name, g);
+        if (list.length) picks.push({ group: g, label: SNS.classPicks[c.name].find(p => p.group === g).label, items: list, used: list.length, max: 0, over: true });
+      }
+      const features = mine.filter(i => i.system.category === "classFeature" && !chosen.has(i.system.group))
+        .sort((x, y) => x.system.rank - y.system.rank || x.sort - y.sort || x.name.localeCompare(y.name));
+      return { id: c.id, name: c.name, rank: c.system.levels, path: c.system.path, archetypes, features, picks };
+    });
+
     // Feats grouped by category
     const featGroups = Object.entries(SNS.featCategories).map(([key, label]) => ({
-      key, label, items: items.filter(i => i.type === "feat" && i.system.category === key)
+      key, label: key === "classFeature" ? "Other class feature" : label, items: items.filter(i => i.type === "feat" && i.system.category === key && !placed.has(i.id))
     }));
 
     const resources = Object.entries(system.resources).map(([id, r]) => ({ id, ...r }));
@@ -169,12 +194,16 @@ export class SnSCharacterSheet extends HandlebarsApplicationMixin(ActorSheetV2) 
       gear: byType("gear"),
       hypertech: byType("hypertech"),
       cybernetics: byType("cybernetic"),
-      classes: byType("class"),
+      classes: byType("class").map(c => {
+        const p = SNS.classPaths[c.name];
+        return { id: c.id, name: c.name, img: c.img, system: c.system, pathLabel: p?.label, paths: p ? { "": `${p.label}…`, ...Object.fromEntries(p.options.map(o => [o, o])) } : null };
+      }),
       race: byType("race")[0] ?? null,
       magicTalents: talentGroups("magic"),
       combatTalents: talentGroups("combat"),
       originTalents: talentGroups("origin"),
       featGroups,
+      classFeatures,
       resources,
       rin,
       labels: {
@@ -320,6 +349,12 @@ export class SnSCharacterSheet extends HandlebarsApplicationMixin(ActorSheetV2) 
     if (target.dataset.category) data.system.category = target.dataset.category;
     const [item] = await this.actor.createEmbeddedDocuments("Item", [data]);
     item?.sheet.render({ force: true });
+  }
+  static #onSyncClass(event, target) {
+    const cls = SnSCharacterSheet.#item.call(this, target);
+    if (!cls) return;
+    if (SNS.classPaths[cls.name] && !cls.system.path) ui.notifications.warn(`Choose a ${SNS.classPaths[cls.name].label} for ${cls.name} beside its Rank.`);
+    syncClass(this.actor, cls);
   }
   static #onItemEdit(event, target) {
     SnSCharacterSheet.#item.call(this, target)?.sheet.render({ force: true });
