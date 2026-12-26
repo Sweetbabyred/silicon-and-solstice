@@ -60,3 +60,10 @@ Tip: build each class, race, weapon and talent once in the **Items** sidebar, th
 - NPC, DAEMON and vehicle sheets.
 - Compendiums built from the rules docs.
 - Hypertech and feat bonuses applied automatically (type them into the Bonus/Misc fields for now).
+
+## Updating
+
+Install from the manifest URL once:
+`https://github.com/Sweetbabyred/silicon-and-solstice/releases/latest/download/system.json`
+
+After that, each new version shows an **Update** button on Foundry's Setup screen under Game Systems. (Maintainers: raise `version` and the `download` link in `system.json` and push to `main`; GitHub builds and publishes the release.)

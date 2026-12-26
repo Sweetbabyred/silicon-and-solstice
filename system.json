@@ -91,6 +91,7 @@
   "secondaryTokenAttribute": "health.wp",
   "initiative": "1d20 + @init",
   "url": "https://github.com/Sweetbabyred/silicon-and-solstice",
+  "readme": "https://github.com/Sweetbabyred/silicon-and-solstice/blob/main/README.md",
   "manifest": "https://github.com/Sweetbabyred/silicon-and-solstice/releases/latest/download/system.json",
   "download": "https://github.com/Sweetbabyred/silicon-and-solstice/releases/download/v0.2.0/silicon-and-solstice.zip"
 }
