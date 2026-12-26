@@ -290,3 +290,81 @@ body.sns-ui #pause .pause-label {
   text-shadow: 0 0 12px rgba(242, 176, 67, 0.5);
 }
 @keyframes sns-bands { to { background-position: 300% 0; } }
+
+/* ----- Chat cards: hard override -----
+   V13 draws chat messages as light "paper" cards in both light and dark mode,
+   separately from the rest of the theme. Re-point the light palette inside the
+   chat and force the card surfaces, so nothing pale shows through. */
+body.sns-ui #chat-log,
+body.sns-ui #chat-notifications,
+body.sns-ui .chat-popout,
+body.sns-ui .chat-message {
+  --color-light-1: #19162a;
+  --color-light-2: #1d1a31;
+  --color-light-3: #201c35;
+  --color-light-4: #26213f;
+  --color-light-5: #2e2945;
+  --color-light-6: #35305a;
+  --color-dark-1: #fff3da;
+  --color-dark-2: #ece5d3;
+  --color-dark-3: #d9d1bf;
+  --color-dark-4: #a59db7;
+  --color-dark-5: #8a83a0;
+  --color-dark-6: #6f6886;
+  --color-text-dark-primary: var(--sns-ink);
+  --color-text-dark-secondary: var(--sns-dim);
+  --color-text-dark-header: var(--sns-bright);
+  --color-text-dark-inactive: var(--sns-faint);
+  --color-text-primary: var(--sns-ink);
+  --color-text-secondary: var(--sns-dim);
+  --color-text-emphatic: var(--sns-bright);
+  --color-border-light-primary: var(--sns-line);
+  --color-border-light-secondary: var(--sns-line);
+  --color-border-dark-primary: var(--sns-line);
+  color: var(--sns-ink);
+}
+body.sns-ui .chat-message {
+  background: var(--sns-panel) !important;
+  background-image: none !important;
+  color: var(--sns-ink) !important;
+}
+body.sns-ui .chat-message::before,
+body.sns-ui .chat-message::after {
+  background: none !important;
+  background-image: none !important;
+}
+body.sns-ui .chat-message .message-content,
+body.sns-ui .chat-message .message-header,
+body.sns-ui .chat-message .flavor-text,
+body.sns-ui .chat-message .dice-roll,
+body.sns-ui .chat-message .dice-result {
+  background-color: transparent !important;
+  background-image: none !important;
+  color: var(--sns-ink);
+}
+body.sns-ui .chat-message h1,
+body.sns-ui .chat-message h2,
+body.sns-ui .chat-message h3,
+body.sns-ui .chat-message h4 { color: var(--sns-bright); }
+body.sns-ui .chat-message .dice-formula {
+  background: rgba(255, 255, 255, 0.03) !important;
+  color: var(--sns-dim) !important;
+  border-color: var(--sns-line) !important;
+}
+body.sns-ui .chat-message .dice-total {
+  background: linear-gradient(0deg, rgba(242, 176, 67, 0.12), rgba(242, 176, 67, 0.02)) !important;
+  color: var(--sns-bright) !important;
+  border-color: rgba(242, 176, 67, 0.4) !important;
+}
+body.sns-ui .chat-message .dice-tooltip,
+body.sns-ui .chat-message .dice-tooltip .tooltip-part,
+body.sns-ui .chat-message .dice-tooltip .dice {
+  background: rgba(0, 0, 0, 0.25) !important;
+  background-image: none !important;
+  color: var(--sns-ink) !important;
+  border-color: var(--sns-line) !important;
+}
+body.sns-ui .chat-message .dice-tooltip .part-header,
+body.sns-ui .chat-message .dice-tooltip .part-formula,
+body.sns-ui .chat-message .dice-tooltip .part-total { color: var(--sns-dim) !important; }
+body.sns-ui .chat-message a:not(.content-link):not(.inline-roll) { color: var(--sns-sun); }
