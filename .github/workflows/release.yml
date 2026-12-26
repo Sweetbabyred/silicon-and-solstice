@@ -1,0 +1,36 @@
+name: Release
+
+# Push a tag like v0.2.1 and GitHub builds the zip and publishes the release.
+# Foundry's manifest URL always points at the latest release's system.json.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the tag matches system.json
+        run: |
+          VERSION=$(jq -r .version system.json)
+          if [ "v$VERSION" != "$GITHUB_REF_NAME" ]; then
+            echo "Tag $GITHUB_REF_NAME does not match system.json version $VERSION"; exit 1
+          fi
+          DOWNLOAD=$(jq -r .download system.json)
+          case "$DOWNLOAD" in *"/v$VERSION/"*) ;; *) echo "download URL does not point at v$VERSION"; exit 1;; esac
+
+      - name: Build the system zip
+        run: zip -r silicon-and-solstice.zip system.json README.md module templates styles lang
+
+      - name: Publish the release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            system.json
+            silicon-and-solstice.zip
+          generate_release_notes: true
